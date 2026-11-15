@@ -36,3 +36,6 @@ manuscript/
 reviews/
 docs/
 archives/
+
+# Versioned experimental evidence is intentionally distributed.
+!/experiments/**

@@ -1,0 +1,1286 @@
+{
+  "records": [
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T17:47:02.153847+08:00",
+      "start_relative_ns": 121622153847552,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "background",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-6a5f8d57273ffd48",
+      "dat_sha256": "2e0b404d73f032818f7a47cd0fe306a098363103351e9747b616fefe290c628e",
+      "metadata_path": "historical-source:HS-a0bb469a0c21cb0f",
+      "metadata_sha256": "abc3341b4effd6fedc3853ea1bd9b60537e449cb16b6c692a32416c0620ff6fc",
+      "expected_packets": 5932,
+      "expected_bytes": 48879680,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R001",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R001.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R001.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R001.json",
+        "source_video_path": "historical-source:HS-f5700b1106276de0",
+        "source_csi_path": "historical-source:HS-146738e2ac764ef1",
+        "source_metadata_path": "historical-source:HS-5a229710328f6772",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "27206510",
+        "csi_size_bytes": "48879680",
+        "metadata_size_bytes": "2648",
+        "csi_packets_expected": "5932",
+        "csi_packets_written": "5932",
+        "video_frames_expected": "1795",
+        "video_frames_written": "1795",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5932,
+      "target_packets": 5932,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5932
+      },
+      "target_byte41_counts": {
+        "0": 5932
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.000206375,
+      "target_first_s": 0.0,
+      "target_last_s": 60.000206375,
+      "max_gap_ms": 10.21825,
+      "target_max_gap_ms": 10.218250000001206,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 141.9057654688457,
+          "Q": 4.113532569308251
+        },
+        "rx2": {
+          "L": 68.11019057326075,
+          "Q": 3.183566841326898
+        },
+        "joint": {
+          "L": 161.63307204612218,
+          "Q": 4.007619646016384
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5932
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T17:48:38.181508+08:00",
+      "start_relative_ns": 121718181507840,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "background",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-4bd185f4ff95c393",
+      "dat_sha256": "d600918997975f554cc2824fa129980eab021aec255e639dc3e1661eca17a6d6",
+      "metadata_path": "historical-source:HS-8be2e074c0ff2f5b",
+      "metadata_sha256": "c3b4d8feeb60c521fedd501d3df8cc8137d89f9542370dc45df568b3cb41813e",
+      "expected_packets": 5948,
+      "expected_bytes": 49011520,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R002",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R002.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R002.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R002.json",
+        "source_video_path": "historical-source:HS-64dfc48ce51036f6",
+        "source_csi_path": "historical-source:HS-e3075d23c3b81a34",
+        "source_metadata_path": "historical-source:HS-69b98c9ff6b8d006",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "26953896",
+        "csi_size_bytes": "49011520",
+        "metadata_size_bytes": "2649",
+        "csi_packets_expected": "5948",
+        "csi_packets_written": "5948",
+        "video_frames_expected": "1795",
+        "video_frames_written": "1795",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5948,
+      "target_packets": 5948,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5948
+      },
+      "target_byte41_counts": {
+        "0": 5948
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9919906,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9919906,
+      "max_gap_ms": 10.32365,
+      "target_max_gap_ms": 10.323649999996576,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 142.79442353309068,
+          "Q": 3.2379782366111067
+        },
+        "rx2": {
+          "L": 67.60177512462228,
+          "Q": 6.009920727374187
+        },
+        "joint": {
+          "L": 162.03083315255702,
+          "Q": 4.7575031122521185
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5948
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T17:49:57.582086+08:00",
+      "start_relative_ns": 121797582085888,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "background",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-c3276e1fb6e822a1",
+      "dat_sha256": "568e02a03b8e4cbaad5c9d1c79c4f3b7601d7c3eb2738dbdc3d5002ba6d484a3",
+      "metadata_path": "historical-source:HS-55a6e03c6c96004f",
+      "metadata_sha256": "520e30aa9c6b68b262c40ce278ff54de7f4aa19c41d5e068a633fcd66b64424f",
+      "expected_packets": 5948,
+      "expected_bytes": 49011520,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R003",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R003.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R003.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R003.json",
+        "source_video_path": "historical-source:HS-eb00e5cafb20ee41",
+        "source_csi_path": "historical-source:HS-a403c2856fae06b4",
+        "source_metadata_path": "historical-source:HS-ad6577f9cf63a018",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "26959912",
+        "csi_size_bytes": "49011520",
+        "metadata_size_bytes": "2655",
+        "csi_packets_expected": "5948",
+        "csi_packets_written": "5948",
+        "video_frames_expected": "1794",
+        "video_frames_written": "1794",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5948,
+      "target_packets": 5948,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5948
+      },
+      "target_byte41_counts": {
+        "0": 5948
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.00303665,
+      "target_first_s": 0.0,
+      "target_last_s": 60.00303665,
+      "max_gap_ms": 10.234575,
+      "target_max_gap_ms": 10.234575000000135,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 145.83552379307312,
+          "Q": 3.665507123695758
+        },
+        "rx2": {
+          "L": 61.5223536610881,
+          "Q": 1.636078138673003
+        },
+        "joint": {
+          "L": 161.10864551887101,
+          "Q": 3.5165283728124717
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5948
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T17:51:13.651374+08:00",
+      "start_relative_ns": 121873651374336,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "background",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-49b132f6472cde21",
+      "dat_sha256": "4e59940fc46a95b918dab64ee490e4d3473d917ec7c3bcab474a1d0b87839c1d",
+      "metadata_path": "historical-source:HS-cbba967c5253b3fb",
+      "metadata_sha256": "3240088733f61f2bd603e1cdcc2412317053e6178348a40bc74ca1b1e6530bbf",
+      "expected_packets": 5942,
+      "expected_bytes": 48962080,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R004",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R004.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R004.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R004.json",
+        "source_video_path": "historical-source:HS-d44f45cd40cb667b",
+        "source_csi_path": "historical-source:HS-d0322715dc3a809f",
+        "source_metadata_path": "historical-source:HS-c70a151017bdaede",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "27017308",
+        "csi_size_bytes": "48962080",
+        "metadata_size_bytes": "2655",
+        "csi_packets_expected": "5942",
+        "csi_packets_written": "5942",
+        "video_frames_expected": "1795",
+        "video_frames_written": "1795",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5942,
+      "target_packets": 5942,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5942
+      },
+      "target_byte41_counts": {
+        "0": 5942
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9971723,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9971723,
+      "max_gap_ms": 10.2335,
+      "target_max_gap_ms": 10.23349999999823,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 145.00172411743046,
+          "Q": 3.424435187208596
+        },
+        "rx2": {
+          "L": 67.57765639038102,
+          "Q": 2.438063537818884
+        },
+        "joint": {
+          "L": 162.93480277662727,
+          "Q": 4.080672125037202
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5942
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R005",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T17:52:30.041245+08:00",
+      "start_relative_ns": 121950041244928,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "background",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-ea0df777b16c2b9b",
+      "dat_sha256": "35ebf9c35e5c2a878ca858520fdf707bed73cbc102aba3c9e598e6a956eddfb2",
+      "metadata_path": "historical-source:HS-5168b9f396ad8b13",
+      "metadata_sha256": "79f4bb96e9637013af20e5a9ca31681b84c9f2370f093c8587a3d85b7a6a4738",
+      "expected_packets": 5934,
+      "expected_bytes": 48896160,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R005",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R005",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R005.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R005.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R005.json",
+        "source_video_path": "historical-source:HS-c4c811d0081b0669",
+        "source_csi_path": "historical-source:HS-a0dd71cf66f44d43",
+        "source_metadata_path": "historical-source:HS-1f988d0b80a2928e",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "26816282",
+        "csi_size_bytes": "48896160",
+        "metadata_size_bytes": "2655",
+        "csi_packets_expected": "5934",
+        "csi_packets_written": "5934",
+        "video_frames_expected": "1794",
+        "video_frames_written": "1794",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5934,
+      "target_packets": 5934,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5934
+      },
+      "target_byte41_counts": {
+        "0": 5934
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.996674425,
+      "target_first_s": 0.0,
+      "target_last_s": 59.996674425,
+      "max_gap_ms": 11.0495,
+      "target_max_gap_ms": 11.049499999998602,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 144.15267697533127,
+          "Q": 4.968796801269751
+        },
+        "rx2": {
+          "L": 61.40032573203501,
+          "Q": 3.2263994369752704
+        },
+        "joint": {
+          "L": 159.4678558688881,
+          "Q": 6.0745513778094296
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5934
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:05:41.866668+08:00",
+      "start_relative_ns": 122741866667520,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-ce51187df99df868",
+      "dat_sha256": "75da4293294ef74e394ffb703013fe0c8243dd4fcb92e4efc042f0e60665a947",
+      "metadata_path": "historical-source:HS-97dc2d857ff1a4ab",
+      "metadata_sha256": "0de7e6cfd0dc5e4d291053ac4ac3d01c19bc835ff1cae4fe27d7af30c1bd917b",
+      "expected_packets": 5946,
+      "expected_bytes": 48995040,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R001",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001.json",
+        "source_video_path": "historical-source:HS-dd8f5196dfc59c18",
+        "source_csi_path": "historical-source:HS-db9b8066dac60741",
+        "source_metadata_path": "historical-source:HS-e49eb5685698496a",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "29059864",
+        "csi_size_bytes": "48995040",
+        "metadata_size_bytes": "2886",
+        "csi_packets_expected": "5946",
+        "csi_packets_written": "5946",
+        "video_frames_expected": "1795",
+        "video_frames_written": "1795",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5946,
+      "target_packets": 5946,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5946
+      },
+      "target_byte41_counts": {
+        "0": 5946
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99677185,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99677185,
+      "max_gap_ms": 10.2665,
+      "target_max_gap_ms": 10.266500000000178,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 142.52367671602457,
+          "Q": 3.014718021390334
+        },
+        "rx2": {
+          "L": 65.15365321821265,
+          "Q": 4.8204989295438585
+        },
+        "joint": {
+          "L": 158.83322693937166,
+          "Q": 4.571595904373006
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5946
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:06:57.741116+08:00",
+      "start_relative_ns": 122817741115648,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-e3fdf9d718d3a6be",
+      "dat_sha256": "130f8edb4c29d55c7926000ee87d7d5598911fceff7b292385c545390507d5f3",
+      "metadata_path": "historical-source:HS-501068f5542bf256",
+      "metadata_sha256": "bf2fa7b051a64b43a519a06946d0d466f863ca4e5db32ddd2515b6e1a3baebbe",
+      "expected_packets": 5940,
+      "expected_bytes": 48945600,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R002",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002.json",
+        "source_video_path": "historical-source:HS-d2674beb76fdbe6a",
+        "source_csi_path": "historical-source:HS-865f3eba030b962d",
+        "source_metadata_path": "historical-source:HS-b49e8fdf27fb6fe6",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "28024457",
+        "csi_size_bytes": "48945600",
+        "metadata_size_bytes": "2887",
+        "csi_packets_expected": "5940",
+        "csi_packets_written": "5940",
+        "video_frames_expected": "1795",
+        "video_frames_written": "1795",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5940,
+      "target_packets": 5940,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5940
+      },
+      "target_byte41_counts": {
+        "0": 5940
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.00122255,
+      "target_first_s": 0.0,
+      "target_last_s": 60.00122255,
+      "max_gap_ms": 20.14825,
+      "target_max_gap_ms": 20.14825000000009,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 141.168098301955,
+          "Q": 4.082713403570916
+        },
+        "rx2": {
+          "L": 64.59101362594497,
+          "Q": 6.794282659692977
+        },
+        "joint": {
+          "L": 158.3066641686152,
+          "Q": 6.017286203704554
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5940
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:08:11.317457+08:00",
+      "start_relative_ns": 122891317456640,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-ecd078d59a226409",
+      "dat_sha256": "250ce7c88871ee85ac385c01fbb59bce04cffb2b8361e2088a4470c0c706eca5",
+      "metadata_path": "historical-source:HS-69e1971c8fb12315",
+      "metadata_sha256": "114a4d9ee1218ef8b8a7241802523a4abe48857c3a4c4d0e08a3b6169fd8bed8",
+      "expected_packets": 5952,
+      "expected_bytes": 49044480,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R003",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003.json",
+        "source_video_path": "historical-source:HS-528e51c95d779c99",
+        "source_csi_path": "historical-source:HS-50266761441e416e",
+        "source_metadata_path": "historical-source:HS-92c8066d686886ae",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "27847004",
+        "csi_size_bytes": "49044480",
+        "metadata_size_bytes": "2887",
+        "csi_packets_expected": "5952",
+        "csi_packets_written": "5952",
+        "video_frames_expected": "1794",
+        "video_frames_written": "1794",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5952,
+      "target_packets": 5952,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5952
+      },
+      "target_byte41_counts": {
+        "0": 5952
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9978993,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9978993,
+      "max_gap_ms": 10.207425,
+      "target_max_gap_ms": 10.207424999997272,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 142.919541801249,
+          "Q": 4.087215985598982
+        },
+        "rx2": {
+          "L": 68.15598791663484,
+          "Q": 4.428497942855208
+        },
+        "joint": {
+          "L": 161.02555180224573,
+          "Q": 4.382682437263424
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5952
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:09:32.077428+08:00",
+      "start_relative_ns": 122972077427968,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-5ab52d73658bb5c8",
+      "dat_sha256": "20ccaef13c7ca46de1b09e1440b23067d25f5fd6565bcc5d8a967c0ae07346c2",
+      "metadata_path": "historical-source:HS-017fde95d9357614",
+      "metadata_sha256": "f6b8547084603b7b505097e1e3a38ff47f69c70577ab2862750edac697ea7683",
+      "expected_packets": 5945,
+      "expected_bytes": 48986800,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R004",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004.json",
+        "source_video_path": "historical-source:HS-14bb74311c62407b",
+        "source_csi_path": "historical-source:HS-9a7921c28dfd5887",
+        "source_metadata_path": "historical-source:HS-1fa7b8210fadd5d0",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "27939718",
+        "csi_size_bytes": "48986800",
+        "metadata_size_bytes": "2887",
+        "csi_packets_expected": "5945",
+        "csi_packets_written": "5945",
+        "video_frames_expected": "1794",
+        "video_frames_written": "1794",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.00014985,
+      "target_first_s": 0.0,
+      "target_last_s": 60.00014985,
+      "max_gap_ms": 10.2015,
+      "target_max_gap_ms": 10.201500000000863,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 142.9860060756991,
+          "Q": 3.420052401679811
+        },
+        "rx2": {
+          "L": 65.95831919253638,
+          "Q": 6.932913344343534
+        },
+        "joint": {
+          "L": 161.81006581933667,
+          "Q": 4.402095805915132
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5945
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:10:50.424649+08:00",
+      "start_relative_ns": 123050424648704,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-4eb647990af5943e",
+      "dat_sha256": "950c68729b0b583d6898d243ae09ee6f84f87e20009e36b2ad7c00e2981212d5",
+      "metadata_path": "historical-source:HS-b12fcf90d47fe239",
+      "metadata_sha256": "ffb78dca9b62ffc28d58d0a6e0d222ee3f412909d664917dca41d6d458e63e71",
+      "expected_packets": 5945,
+      "expected_bytes": 48986800,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R005",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005.json",
+        "source_video_path": "historical-source:HS-1f564907136bb3af",
+        "source_csi_path": "historical-source:HS-161c29d5efc629a7",
+        "source_metadata_path": "historical-source:HS-1a64db628d665209",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "28031239",
+        "csi_size_bytes": "48986800",
+        "metadata_size_bytes": "2887",
+        "csi_packets_expected": "5945",
+        "csi_packets_written": "5945",
+        "video_frames_expected": "1795",
+        "video_frames_written": "1795",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99757635,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99757635,
+      "max_gap_ms": 10.63695,
+      "target_max_gap_ms": 10.636949999998535,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 140.7621705018303,
+          "Q": 4.413766818807448
+        },
+        "rx2": {
+          "L": 63.09515825502838,
+          "Q": 3.7955823032320533
+        },
+        "joint": {
+          "L": 157.8559452021375,
+          "Q": 5.873408743325896
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5945
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:15:31.293934+08:00",
+      "start_relative_ns": 123331293933568,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-e893926561cbefb0",
+      "dat_sha256": "b05b852882b280273f66a14db3fb34b62f2da362b51d2855db868430314f3a9b",
+      "metadata_path": "historical-source:HS-e910a9525cd5fbb1",
+      "metadata_sha256": "c42d173c732c4c29f97c3e30e81894fa6d50729718b338e72d02980b4ae174a5",
+      "expected_packets": 5940,
+      "expected_bytes": 48945600,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R001",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001.json",
+        "source_video_path": "historical-source:HS-4248e6251725a2d9",
+        "source_csi_path": "historical-source:HS-08a7bc42bd475a1e",
+        "source_metadata_path": "historical-source:HS-d5e9c2e1b25000ab",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "27167204",
+        "csi_size_bytes": "48945600",
+        "metadata_size_bytes": "2831",
+        "csi_packets_expected": "5940",
+        "csi_packets_written": "5940",
+        "video_frames_expected": "1795",
+        "video_frames_written": "1795",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5940,
+      "target_packets": 5940,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5940
+      },
+      "target_byte41_counts": {
+        "0": 5940
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99825165,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99825165,
+      "max_gap_ms": 10.261225,
+      "target_max_gap_ms": 10.261225000000707,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 139.4435363955941,
+          "Q": 4.127963458315792
+        },
+        "rx2": {
+          "L": 62.8350713531136,
+          "Q": 6.9662556797114155
+        },
+        "joint": {
+          "L": 159.21051414703146,
+          "Q": 6.168997777923859
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5940
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:16:41.989971+08:00",
+      "start_relative_ns": 123401989971456,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-bdf4af4e7c552286",
+      "dat_sha256": "e03e6df3f29eb2a308ad288503e85d2bb70dd2af3cbc13a0d7196af1b0bbf76a",
+      "metadata_path": "historical-source:HS-9e477114f2f1d7d2",
+      "metadata_sha256": "e9a2670f348d85d17de7af82706b1aa40050501e6fb37fc0661f15f151eb861c",
+      "expected_packets": 5944,
+      "expected_bytes": 48978560,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R002",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002.json",
+        "source_video_path": "historical-source:HS-ce5d21395860a1d0",
+        "source_csi_path": "historical-source:HS-8bddbd32f28d34cc",
+        "source_metadata_path": "historical-source:HS-9b30543b3bcd7ef5",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "27289939",
+        "csi_size_bytes": "48978560",
+        "metadata_size_bytes": "2830",
+        "csi_packets_expected": "5944",
+        "csi_packets_written": "5944",
+        "video_frames_expected": "1795",
+        "video_frames_written": "1795",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5944,
+      "target_packets": 5944,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5944
+      },
+      "target_byte41_counts": {
+        "0": 5944
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9914466,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9914466,
+      "max_gap_ms": 10.20975,
+      "target_max_gap_ms": 10.20975000000135,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 140.48118894844657,
+          "Q": 3.608851468064499
+        },
+        "rx2": {
+          "L": 67.9558483149562,
+          "Q": 5.818620767574648
+        },
+        "joint": {
+          "L": 160.83451630091326,
+          "Q": 5.889211751317009
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5944
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:17:55.807340+08:00",
+      "start_relative_ns": 123475807340032,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-70619ee8d15589b6",
+      "dat_sha256": "0bf75b4e840fbd1a35b80150d30ff1ffd8d53357907280b593898c4abca71964",
+      "metadata_path": "historical-source:HS-e08000f1c3eca791",
+      "metadata_sha256": "d6ae6c73066a5d50af6439ecbcb5f7ecd667ac6aba028b64bf36faec522d71df",
+      "expected_packets": 5947,
+      "expected_bytes": 49003280,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R003",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003.json",
+        "source_video_path": "historical-source:HS-fa0d0c48f3728a29",
+        "source_csi_path": "historical-source:HS-b8aa9358376810d4",
+        "source_metadata_path": "historical-source:HS-0a0117edfef80d90",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "27358809",
+        "csi_size_bytes": "49003280",
+        "metadata_size_bytes": "2831",
+        "csi_packets_expected": "5947",
+        "csi_packets_written": "5947",
+        "video_frames_expected": "1794",
+        "video_frames_written": "1794",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5947,
+      "target_packets": 5947,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5947
+      },
+      "target_byte41_counts": {
+        "0": 5947
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.00298465,
+      "target_first_s": 0.0,
+      "target_last_s": 60.00298465,
+      "max_gap_ms": 10.209975,
+      "target_max_gap_ms": 10.209975000002203,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 139.27311256664973,
+          "Q": 3.510852717965147
+        },
+        "rx2": {
+          "L": 66.09840455304874,
+          "Q": 2.7483877077342043
+        },
+        "joint": {
+          "L": 158.44075074132988,
+          "Q": 3.840351987151021
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5947
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:19:04.830261+08:00",
+      "start_relative_ns": 123544830261504,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-aa4e6d1b80b76bf3",
+      "dat_sha256": "cd93b2af50eab4ac885db587ded0492b0177e708e4b265ae1c0f17140ced42c9",
+      "metadata_path": "historical-source:HS-b633b96031050a3a",
+      "metadata_sha256": "996d17d615b9667f9f2a8a92d93cb6255ff30ed9258c4f106f13f6933a9f6b91",
+      "expected_packets": 5947,
+      "expected_bytes": 49003280,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R004",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004.json",
+        "source_video_path": "historical-source:HS-4ec1c24368659a7d",
+        "source_csi_path": "historical-source:HS-bf7cb2fb19af32d3",
+        "source_metadata_path": "historical-source:HS-c9086dc37130b6bd",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "27393778",
+        "csi_size_bytes": "49003280",
+        "metadata_size_bytes": "2830",
+        "csi_packets_expected": "5947",
+        "csi_packets_written": "5947",
+        "video_frames_expected": "1795",
+        "video_frames_written": "1795",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5947,
+      "target_packets": 5947,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5947
+      },
+      "target_byte41_counts": {
+        "0": 5947
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99801455,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99801455,
+      "max_gap_ms": 20.326825,
+      "target_max_gap_ms": 20.32682499999794,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 140.96262848653663,
+          "Q": 3.8052538417553667
+        },
+        "rx2": {
+          "L": 67.19374806122997,
+          "Q": 7.352009756767032
+        },
+        "joint": {
+          "L": 162.013597287937,
+          "Q": 5.833295137104036
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5947
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+      "date": "2026-06-07",
+      "start_local": "2026-06-07T18:20:14.139561+08:00",
+      "start_relative_ns": 123614139561216,
+      "date_source": "archive metadata source_sync_row.action_start_unix_ns, UTC+08:00",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "hood_label_note": "June running state unknown; author recollection is not an analysis label.",
+      "dat_path": "historical-source:HS-1c32bc80828da754",
+      "dat_sha256": "7c5a9ebd1adb18003bf17fd789d13e45a203e8a4ca3fafd4bc15a01b715a3072",
+      "metadata_path": "historical-source:HS-d8a34ce210419e26",
+      "metadata_sha256": "6551672710738ff3e9027f540929f3f72f7d82d32cbe95b695d543ce588c4a69",
+      "expected_packets": 5938,
+      "expected_bytes": 48929120,
+      "archive_index_row": {
+        "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+        "session_id": "S01",
+        "archive_session_id": "S01",
+        "person_id": "NONE",
+        "environment_id": "E4",
+        "action_id": "background_idle",
+        "trial_id": "R005",
+        "source_collection": "clean_6979",
+        "final_video_source_type": "compatible_reencode_s01_qp1",
+        "archive_video_path": "data/S01/video/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005.mp4",
+        "archive_csi_path": "data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005.dat",
+        "archive_metadata_path": "data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005.json",
+        "source_video_path": "historical-source:HS-d0cce81bcab9e71c",
+        "source_csi_path": "historical-source:HS-72c6cde7e9e0a8d0",
+        "source_metadata_path": "historical-source:HS-0b7facf2a76565e7",
+        "video_link_mode": "copy",
+        "csi_link_mode": "hardlink",
+        "metadata_link_mode": "hardlink",
+        "video_size_bytes": "27510774",
+        "csi_size_bytes": "48929120",
+        "metadata_size_bytes": "2831",
+        "csi_packets_expected": "5938",
+        "csi_packets_written": "5938",
+        "video_frames_expected": "1794",
+        "video_frames_written": "1794",
+        "video_fps": "29.890",
+        "sync_quality_flags": "ok",
+        "status": "ok",
+        "notes": "video_reencoded_h264_high_qp1_20260727"
+      },
+      "all_packets": 5938,
+      "target_packets": 5938,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5938
+      },
+      "target_byte41_counts": {
+        "0": 5938
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99011175,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99011175,
+      "max_gap_ms": 10.86275,
+      "target_max_gap_ms": 10.862749999999366,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0,
+      "features": {
+        "rx1": {
+          "L": 137.90032364179055,
+          "Q": 3.815385912552814
+        },
+        "rx2": {
+          "L": 66.15509645381518,
+          "Q": 2.4711003494191854
+        },
+        "joint": {
+          "L": 158.1486411197088,
+          "Q": 4.141067036522244
+        }
+      },
+      "byte41_counts_by_source": {
+        "00:16:ea:12:34:56": {
+          "0": 5938
+        }
+      },
+      "full_dat_sha256_verified_against_frozen_bytes": true
+    }
+  ],
+  "definitions": "signal-protocol.json",
+  "profile_shape": [
+    15,
+    3,
+    996
+  ],
+  "dtype": "float64"
+}

@@ -1,0 +1,14 @@
+{
+  "records": 203,
+  "source_hashes_verified": 203,
+  "all_packets": 1205045,
+  "target_packets": 1204828,
+  "other_source_packets": 217,
+  "technical_flag_records": 5,
+  "all_span_s_min": 59.96661790000024,
+  "all_span_s_max": 60.04438025000019,
+  "protocol_sha256": "7f515b04f0e95bf02055c8cb88328eb2d45f956ebfd9fbabab4892cc0b7d3aac",
+  "records_sha256": "1de22a997cb486765dca03ab1398d6f47787b63126f31769682795ca2668bda3",
+  "profiles_sha256": "535fc2c5ba32c0b3f47bc5e0029ce1741a53e14085fc9544c639b52117fd6dca",
+  "no_original_data_modified": true
+}

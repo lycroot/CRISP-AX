@@ -1,0 +1,7 @@
+{
+  "paired_tests_identical": 15,
+  "participant_disjoint_runs": 30,
+  "balanced_train_and_validation_runs": 30,
+  "all_3638_test_windows_covered_once_per_condition": true,
+  "protocol_sha256": "b3e5c1a63bc91f00c0082337ce8c8db4b42d61a15f6b184d9a867268983c0f85"
+}

@@ -1,0 +1,97 @@
+{
+  "dataset_root": "source-ref/P001550",
+  "cache_root": "source-ref/P001551",
+  "device": "cuda",
+  "class_names": [
+    "fall_like",
+    "post_fall_wave",
+    "sit_down",
+    "stand_up"
+  ],
+  "cache_config": {
+    "frames": 16,
+    "height": 128,
+    "width": 171,
+    "color_space": "RGB",
+    "implementation_version": 1
+  },
+  "training_config": {
+    "epochs": 50,
+    "batch_size": 16,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "patience": 10,
+    "num_workers": 8,
+    "seed": 2026,
+    "device": "cuda",
+    "amp": true,
+    "pretrained": true,
+    "arch": "r3d_18"
+  },
+  "arch": "r3d_18",
+  "model": "torchvision.models.video.r3d_18",
+  "trainable_parameters": 33168324,
+  "weights": "R3D_18_Weights.KINETICS400_V1",
+  "runtime": {
+    "software_versions": {
+      "python": "3.12.3",
+      "numpy": "2.5.0",
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "pyav": "17.1.0",
+      "pillow": "11.3.0"
+    },
+    "accelerator": {
+      "cuda_available": true,
+      "cuda_runtime": "12.8",
+      "cudnn": 91002,
+      "device_name": "NVIDIA GeForce RTX 4090"
+    },
+    "pretrained_checkpoint": {
+      "arch": "r3d_18",
+      "name": "R3D_18_Weights.KINETICS400_V1",
+      "url": "https://download.pytorch.org/models/r3d_18-b3b3357e.pth",
+      "filename": "r3d_18-b3b3357e.pth",
+      "local_path": "source-ref/P001406.pth",
+      "sha256": "b3b3357ead25631ec9c57362ff2128a92d0427e01e2cd184951a44380c3f2e9d"
+    }
+  },
+  "protocol": "matched_seen_unseen_environment_with_independent_people",
+  "context_diagnostic": {
+    "run_id": "E2_test_P03_P04_unseen_env",
+    "target_environment": "E2",
+    "fold_index": 1,
+    "condition": "unseen_env",
+    "train_people": [
+      "P01",
+      "P02",
+      "P07",
+      "P08",
+      "P09",
+      "P10"
+    ],
+    "val_people": [
+      "P05",
+      "P06"
+    ],
+    "test_people": [
+      "P03",
+      "P04"
+    ],
+    "train_environments": [
+      "E1",
+      "E3"
+    ],
+    "train_samples": 672,
+    "val_samples": 224,
+    "test_samples": 241,
+    "split_file": "historical-source:HS-9e8c6fe7f7bf0faa",
+    "protocol_sha256": "b3e5c1a63bc91f00c0082337ce8c8db4b42d61a15f6b184d9a867268983c0f85",
+    "smoke": false,
+    "actual_sample_counts": {
+      "train": 672,
+      "validation": 224,
+      "test": 241
+    }
+  }
+}

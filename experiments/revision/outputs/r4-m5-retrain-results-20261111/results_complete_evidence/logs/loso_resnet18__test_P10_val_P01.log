@@ -1,0 +1,25 @@
+
+START 2026-11-11 12:20:11
+epoch=001 train_loss=1.4075 train_macro_f1=0.4602 val_loss=2.0224 val_macro_f1=0.3688
+epoch=002 train_loss=0.7438 train_macro_f1=0.6968 val_loss=2.1002 val_macro_f1=0.3969
+epoch=003 train_loss=0.5444 train_macro_f1=0.7792 val_loss=2.6714 val_macro_f1=0.3647
+epoch=004 train_loss=0.3829 train_macro_f1=0.8476 val_loss=1.5857 val_macro_f1=0.4701
+epoch=005 train_loss=0.2931 train_macro_f1=0.8841 val_loss=1.3299 val_macro_f1=0.5188
+epoch=006 train_loss=0.2564 train_macro_f1=0.8992 val_loss=1.3813 val_macro_f1=0.5795
+epoch=007 train_loss=0.1933 train_macro_f1=0.9239 val_loss=1.7375 val_macro_f1=0.4749
+epoch=008 train_loss=0.1940 train_macro_f1=0.9235 val_loss=1.4853 val_macro_f1=0.6176
+epoch=009 train_loss=0.1783 train_macro_f1=0.9295 val_loss=1.9052 val_macro_f1=0.4550
+epoch=010 train_loss=0.1081 train_macro_f1=0.9591 val_loss=1.7031 val_macro_f1=0.5997
+epoch=011 train_loss=0.1479 train_macro_f1=0.9398 val_loss=1.4643 val_macro_f1=0.6594
+epoch=012 train_loss=0.1121 train_macro_f1=0.9545 val_loss=1.8688 val_macro_f1=0.5584
+epoch=013 train_loss=0.0968 train_macro_f1=0.9593 val_loss=1.6730 val_macro_f1=0.5686
+epoch=014 train_loss=0.1321 train_macro_f1=0.9498 val_loss=1.9356 val_macro_f1=0.4824
+epoch=015 train_loss=0.0881 train_macro_f1=0.9667 val_loss=2.1349 val_macro_f1=0.5172
+epoch=016 train_loss=0.1025 train_macro_f1=0.9610 val_loss=1.7637 val_macro_f1=0.5897
+epoch=017 train_loss=0.0624 train_macro_f1=0.9761 val_loss=2.0993 val_macro_f1=0.4736
+epoch=018 train_loss=0.0591 train_macro_f1=0.9760 val_loss=2.2326 val_macro_f1=0.4788
+epoch=019 train_loss=0.0996 train_macro_f1=0.9617 val_loss=1.8229 val_macro_f1=0.5697
+epoch=020 train_loss=0.0653 train_macro_f1=0.9751 val_loss=2.0964 val_macro_f1=0.5050
+epoch=021 train_loss=0.0593 train_macro_f1=0.9758 val_loss=1.9482 val_macro_f1=0.5557
+early_stop epoch=21
+COMPLETE loso_resnet18/test_P10_val_P01: {'accuracy': 7.359307359307355, 'balanced_accuracy': 15.535187250660353, 'macro_f1': 18.370211230332295, 'weighted_f1': 10.901648261907603}

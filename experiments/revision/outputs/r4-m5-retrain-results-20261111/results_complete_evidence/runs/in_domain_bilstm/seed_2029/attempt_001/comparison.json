@@ -1,0 +1,37 @@
+{
+  "run_id": "in_domain_bilstm/seed_2029",
+  "protocol": "in_domain",
+  "modality": "csi",
+  "model": "bilstm",
+  "clean_test_n": 1217,
+  "old_all_test": {
+    "accuracy": 0.9271089271089271,
+    "balanced_accuracy": 0.9429915457757987,
+    "macro_f1": 0.9328856457308756,
+    "weighted_f1": 0.9281626302136224
+  },
+  "old_clean_test": {
+    "accuracy": 0.9276910435497124,
+    "balanced_accuracy": 0.9433084119194286,
+    "macro_f1": 0.9332734243198944,
+    "weighted_f1": 0.9287500634883546
+  },
+  "retrained_clean_test": {
+    "accuracy": 0.9383730484798686,
+    "balanced_accuracy": 0.9479796779752208,
+    "macro_f1": 0.9436546177978514,
+    "weighted_f1": 0.9386771378624185
+  },
+  "retraining_delta_pp": {
+    "accuracy": 1.0682004930156141,
+    "balanced_accuracy": 0.4671266055792156,
+    "macro_f1": 1.0381193477957074,
+    "weighted_f1": 0.9927074374063816
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 1.126412137094146,
+    "balanced_accuracy": 0.49881321994220684,
+    "macro_f1": 1.0768972066975802,
+    "weighted_f1": 1.0514507648796023
+  }
+}

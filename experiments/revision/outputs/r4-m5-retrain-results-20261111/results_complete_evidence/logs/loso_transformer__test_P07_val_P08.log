@@ -1,0 +1,23 @@
+
+START 2026-11-11 12:50:05
+epoch=001 train_loss=1.8195 train_macro_f1=0.3122 val_loss=2.0180 val_macro_f1=0.2709
+epoch=002 train_loss=1.0547 train_macro_f1=0.5596 val_loss=2.1277 val_macro_f1=0.2646
+epoch=003 train_loss=0.6941 train_macro_f1=0.7203 val_loss=2.3158 val_macro_f1=0.2561
+epoch=004 train_loss=0.4730 train_macro_f1=0.8152 val_loss=2.6075 val_macro_f1=0.2560
+epoch=005 train_loss=0.3350 train_macro_f1=0.8638 val_loss=2.7384 val_macro_f1=0.2717
+epoch=006 train_loss=0.2959 train_macro_f1=0.8819 val_loss=3.1646 val_macro_f1=0.2124
+epoch=007 train_loss=0.2193 train_macro_f1=0.9165 val_loss=3.4371 val_macro_f1=0.2041
+epoch=008 train_loss=0.1812 train_macro_f1=0.9260 val_loss=3.8394 val_macro_f1=0.2166
+epoch=009 train_loss=0.1309 train_macro_f1=0.9460 val_loss=3.6077 val_macro_f1=0.2783
+epoch=010 train_loss=0.1449 train_macro_f1=0.9458 val_loss=4.0863 val_macro_f1=0.1909
+epoch=011 train_loss=0.1224 train_macro_f1=0.9487 val_loss=4.7365 val_macro_f1=0.1550
+epoch=012 train_loss=0.1074 train_macro_f1=0.9552 val_loss=4.2289 val_macro_f1=0.2251
+epoch=013 train_loss=0.1033 train_macro_f1=0.9573 val_loss=4.6031 val_macro_f1=0.1835
+epoch=014 train_loss=0.0711 train_macro_f1=0.9701 val_loss=4.5969 val_macro_f1=0.1951
+epoch=015 train_loss=0.0840 train_macro_f1=0.9649 val_loss=4.4193 val_macro_f1=0.1986
+epoch=016 train_loss=0.1723 train_macro_f1=0.9354 val_loss=4.4011 val_macro_f1=0.2158
+epoch=017 train_loss=0.0573 train_macro_f1=0.9752 val_loss=4.3684 val_macro_f1=0.1964
+epoch=018 train_loss=0.0469 train_macro_f1=0.9826 val_loss=4.5102 val_macro_f1=0.2116
+epoch=019 train_loss=0.0668 train_macro_f1=0.9753 val_loss=4.6000 val_macro_f1=0.2115
+early_stop epoch=19
+COMPLETE loso_transformer/test_P07_val_P08: {'accuracy': 7.658959537572252, 'balanced_accuracy': 2.0489285084737183, 'macro_f1': 4.215595047514592, 'weighted_f1': 5.426790010523197}

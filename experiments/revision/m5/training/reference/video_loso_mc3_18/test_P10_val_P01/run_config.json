@@ -1,0 +1,96 @@
+{
+  "dataset_root": "/root/autodl-tmp/AXHome-MM-v1",
+  "cache_root": "/root/autodl-tmp/axhome-video-cache",
+  "device": "cuda",
+  "class_names": [
+    "bed_fall_sim",
+    "bend_pick",
+    "brush_teeth",
+    "fall_like",
+    "get_up",
+    "lie_down",
+    "post_fall_wave",
+    "reading",
+    "sit_down",
+    "stand_up",
+    "support_wall",
+    "turn_over",
+    "walk",
+    "wash_hands"
+  ],
+  "cache_config": {
+    "frames": 16,
+    "height": 128,
+    "width": 171,
+    "color_space": "RGB",
+    "implementation_version": 1
+  },
+  "training_config": {
+    "epochs": 50,
+    "batch_size": 16,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "patience": 10,
+    "num_workers": 8,
+    "seed": 2026,
+    "device": "cuda",
+    "amp": true,
+    "pretrained": true,
+    "arch": "mc3_18"
+  },
+  "arch": "mc3_18",
+  "model": "torchvision.models.video.mc3_18",
+  "trainable_parameters": 11497422,
+  "weights": "MC3_18_Weights.KINETICS400_V1",
+  "runtime": {
+    "software_versions": {
+      "python": "3.12.3",
+      "numpy": "2.5.0",
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "pyav": "17.1.0",
+      "pillow": "11.3.0"
+    },
+    "accelerator": {
+      "cuda_available": true,
+      "cuda_runtime": "12.8",
+      "cudnn": 91002,
+      "device_name": "NVIDIA GeForce RTX 4090"
+    },
+    "pretrained_checkpoint": {
+      "arch": "mc3_18",
+      "name": "MC3_18_Weights.KINETICS400_V1",
+      "url": "https://download.pytorch.org/models/mc3_18-a90a0ba3.pth",
+      "filename": "mc3_18-a90a0ba3.pth",
+      "local_path": "/root/.cache/torch/hub/checkpoints/mc3_18-a90a0ba3.pth",
+      "sha256": "a90a0ba35ca1242d15b77511ff28bfb29cc596988b5ea36081042f8e2f54212b"
+    }
+  },
+  "protocol": "subject_wise_loso",
+  "fold": {
+    "seed": 2026,
+    "total_samples": 6960,
+    "counts": {
+      "train": 5564,
+      "validation": 702,
+      "test": 694
+    },
+    "actual_ratios": {
+      "train": 0.7994252873563218,
+      "validation": 0.10086206896551723,
+      "test": 0.09971264367816092
+    },
+    "test_person": "P10",
+    "val_person": "P01",
+    "train_people": [
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "attempt": "attempt_001",
+  "bundle_id": "675c90687e05e292fa7604dd1dca12f9c623c7a5180014974be1a1e6061c417c",
+  "elapsed_seconds": 33.37318015098572,
+  "sha256": {
+    "predictions.csv": "b1be4eb4ea304661f89827bc33c8d9116b95a34e7ca545a0a33f34339d7cbe15",
+    "metrics.json": "11d57a44eaff86165d7c6e92b61e1ae08e1cb7a50d152bfc2496966fac7d9057",
+    "run_config.json": "1260e120e3b64a09f8d8b9728768b16b308f38ecb93d4bd8a2915d0c51fc39fa",
+    "split_assignments.csv": "cb823ff16fce58d73772f0cb8a0fe8b13b90c3d4b88f3598cca5b27114615e63",
+    "exclusion_audit.json": "fc369a3dac0cbea0764566549a4bb6447fdebcfea042dba937a281cc803a57eb",
+    "comparison.json": "d25a2c8dd0bd508222d59601866debe4801c98f9b3dfea75419f5b5090218d3d",
+    "history.csv": "abdcd58769114db5bebfc2b444238a80d54928edb633f6a193d23791bca564c1",
+    "best_model.pt": "5488e3aa1ba01ab11e42b565984d0daf615cf407a67bc571adf3a221c00e1e7c"
+  }
+}

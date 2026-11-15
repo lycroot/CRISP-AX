@@ -1,0 +1,5082 @@
+{
+  "started_at": "2026-11-11T18:51:25.483941+08:00",
+  "task_root": "source-ref/P001548",
+  "backend_source_files_verified": 30,
+  "backend_source_sha256": {
+    "axhome_video/__init__.py": "7330d7428c782ebb06ee7dccba0676bb337f02b59a184ab196c801abedc2c625",
+    "axhome_video/aggregate.py": "01edb1053f33e2f09d3a7e4d3e3ab923b7ad9926f99e333f6a30a69ebfe46f1c",
+    "axhome_video/cache.py": "15986796eff948a628b1db56e31900fe32cb3f220b52845b419b56800d0fc2be",
+    "axhome_video/cli.py": "dd22fedc3c653586baac1d223ef9b1c7ac885a535df46e98b8bc84924ab6ee1b",
+    "axhome_video/data.py": "a5ee6f4cfac6695355e5deca6deb2e99427769d60d23cc6fe68e12864ac9654b",
+    "axhome_video/metrics.py": "9f3ef59f1618e886b0add341e02cac88baf0b492d77008c0883277543990f611",
+    "axhome_video/model.py": "b64a785232ac9dc3284f129e9d480ccdfe9bb07ae06a038dbeefd82ed601daff",
+    "axhome_video/runtime.py": "f195987c24bfef0b83a11184900a0e09a6936120fe6f8df85ef964f39a554176",
+    "axhome_video/splits.py": "e94eb9c6f2f4d633494adadacc14da91a945e6be6f39679c8abdf8904616a9f3",
+    "axhome_video/torch_data.py": "75d33b36ec53dbc49ee99deb8f8a97fe3c612b6852c5a64c83821b5bf0b485c4",
+    "axhome_video/training.py": "712d8297d8f9b02a81dcde220cb7bcfc59eaa684c657111c4988abba5d9765d2",
+    "build_cache.py": "ec57ffb7cded74ddd44f41b5363a60aeb095fd90eb8c6461cadb0a2e686e5da5",
+    "inspect_dataset.py": "480c89ed6764f6418cb94625050a4f805a50e5bd9fbb5f95a82efb9d60195534",
+    "run_in_domain.py": "97c2f20550455a6d7ba90e69938cb63cd5f86e4976cffdb58d13889101c13b6a",
+    "run_loso.py": "38889a302b89e9edee9e58499778cff7fe59f21ea99f34329749b91684b7123e",
+    "tests/__init__.py": "6d7635aea6790b92d0285d33b6e0b0531b3510e39a4f6c8a5dc9bcebcab3ee8c",
+    "tests/_fixtures.py": "56d643799990b997ebbe14f4a1ccb4c5c863aa99a033a693c4e25a3def07f0ba",
+    "tests/test_aggregate.py": "f02b116072fa2092cc64043fcc864413f09d3be4fbeb9ae791e77e937ae45e5e",
+    "tests/test_architectures.py": "f8ad1bdb1dbb69333abe1a7a7aa2e2c84d4106f0f7538b39926cf8511af681e0",
+    "tests/test_batch_cli.py": "10617e8b1acf6bd43bc8479b7c424d4c39391443f34f7ffcc1c6b34948e00a52",
+    "tests/test_build_cache_cli.py": "5a2c2fab8298f44a4a83f878d60661d8c9b1935d797dbbf6ccc86ca30d58ae3c",
+    "tests/test_cache.py": "afdc8b4cf793f7e5cee3ac5ae7f42d1f95d2cd2e8a3bac4b7ebec0baf64a98bd",
+    "tests/test_data_splits.py": "b43d9e6cd3dc2340b1e79b20011ed3719d17a4b95569d7beb5e082ee75913ff0",
+    "tests/test_inspect_dataset.py": "ae5c39d028859ac578d3f6dbf0b437e396c9fab19a3230a7e4e9a9487e5dcfe6",
+    "tests/test_metrics.py": "064c6238677277f9588dba6e0dfbca0f6c07e8949e74c6e84cbc3fef526d484d",
+    "tests/test_runtime.py": "8967e92eefb776cba06aedd09c5a446e91208b8ab086ffcd9ed9b91b0532a324",
+    "tests/test_torch_model.py": "514c81475ea073e93fb5123f6571915dfac53073bea268f4bb07e8acc1bad3b6",
+    "tests/test_training_smoke.py": "6e4c749ef0bf72308eeb08f11e980f1f0a941a97684c7e218da869a569fbbb3a",
+    "train_fold.py": "6c4299fd55a218dd3bd810dae764158118158d0d91719bf11ca9496c521ddfb3",
+    "train_in_domain.py": "93323cee00fc7eb71e7d3f207e221cd65f9efe61578821392b041c6a05b894b9"
+  },
+  "runner_sha256": "f505d700524077fca79ab886b82c7cf82e574ead8e4f30f589d2944215da7c62",
+  "metadata": {
+    "samples_checked": 3638,
+    "identity_mismatches": [],
+    "raw_source_paths": 35,
+    "overlapping_frame_intervals": [],
+    "sources_with_multiple_person_ids": {}
+  },
+  "duplicates": {
+    "group_counts": {
+      "video_bytes": 0,
+      "cache_files": 0,
+      "decoded_full_clips": 0,
+      "model_center_crop_clips": 0,
+      "individual_center_frames": 0,
+      "resolved_video_paths": 0
+    },
+    "groups": {
+      "video_bytes": [],
+      "cache_files": [],
+      "decoded_full_clips": [],
+      "model_center_crop_clips": [],
+      "individual_center_frames": [],
+      "resolved_video_paths": []
+    }
+  },
+  "runs": [
+    {
+      "run_id": "E1_test_P01_P02_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 246,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "post_fall_wave": 61,
+            "sit_down": 65,
+            "fall_like": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 10.548005104064941,
+          "median_rmse": 15.986316680908203,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S13_P04_fall_like_face_rx_E1_clean_none_R002",
+              "train_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.548005104064941,
+              "query_action": "fall_like",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P01_P02_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S13_P04_fall_like_face_rx_E1_clean_none_R001",
+              "train_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.72429084777832,
+              "query_action": "fall_like",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P01_P02_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S13_P04_post_fall_wave_face_tx_E1_clean_none_R001",
+              "train_id": "S14_P05_post_fall_wave_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 10.796411514282227,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P01_P02_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 13.980828285217285,
+          "median_rmse": 17.084426879882812,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+              "train_id": "S29_P10_sit_down_face_rx_E1_clean_none_R008",
+              "thumbnail_rmse_0_255": 13.980828285217285,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P01_P02_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R002",
+              "train_id": "S29_P10_sit_down_face_rx_E1_clean_none_R008",
+              "thumbnail_rmse_0_255": 14.026018142700195,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P01_P02_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R006",
+              "train_id": "S29_P10_sit_down_face_rx_E1_clean_none_R008",
+              "thumbnail_rmse_0_255": 14.038080215454102,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P01_P02_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E1_test_P01_P02_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 246,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "post_fall_wave": 61,
+            "sit_down": 65,
+            "fall_like": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.6444730758667,
+          "median_rmse": 22.076034545898438,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R011",
+              "thumbnail_rmse_0_255": 11.6444730758667,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P01_P02_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R009",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R011",
+              "thumbnail_rmse_0_255": 11.696687698364258,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P01_P02_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R015",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R013",
+              "thumbnail_rmse_0_255": 11.710927963256836,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P01_P02_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 38.269535064697266,
+          "median_rmse": 41.100833892822266,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S06_P02_sit_down_side_rx_E1_clean_none_R004",
+              "train_id": "S22_P07_fall_like_cross_link_E3_clean_none_R020",
+              "thumbnail_rmse_0_255": 38.269535064697266,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P01_P02_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S06_P02_sit_down_face_tx_E1_clean_none_R003",
+              "train_id": "S22_P07_fall_like_cross_link_E3_clean_none_R020",
+              "thumbnail_rmse_0_255": 38.29749298095703,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P01_P02_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S06_P02_sit_down_face_tx_E1_clean_none_R001",
+              "train_id": "S22_P07_fall_like_cross_link_E3_clean_none_R020",
+              "thumbnail_rmse_0_255": 38.31462478637695,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P01_P02_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E1_test_P03_P04_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "fall_like": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 238,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 59,
+            "post_fall_wave": 60,
+            "sit_down": 59,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 10.908712387084961,
+          "median_rmse": 16.180723190307617,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R001",
+              "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.908712387084961,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P03_P04_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R002",
+              "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.01632308959961,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P03_P04_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R005",
+              "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.08583927154541,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P03_P04_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 11.18127155303955,
+          "median_rmse": 14.687809944152832,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S08_P03_sit_down_face_tx_E1_clean_none_R001",
+              "train_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+              "thumbnail_rmse_0_255": 11.18127155303955,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P03_P04_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "train_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+              "thumbnail_rmse_0_255": 11.224043846130371,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P03_P04_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S08_P03_sit_down_face_tx_E1_clean_none_R005",
+              "train_id": "S00_P02_sit_down_face_rx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.258330345153809,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P03_P04_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E1_test_P03_P04_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 238,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 59,
+            "post_fall_wave": 60,
+            "sit_down": 59,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 27.93071746826172,
+          "median_rmse": 34.97663116455078,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S17_P06_post_fall_wave_cross_link_E3_clean_none_R023",
+              "train_id": "S31_P10_fall_like_cross_link_E3_clean_none_R013",
+              "thumbnail_rmse_0_255": 27.93071746826172,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P03_P04_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S17_P06_post_fall_wave_cross_link_E3_clean_none_R020",
+              "train_id": "S31_P10_fall_like_cross_link_E3_clean_none_R013",
+              "thumbnail_rmse_0_255": 27.948986053466797,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P03_P04_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S17_P06_post_fall_wave_cross_link_E3_clean_none_R019",
+              "train_id": "S31_P10_fall_like_cross_link_E3_clean_none_R013",
+              "thumbnail_rmse_0_255": 27.958675384521484,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P03_P04_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 37.51874542236328,
+          "median_rmse": 40.555389404296875,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S08_P03_sit_down_face_tx_E1_clean_none_R005",
+              "train_id": "S22_P07_fall_like_cross_link_E3_clean_none_R020",
+              "thumbnail_rmse_0_255": 37.51874542236328,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P03_P04_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S08_P03_sit_down_face_tx_E1_clean_none_R004",
+              "train_id": "S22_P07_fall_like_cross_link_E3_clean_none_R020",
+              "thumbnail_rmse_0_255": 37.65876007080078,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P03_P04_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S08_P03_sit_down_face_tx_E1_clean_none_R001",
+              "train_id": "S22_P07_fall_like_cross_link_E3_clean_none_R020",
+              "thumbnail_rmse_0_255": 37.70209503173828,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P03_P04_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E1_test_P05_P06_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "fall_like": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.410429954528809,
+          "median_rmse": 16.588577270507812,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R019",
+              "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.410429954528809,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P05_P06_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R022",
+              "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.452801704406738,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P05_P06_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R015",
+              "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.459393501281738,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P05_P06_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 10.548005104064941,
+          "median_rmse": 16.439899444580078,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R002",
+              "train_id": "S13_P04_fall_like_face_rx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.548005104064941,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P05_P06_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R004",
+              "train_id": "S13_P04_fall_like_face_rx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.583989143371582,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P05_P06_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R003",
+              "train_id": "S13_P04_fall_like_face_rx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.605128288269043,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E1_test_P05_P06_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E1_test_P05_P06_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.6444730758667,
+          "median_rmse": 31.75666046142578,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R011",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.6444730758667,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P05_P06_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R013",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.648497581481934,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P05_P06_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R014",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.847776412963867,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P05_P06_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 36.12103271484375,
+          "median_rmse": 39.485198974609375,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S19_P06_stand_up_side_rx_E1_clean_none_R004",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R006",
+              "thumbnail_rmse_0_255": 36.12103271484375,
+              "query_action": "stand_up",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P05_P06_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S19_P06_stand_up_side_rx_E1_clean_none_R003",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R006",
+              "thumbnail_rmse_0_255": 36.23649215698242,
+              "query_action": "stand_up",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P05_P06_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S19_P06_stand_up_side_rx_E1_clean_none_R005",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R006",
+              "thumbnail_rmse_0_255": 36.34764099121094,
+              "query_action": "stand_up",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P05_P06_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E1_test_P07_P08_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "fall_like": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 249,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 65,
+            "post_fall_wave": 64,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 13.566963195800781,
+          "median_rmse": 16.62358856201172,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S29_P10_sit_down_face_tx_E1_clean_none_R003",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 13.566963195800781,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P07_P08_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S29_P10_sit_down_face_tx_E1_clean_none_R005",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 13.574639320373535,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P07_P08_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S29_P10_sit_down_face_tx_E1_clean_none_R002",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 13.667937278747559,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P07_P08_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 10.908712387084961,
+          "median_rmse": 20.64847183227539,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+              "train_id": "S19_P06_sit_down_side_rx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 10.908712387084961,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P07_P08_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S20_P07_sit_down_face_tx_E1_clean_none_R005",
+              "train_id": "S19_P06_sit_down_side_rx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 10.94565200805664,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P07_P08_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S20_P07_sit_down_face_tx_E1_clean_none_R004",
+              "train_id": "S19_P06_sit_down_side_rx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 10.967755317687988,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P07_P08_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E1_test_P07_P08_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 249,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 65,
+            "post_fall_wave": 64,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 18.24072265625,
+          "median_rmse": 24.15056800842285,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S27_P09_stand_up_side_link_E2_clean_none_R025",
+              "train_id": "S09_P03_stand_up_side_link_E2_clean_none_R011",
+              "thumbnail_rmse_0_255": 18.24072265625,
+              "query_action": "stand_up",
+              "train_action": "stand_up",
+              "run_id": "E1_test_P07_P08_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S27_P09_stand_up_side_link_E2_clean_none_R011",
+              "train_id": "S09_P03_stand_up_side_link_E2_clean_none_R011",
+              "thumbnail_rmse_0_255": 18.6516170501709,
+              "query_action": "stand_up",
+              "train_action": "stand_up",
+              "run_id": "E1_test_P07_P08_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R004",
+              "train_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R029",
+              "thumbnail_rmse_0_255": 18.664108276367188,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P07_P08_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 33.606719970703125,
+          "median_rmse": 35.40245056152344,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S20_P07_sit_down_side_rx_E1_clean_none_R002",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R006",
+              "thumbnail_rmse_0_255": 33.606719970703125,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P07_P08_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S20_P07_sit_down_side_rx_E1_clean_none_R003",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R006",
+              "thumbnail_rmse_0_255": 33.63088607788086,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P07_P08_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S20_P07_sit_down_side_rx_E1_clean_none_R004",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R006",
+              "thumbnail_rmse_0_255": 33.63793182373047,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P07_P08_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E1_test_P09_P10_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "fall_like": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.18127155303955,
+          "median_rmse": 15.882213592529297,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 11.18127155303955,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P09_P10_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R002",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 11.202445983886719,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P09_P10_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R005",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 11.227988243103027,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P09_P10_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 11.410429954528809,
+          "median_rmse": 14.834365844726562,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "train_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.410429954528809,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P09_P10_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R019",
+              "train_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.449162483215332,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P09_P10_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R015",
+              "train_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.473701477050781,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E1_test_P09_P10_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E1_test_P09_P10_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E2",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 18.184242248535156,
+          "median_rmse": 31.533462524414062,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S07_P02_sit_down_side_link_E2_clean_none_R019",
+              "train_id": "S09_P03_sit_down_side_link_E2_clean_none_R028",
+              "thumbnail_rmse_0_255": 18.184242248535156,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P09_P10_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S07_P02_sit_down_side_link_E2_clean_none_R014",
+              "train_id": "S09_P03_sit_down_side_link_E2_clean_none_R028",
+              "thumbnail_rmse_0_255": 18.353445053100586,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P09_P10_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S07_P02_sit_down_side_link_E2_clean_none_R015",
+              "train_id": "S09_P03_sit_down_side_link_E2_clean_none_R019",
+              "thumbnail_rmse_0_255": 18.56926727294922,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P09_P10_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 33.447566986083984,
+          "median_rmse": 35.42877197265625,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S29_P10_sit_down_side_rx_E1_clean_none_R005",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R029",
+              "thumbnail_rmse_0_255": 33.447566986083984,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P09_P10_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S29_P10_sit_down_side_rx_E1_clean_none_R003",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R029",
+              "thumbnail_rmse_0_255": 33.51927185058594,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P09_P10_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S29_P10_sit_down_side_rx_E1_clean_none_R004",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R029",
+              "thumbnail_rmse_0_255": 33.565311431884766,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E1_test_P09_P10_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P01_P02_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 246,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 66,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.62880802154541,
+          "median_rmse": 19.90227508544922,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R012",
+              "thumbnail_rmse_0_255": 11.62880802154541,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P01_P02_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R007",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R012",
+              "thumbnail_rmse_0_255": 11.652521133422852,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P01_P02_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R005",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R012",
+              "thumbnail_rmse_0_255": 11.670832633972168,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P01_P02_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 21.306665420532227,
+          "median_rmse": 26.88623809814453,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S07_P02_post_fall_wave_side_link_E2_clean_none_R002",
+              "train_id": "S30_P10_post_fall_wave_side_link_E2_clean_none_R031",
+              "thumbnail_rmse_0_255": 21.306665420532227,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P01_P02_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S07_P02_post_fall_wave_side_link_E2_clean_none_R011",
+              "train_id": "S30_P10_post_fall_wave_side_link_E2_clean_none_R031",
+              "thumbnail_rmse_0_255": 21.34098243713379,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P01_P02_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S07_P02_post_fall_wave_side_link_E2_clean_none_R010",
+              "train_id": "S30_P10_post_fall_wave_side_link_E2_clean_none_R031",
+              "thumbnail_rmse_0_255": 21.346837997436523,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P01_P02_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P01_P02_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 246,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 66,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 10.72429084777832,
+          "median_rmse": 19.051599502563477,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S13_P04_fall_like_face_rx_E1_clean_none_R001",
+              "train_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.72429084777832,
+              "query_action": "fall_like",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P01_P02_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S13_P04_post_fall_wave_face_tx_E1_clean_none_R002",
+              "train_id": "S14_P05_post_fall_wave_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.082079887390137,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P01_P02_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S13_P04_post_fall_wave_face_rx_E1_clean_none_R010",
+              "train_id": "S14_P05_post_fall_wave_face_tx_E1_clean_none_R005",
+              "thumbnail_rmse_0_255": 11.216153144836426,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P01_P02_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 46.05742645263672,
+          "median_rmse": 50.119625091552734,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S00_P01_fall_like_side_link_E2_clean_none_R002",
+              "train_id": "S22_P07_fall_like_cross_link_E3_clean_none_R019",
+              "thumbnail_rmse_0_255": 46.05742645263672,
+              "query_action": "fall_like",
+              "train_action": "fall_like",
+              "run_id": "E2_test_P01_P02_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S00_P01_fall_like_side_link_E2_clean_none_R003",
+              "train_id": "S22_P07_fall_like_cross_link_E3_clean_none_R019",
+              "thumbnail_rmse_0_255": 46.615447998046875,
+              "query_action": "fall_like",
+              "train_action": "fall_like",
+              "run_id": "E2_test_P01_P02_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S00_P01_fall_like_side_link_E2_clean_none_R005",
+              "train_id": "S22_P07_fall_like_cross_link_E3_clean_none_R019",
+              "thumbnail_rmse_0_255": 46.62773513793945,
+              "query_action": "fall_like",
+              "train_action": "fall_like",
+              "run_id": "E2_test_P01_P02_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P03_P04_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 241,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 61,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 28.889245986938477,
+          "median_rmse": 33.991607666015625,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S15_P05_post_fall_wave_side_link_E2_clean_none_R014",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R013",
+              "thumbnail_rmse_0_255": 28.889245986938477,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P03_P04_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S15_P05_post_fall_wave_side_link_E2_clean_none_R018",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R013",
+              "thumbnail_rmse_0_255": 28.96684455871582,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P03_P04_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S15_P05_post_fall_wave_side_link_E2_clean_none_R017",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R013",
+              "thumbnail_rmse_0_255": 28.977182388305664,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P03_P04_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 11.62880802154541,
+          "median_rmse": 19.29351234436035,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R012",
+              "thumbnail_rmse_0_255": 11.62880802154541,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P03_P04_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R007",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R012",
+              "thumbnail_rmse_0_255": 11.652521133422852,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P03_P04_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R005",
+              "train_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R012",
+              "thumbnail_rmse_0_255": 11.670832633972168,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P03_P04_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P03_P04_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "fall_like": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 241,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 61,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 10.908712387084961,
+          "median_rmse": 23.74016571044922,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R001",
+              "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.908712387084961,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P03_P04_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R003",
+              "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.09499740600586,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P03_P04_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S19_P06_stand_up_side_rx_E1_clean_none_R005",
+              "train_id": "S20_P07_sit_down_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.553092956542969,
+              "query_action": "stand_up",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P03_P04_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 39.517696380615234,
+          "median_rmse": 43.111412048339844,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S12_P04_sit_down_side_link_E2_clean_none_R012",
+              "train_id": "S29_P10_fall_like_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 39.517696380615234,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E2_test_P03_P04_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S12_P04_sit_down_side_link_E2_clean_none_R007",
+              "train_id": "S29_P10_fall_like_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 39.6094856262207,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E2_test_P03_P04_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S12_P04_sit_down_side_link_E2_clean_none_R009",
+              "train_id": "S29_P10_fall_like_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 39.74711608886719,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E2_test_P03_P04_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P05_P06_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.62880802154541,
+          "median_rmse": 32.36617660522461,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R012",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.62880802154541,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P05_P06_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R011",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.6444730758667,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P05_P06_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R013",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.648497581481934,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P05_P06_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 25.010101318359375,
+          "median_rmse": 32.54927444458008,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S15_P05_post_fall_wave_side_link_E2_clean_none_R014",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R027",
+              "thumbnail_rmse_0_255": 25.010101318359375,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P05_P06_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S15_P05_post_fall_wave_side_link_E2_clean_none_R017",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R027",
+              "thumbnail_rmse_0_255": 25.103742599487305,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P05_P06_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S15_P05_post_fall_wave_side_link_E2_clean_none_R018",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R027",
+              "thumbnail_rmse_0_255": 25.11598014831543,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P05_P06_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P05_P06_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "fall_like": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.410429954528809,
+          "median_rmse": 23.676776885986328,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R019",
+              "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.410429954528809,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P05_P06_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R004",
+              "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.48595142364502,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P05_P06_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R020",
+              "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.511995315551758,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P05_P06_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 41.92757797241211,
+          "median_rmse": 50.77836608886719,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S15_P05_post_fall_wave_side_link_E2_clean_none_R030",
+              "train_id": "S28_P09_sit_down_cross_link_E3_clean_none_R008",
+              "thumbnail_rmse_0_255": 41.92757797241211,
+              "query_action": "post_fall_wave",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P05_P06_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S15_P05_post_fall_wave_side_link_E2_clean_none_R029",
+              "train_id": "S28_P09_sit_down_cross_link_E3_clean_none_R008",
+              "thumbnail_rmse_0_255": 42.10286331176758,
+              "query_action": "post_fall_wave",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P05_P06_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S15_P05_post_fall_wave_side_link_E2_clean_none_R028",
+              "train_id": "S28_P09_sit_down_cross_link_E3_clean_none_R008",
+              "thumbnail_rmse_0_255": 42.1486701965332,
+              "query_action": "post_fall_wave",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P05_P06_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P07_P08_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 245,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 62,
+            "post_fall_wave": 63,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 17.53240966796875,
+          "median_rmse": 23.313701629638672,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S27_P09_stand_up_side_link_E2_clean_none_R023",
+              "train_id": "S09_P03_stand_up_side_link_E2_clean_none_R002",
+              "thumbnail_rmse_0_255": 17.53240966796875,
+              "query_action": "stand_up",
+              "train_action": "stand_up",
+              "run_id": "E2_test_P07_P08_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S27_P09_stand_up_side_link_E2_clean_none_R015",
+              "train_id": "S09_P03_stand_up_side_link_E2_clean_none_R002",
+              "thumbnail_rmse_0_255": 17.8182373046875,
+              "query_action": "stand_up",
+              "train_action": "stand_up",
+              "run_id": "E2_test_P07_P08_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S27_P09_stand_up_side_link_E2_clean_none_R024",
+              "train_id": "S09_P03_stand_up_side_link_E2_clean_none_R002",
+              "thumbnail_rmse_0_255": 17.97538948059082,
+              "query_action": "stand_up",
+              "train_action": "stand_up",
+              "run_id": "E2_test_P07_P08_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 11.624775886535645,
+          "median_rmse": 27.97636604309082,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R003",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R007",
+              "thumbnail_rmse_0_255": 11.624775886535645,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P07_P08_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R012",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.62880802154541,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P07_P08_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R011",
+              "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R019",
+              "thumbnail_rmse_0_255": 11.6444730758667,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P07_P08_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P07_P08_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "fall_like": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 245,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 62,
+            "post_fall_wave": 63,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 13.574639320373535,
+          "median_rmse": 19.281452178955078,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S29_P10_sit_down_face_tx_E1_clean_none_R005",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 13.574639320373535,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P07_P08_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S29_P10_sit_down_face_tx_E1_clean_none_R002",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 13.75814151763916,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P07_P08_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S29_P10_sit_down_face_rx_E1_clean_none_R010",
+              "train_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+              "thumbnail_rmse_0_255": 13.984925270080566,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P07_P08_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 41.66789627075195,
+          "median_rmse": 44.13261413574219,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S21_P07_sit_down_side_link_E2_clean_none_R010",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R014",
+              "thumbnail_rmse_0_255": 41.66789627075195,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P07_P08_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S21_P07_sit_down_side_link_E2_clean_none_R028",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R014",
+              "thumbnail_rmse_0_255": 41.6683349609375,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P07_P08_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S21_P07_sit_down_side_link_E2_clean_none_R007",
+              "train_id": "S11_P04_sit_down_cross_link_E3_clean_none_R014",
+              "thumbnail_rmse_0_255": 41.688201904296875,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P07_P08_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P09_P10_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 245,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 63,
+            "post_fall_wave": 62,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 17.925626754760742,
+          "median_rmse": 25.99080467224121,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S07_P02_sit_down_side_link_E2_clean_none_R019",
+              "train_id": "S09_P03_sit_down_side_link_E2_clean_none_R025",
+              "thumbnail_rmse_0_255": 17.925626754760742,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P09_P10_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S07_P02_sit_down_side_link_E2_clean_none_R016",
+              "train_id": "S09_P03_sit_down_side_link_E2_clean_none_R008",
+              "thumbnail_rmse_0_255": 18.125,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P09_P10_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S07_P02_sit_down_side_link_E2_clean_none_R014",
+              "train_id": "S09_P03_sit_down_side_link_E2_clean_none_R025",
+              "thumbnail_rmse_0_255": 18.126293182373047,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P09_P10_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 17.53240966796875,
+          "median_rmse": 24.420150756835938,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S27_P09_stand_up_side_link_E2_clean_none_R023",
+              "train_id": "S09_P03_stand_up_side_link_E2_clean_none_R002",
+              "thumbnail_rmse_0_255": 17.53240966796875,
+              "query_action": "stand_up",
+              "train_action": "stand_up",
+              "run_id": "E2_test_P09_P10_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S27_P09_stand_up_side_link_E2_clean_none_R015",
+              "train_id": "S09_P03_stand_up_side_link_E2_clean_none_R002",
+              "thumbnail_rmse_0_255": 17.8182373046875,
+              "query_action": "stand_up",
+              "train_action": "stand_up",
+              "run_id": "E2_test_P09_P10_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S27_P09_stand_up_side_link_E2_clean_none_R024",
+              "train_id": "S09_P03_stand_up_side_link_E2_clean_none_R002",
+              "thumbnail_rmse_0_255": 17.97538948059082,
+              "query_action": "stand_up",
+              "train_action": "stand_up",
+              "run_id": "E2_test_P09_P10_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E2_test_P09_P10_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E1",
+            "E3"
+          ],
+          "classes": {
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "fall_like": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 245,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 63,
+            "post_fall_wave": 62,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.224043846130371,
+          "median_rmse": 25.505393981933594,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.224043846130371,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P09_P10_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R002",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.258330345153809,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P09_P10_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R006",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.474382400512695,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E2_test_P09_P10_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 39.23918151855469,
+          "median_rmse": 44.86582946777344,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S30_P10_sit_down_side_link_E2_clean_none_R002",
+              "train_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R025",
+              "thumbnail_rmse_0_255": 39.23918151855469,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P09_P10_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S30_P10_sit_down_side_link_E2_clean_none_R017",
+              "train_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R025",
+              "thumbnail_rmse_0_255": 39.35204315185547,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P09_P10_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S30_P10_sit_down_side_link_E2_clean_none_R020",
+              "train_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R025",
+              "thumbnail_rmse_0_255": 39.374603271484375,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E2_test_P09_P10_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P01_P02_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 18.42496109008789,
+          "median_rmse": 24.41503143310547,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R030",
+              "train_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R003",
+              "thumbnail_rmse_0_255": 18.42496109008789,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P01_P02_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R029",
+              "train_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R003",
+              "thumbnail_rmse_0_255": 18.432025909423828,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P01_P02_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R028",
+              "train_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R003",
+              "thumbnail_rmse_0_255": 18.485214233398438,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P01_P02_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 30.131309509277344,
+          "median_rmse": 40.77758026123047,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S05_P02_sit_down_cross_link_E3_clean_none_R020",
+              "train_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R015",
+              "thumbnail_rmse_0_255": 30.131309509277344,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P01_P02_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S05_P02_sit_down_cross_link_E3_clean_none_R013",
+              "train_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R015",
+              "thumbnail_rmse_0_255": 30.237945556640625,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P01_P02_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S05_P02_sit_down_cross_link_E3_clean_none_R003",
+              "train_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R015",
+              "thumbnail_rmse_0_255": 30.27547264099121,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P01_P02_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P01_P02_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 10.72429084777832,
+          "median_rmse": 17.49782943725586,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S13_P04_fall_like_face_rx_E1_clean_none_R001",
+              "train_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.72429084777832,
+              "query_action": "fall_like",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P01_P02_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S13_P04_post_fall_wave_face_tx_E1_clean_none_R002",
+              "train_id": "S14_P05_post_fall_wave_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.082079887390137,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P01_P02_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S13_P04_post_fall_wave_face_rx_E1_clean_none_R010",
+              "train_id": "S14_P05_post_fall_wave_face_tx_E1_clean_none_R005",
+              "thumbnail_rmse_0_255": 11.216153144836426,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P01_P02_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 35.63303756713867,
+          "median_rmse": 41.671348571777344,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S05_P02_sit_down_cross_link_E3_clean_none_R003",
+              "train_id": "S25_P08_fall_like_side_rx_E1_clean_none_R003",
+              "thumbnail_rmse_0_255": 35.63303756713867,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P01_P02_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S05_P02_sit_down_cross_link_E3_clean_none_R027",
+              "train_id": "S25_P08_fall_like_side_rx_E1_clean_none_R003",
+              "thumbnail_rmse_0_255": 35.656639099121094,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P01_P02_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S05_P02_sit_down_cross_link_E3_clean_none_R002",
+              "train_id": "S25_P08_fall_like_side_rx_E1_clean_none_R003",
+              "thumbnail_rmse_0_255": 35.69641876220703,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P01_P02_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P03_P04_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 27.897132873535156,
+          "median_rmse": 38.19692611694336,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S17_P06_post_fall_wave_cross_link_E3_clean_none_R018",
+              "train_id": "S31_P10_fall_like_cross_link_E3_clean_none_R013",
+              "thumbnail_rmse_0_255": 27.897132873535156,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P03_P04_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S17_P06_post_fall_wave_cross_link_E3_clean_none_R023",
+              "train_id": "S31_P10_fall_like_cross_link_E3_clean_none_R013",
+              "thumbnail_rmse_0_255": 27.93071746826172,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P03_P04_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S17_P06_post_fall_wave_cross_link_E3_clean_none_R010",
+              "train_id": "S31_P10_fall_like_cross_link_E3_clean_none_R013",
+              "thumbnail_rmse_0_255": 27.943674087524414,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P03_P04_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 18.42496109008789,
+          "median_rmse": 24.3989200592041,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R030",
+              "train_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R003",
+              "thumbnail_rmse_0_255": 18.42496109008789,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P03_P04_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R029",
+              "train_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R003",
+              "thumbnail_rmse_0_255": 18.432025909423828,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P03_P04_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R028",
+              "train_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R003",
+              "thumbnail_rmse_0_255": 18.485214233398438,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P03_P04_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P03_P04_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P07",
+            "P08",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P03",
+            "P04"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 10.908712387084961,
+          "median_rmse": 24.258230209350586,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R001",
+              "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 10.908712387084961,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P03_P04_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R003",
+              "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.09499740600586,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P03_P04_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S19_P06_stand_up_side_rx_E1_clean_none_R005",
+              "train_id": "S20_P07_sit_down_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.553092956542969,
+              "query_action": "stand_up",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P03_P04_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 33.41757583618164,
+          "median_rmse": 39.643959045410156,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S11_P04_sit_down_cross_link_E3_clean_none_R023",
+              "train_id": "S29_P10_sit_down_side_rx_E1_clean_none_R003",
+              "thumbnail_rmse_0_255": 33.41757583618164,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P03_P04_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S11_P04_sit_down_cross_link_E3_clean_none_R013",
+              "train_id": "S29_P10_sit_down_side_rx_E1_clean_none_R003",
+              "thumbnail_rmse_0_255": 33.425758361816406,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P03_P04_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S11_P04_sit_down_cross_link_E3_clean_none_R029",
+              "train_id": "S29_P10_sit_down_side_rx_E1_clean_none_R003",
+              "thumbnail_rmse_0_255": 33.51927185058594,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P03_P04_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P05_P06_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 24.30984878540039,
+          "median_rmse": 31.809492111206055,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R015",
+              "train_id": "S11_P04_post_fall_wave_cross_link_E3_clean_none_R011",
+              "thumbnail_rmse_0_255": 24.30984878540039,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P05_P06_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R023",
+              "train_id": "S11_P04_post_fall_wave_cross_link_E3_clean_none_R011",
+              "thumbnail_rmse_0_255": 24.372861862182617,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P05_P06_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R027",
+              "train_id": "S11_P04_post_fall_wave_cross_link_E3_clean_none_R011",
+              "thumbnail_rmse_0_255": 24.402013778686523,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P05_P06_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 27.897132873535156,
+          "median_rmse": 38.19692611694336,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S17_P06_post_fall_wave_cross_link_E3_clean_none_R018",
+              "train_id": "S31_P10_fall_like_cross_link_E3_clean_none_R013",
+              "thumbnail_rmse_0_255": 27.897132873535156,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P05_P06_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S17_P06_post_fall_wave_cross_link_E3_clean_none_R023",
+              "train_id": "S31_P10_fall_like_cross_link_E3_clean_none_R013",
+              "thumbnail_rmse_0_255": 27.93071746826172,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P05_P06_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S17_P06_post_fall_wave_cross_link_E3_clean_none_R010",
+              "train_id": "S31_P10_fall_like_cross_link_E3_clean_none_R013",
+              "thumbnail_rmse_0_255": 27.943674087524414,
+              "query_action": "post_fall_wave",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P05_P06_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P05_P06_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 240,
+          "people": [
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.410429954528809,
+          "median_rmse": 20.42605972290039,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R019",
+              "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.410429954528809,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P05_P06_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R004",
+              "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.48595142364502,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P05_P06_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R020",
+              "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+              "thumbnail_rmse_0_255": 11.511995315551758,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P05_P06_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 43.37281036376953,
+          "median_rmse": 51.98134231567383,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S17_P06_sit_down_cross_link_E3_clean_none_R002",
+              "train_id": "S08_P03_post_fall_wave_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 43.37281036376953,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P05_P06_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S17_P06_sit_down_cross_link_E3_clean_none_R003",
+              "train_id": "S08_P03_post_fall_wave_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 43.43568420410156,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P05_P06_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S17_P06_sit_down_cross_link_E3_clean_none_R011",
+              "train_id": "S08_P03_post_fall_wave_face_tx_E1_clean_none_R001",
+              "thumbnail_rmse_0_255": 43.4490852355957,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P05_P06_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P07_P08_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 245,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 65
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 18.42496109008789,
+          "median_rmse": 27.85660743713379,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R003",
+              "train_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R030",
+              "thumbnail_rmse_0_255": 18.42496109008789,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P07_P08_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R004",
+              "train_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R030",
+              "thumbnail_rmse_0_255": 18.64386558532715,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P07_P08_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R009",
+              "train_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R030",
+              "thumbnail_rmse_0_255": 18.785938262939453,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P07_P08_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 24.30984878540039,
+          "median_rmse": 33.72174835205078,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R015",
+              "train_id": "S11_P04_post_fall_wave_cross_link_E3_clean_none_R011",
+              "thumbnail_rmse_0_255": 24.30984878540039,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P07_P08_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R023",
+              "train_id": "S11_P04_post_fall_wave_cross_link_E3_clean_none_R011",
+              "thumbnail_rmse_0_255": 24.372861862182617,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P07_P08_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S22_P07_post_fall_wave_cross_link_E3_clean_none_R027",
+              "train_id": "S11_P04_post_fall_wave_cross_link_E3_clean_none_R011",
+              "thumbnail_rmse_0_255": 24.402013778686523,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P07_P08_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P07_P08_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 245,
+          "people": [
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 60,
+            "sit_down": 60,
+            "stand_up": 65
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 13.574639320373535,
+          "median_rmse": 19.49492073059082,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S29_P10_sit_down_face_tx_E1_clean_none_R005",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 13.574639320373535,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P07_P08_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S29_P10_sit_down_face_tx_E1_clean_none_R002",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 13.75814151763916,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P07_P08_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S29_P10_sit_down_face_rx_E1_clean_none_R010",
+              "train_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+              "thumbnail_rmse_0_255": 13.984925270080566,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P07_P08_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 37.51874542236328,
+          "median_rmse": 43.489013671875,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S22_P07_fall_like_cross_link_E3_clean_none_R020",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R005",
+              "thumbnail_rmse_0_255": 37.51874542236328,
+              "query_action": "fall_like",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P07_P08_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S22_P07_fall_like_cross_link_E3_clean_none_R021",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R005",
+              "thumbnail_rmse_0_255": 37.76551818847656,
+              "query_action": "fall_like",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P07_P08_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S22_P07_fall_like_cross_link_E3_clean_none_R005",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R005",
+              "thumbnail_rmse_0_255": 38.20108413696289,
+              "query_action": "fall_like",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P07_P08_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P09_P10_seen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 243,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 63,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 26.02482795715332,
+          "median_rmse": 40.37314224243164,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S05_P02_sit_down_cross_link_E3_clean_none_R020",
+              "train_id": "S11_P04_post_fall_wave_cross_link_E3_clean_none_R014",
+              "thumbnail_rmse_0_255": 26.02482795715332,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P09_P10_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S05_P02_sit_down_cross_link_E3_clean_none_R013",
+              "train_id": "S11_P04_post_fall_wave_cross_link_E3_clean_none_R014",
+              "thumbnail_rmse_0_255": 26.050132751464844,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P09_P10_seen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S05_P02_sit_down_cross_link_E3_clean_none_R003",
+              "train_id": "S11_P04_post_fall_wave_cross_link_E3_clean_none_R014",
+              "thumbnail_rmse_0_255": 26.19717025756836,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P09_P10_seen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 18.42496109008789,
+          "median_rmse": 27.614723205566406,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R003",
+              "train_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R030",
+              "thumbnail_rmse_0_255": 18.42496109008789,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P09_P10_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R004",
+              "train_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R030",
+              "thumbnail_rmse_0_255": 18.64386558532715,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P09_P10_seen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R001",
+              "train_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R029",
+              "thumbnail_rmse_0_255": 18.738052368164062,
+              "query_action": "post_fall_wave",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P09_P10_seen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "E3_test_P09_P10_unseen_env",
+      "parts": {
+        "train": {
+          "samples": 672,
+          "people": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 168,
+            "post_fall_wave": 168,
+            "sit_down": 168,
+            "stand_up": 168
+          }
+        },
+        "validation": {
+          "samples": 224,
+          "people": [
+            "P01",
+            "P02"
+          ],
+          "environments": [
+            "E1",
+            "E2"
+          ],
+          "classes": {
+            "fall_like": 56,
+            "post_fall_wave": 56,
+            "sit_down": 56,
+            "stand_up": 56
+          }
+        },
+        "test": {
+          "samples": 243,
+          "people": [
+            "P09",
+            "P10"
+          ],
+          "environments": [
+            "E3"
+          ],
+          "classes": {
+            "fall_like": 60,
+            "post_fall_wave": 63,
+            "sit_down": 60,
+            "stand_up": 60
+          }
+        }
+      },
+      "intersections": {
+        "train__validation": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "train__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        },
+        "validation__test": {
+          "sample_ids": [],
+          "people": [],
+          "raw_sources": []
+        }
+      },
+      "cross_partition_duplicate_group_counts": {
+        "video_bytes": 0,
+        "cache_files": 0,
+        "decoded_full_clips": 0,
+        "model_center_crop_clips": 0,
+        "individual_center_frames": 0,
+        "resolved_video_paths": 0
+      },
+      "cross_partition_duplicate_groups": {
+        "video_bytes": [],
+        "cache_files": [],
+        "decoded_full_clips": [],
+        "model_center_crop_clips": [],
+        "individual_center_frames": [],
+        "resolved_video_paths": []
+      },
+      "nearest_train_thumbnail": {
+        "validation": {
+          "minimum_rmse": 11.224043846130371,
+          "median_rmse": 20.02849578857422,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.224043846130371,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P09_P10_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R002",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.258330345153809,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P09_P10_unseen_env",
+              "query_split": "validation"
+            },
+            {
+              "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R006",
+              "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 11.474382400512695,
+              "query_action": "sit_down",
+              "train_action": "sit_down",
+              "run_id": "E3_test_P09_P10_unseen_env",
+              "query_split": "validation"
+            }
+          ]
+        },
+        "test": {
+          "minimum_rmse": 38.2218017578125,
+          "median_rmse": 41.669395446777344,
+          "under_1_pixel_unit": 0,
+          "closest_three": [
+            {
+              "query_id": "S28_P09_sit_down_cross_link_E3_clean_none_R028",
+              "train_id": "S25_P08_fall_like_face_rx_E1_clean_none_R005",
+              "thumbnail_rmse_0_255": 38.2218017578125,
+              "query_action": "sit_down",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P09_P10_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S28_P09_stand_up_cross_link_E3_clean_none_R001",
+              "train_id": "S25_P08_fall_like_face_rx_E1_clean_none_R002",
+              "thumbnail_rmse_0_255": 38.25381088256836,
+              "query_action": "stand_up",
+              "train_action": "fall_like",
+              "run_id": "E3_test_P09_P10_unseen_env",
+              "query_split": "test"
+            },
+            {
+              "query_id": "S28_P09_sit_down_cross_link_E3_clean_none_R030",
+              "train_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R015",
+              "thumbnail_rmse_0_255": 38.44686508178711,
+              "query_action": "sit_down",
+              "train_action": "post_fall_wave",
+              "run_id": "E3_test_P09_P10_unseen_env",
+              "query_split": "test"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nearest_cross_partition_clip_pairs": [
+    {
+      "query_id": "S13_P04_fall_like_face_rx_E1_clean_none_R002",
+      "train_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 10.548005104064941,
+      "query_action": "fall_like",
+      "train_action": "post_fall_wave",
+      "run_id": "E1_test_P01_P02_seen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R004",
+      "train_id": "S13_P04_fall_like_face_rx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 10.583989143371582,
+      "query_action": "post_fall_wave",
+      "train_action": "fall_like",
+      "run_id": "E1_test_P05_P06_seen_env",
+      "query_split": "test"
+    },
+    {
+      "query_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R003",
+      "train_id": "S13_P04_fall_like_face_rx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 10.605128288269043,
+      "query_action": "post_fall_wave",
+      "train_action": "fall_like",
+      "run_id": "E1_test_P05_P06_seen_env",
+      "query_split": "test"
+    },
+    {
+      "query_id": "S13_P04_fall_like_face_rx_E1_clean_none_R001",
+      "train_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 10.72429084777832,
+      "query_action": "fall_like",
+      "train_action": "post_fall_wave",
+      "run_id": "E1_test_P01_P02_seen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S13_P04_post_fall_wave_face_tx_E1_clean_none_R001",
+      "train_id": "S14_P05_post_fall_wave_face_tx_E1_clean_none_R001",
+      "thumbnail_rmse_0_255": 10.796411514282227,
+      "query_action": "post_fall_wave",
+      "train_action": "post_fall_wave",
+      "run_id": "E1_test_P01_P02_seen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R001",
+      "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 10.908712387084961,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P03_P04_seen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S20_P07_sit_down_face_tx_E1_clean_none_R005",
+      "train_id": "S19_P06_sit_down_side_rx_E1_clean_none_R001",
+      "thumbnail_rmse_0_255": 10.94565200805664,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P07_P08_seen_env",
+      "query_split": "test"
+    },
+    {
+      "query_id": "S20_P07_sit_down_face_tx_E1_clean_none_R004",
+      "train_id": "S19_P06_sit_down_side_rx_E1_clean_none_R001",
+      "thumbnail_rmse_0_255": 10.967755317687988,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P07_P08_seen_env",
+      "query_split": "test"
+    },
+    {
+      "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R002",
+      "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 11.01632308959961,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P03_P04_seen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S13_P04_post_fall_wave_face_tx_E1_clean_none_R002",
+      "train_id": "S14_P05_post_fall_wave_face_tx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 11.082079887390137,
+      "query_action": "post_fall_wave",
+      "train_action": "post_fall_wave",
+      "run_id": "E2_test_P01_P02_unseen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R005",
+      "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 11.08583927154541,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P03_P04_seen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S19_P06_sit_down_side_rx_E1_clean_none_R003",
+      "train_id": "S20_P07_sit_down_face_tx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 11.09499740600586,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E2_test_P03_P04_unseen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S08_P03_sit_down_face_tx_E1_clean_none_R001",
+      "train_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+      "thumbnail_rmse_0_255": 11.18127155303955,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P03_P04_seen_env",
+      "query_split": "test"
+    },
+    {
+      "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R002",
+      "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R001",
+      "thumbnail_rmse_0_255": 11.202445983886719,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P09_P10_seen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S13_P04_post_fall_wave_face_rx_E1_clean_none_R010",
+      "train_id": "S14_P05_post_fall_wave_face_tx_E1_clean_none_R005",
+      "thumbnail_rmse_0_255": 11.216153144836426,
+      "query_action": "post_fall_wave",
+      "train_action": "post_fall_wave",
+      "run_id": "E2_test_P01_P02_unseen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+      "train_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+      "thumbnail_rmse_0_255": 11.224043846130371,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P03_P04_seen_env",
+      "query_split": "test"
+    },
+    {
+      "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R005",
+      "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R001",
+      "thumbnail_rmse_0_255": 11.227988243103027,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P09_P10_seen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S08_P03_sit_down_face_tx_E1_clean_none_R005",
+      "train_id": "S00_P02_sit_down_face_rx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 11.258330345153809,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E1_test_P03_P04_seen_env",
+      "query_split": "test"
+    },
+    {
+      "query_id": "S00_P02_sit_down_face_rx_E1_clean_none_R002",
+      "train_id": "S08_P03_sit_down_face_tx_E1_clean_none_R002",
+      "thumbnail_rmse_0_255": 11.258330345153809,
+      "query_action": "sit_down",
+      "train_action": "sit_down",
+      "run_id": "E2_test_P09_P10_unseen_env",
+      "query_split": "validation"
+    },
+    {
+      "query_id": "S20_P07_post_fall_wave_face_rx_E1_clean_none_R019",
+      "train_id": "S26_P09_post_fall_wave_face_rx_E1_clean_none_R014",
+      "thumbnail_rmse_0_255": 11.410429954528809,
+      "query_action": "post_fall_wave",
+      "train_action": "post_fall_wave",
+      "run_id": "E1_test_P05_P06_seen_env",
+      "query_split": "validation"
+    }
+  ],
+  "screening_method": "RMSE of 4 temporal RGB thumbnails with 8x8 block means of the 112x112 center crop; a candidate screen, not proof that all near-duplicates are absent.",
+  "all_sample_person_source_intersections_empty": true,
+  "all_exact_cross_partition_duplicates_absent": true,
+  "independently_reconstructed_runs": 30,
+  "finished_at": "2026-11-11T18:51:46.372118+08:00"
+}

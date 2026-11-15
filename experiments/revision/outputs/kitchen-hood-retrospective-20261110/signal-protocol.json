@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-10T11:33:22.371754+00:00",
+  "purpose": "Descriptive comparison with recorded November on/off configurations to help investigate unknown June kitchen hood status; no automatic historical relabeling.",
+  "semantic_scope": "November on/off labels are taken directly from the acquisition program, as clarified by the author. June hood running state is unknown; a recollection that it probably was off is not a reference label. Recorded labels are not claimed to be independent physical motor measurements.",
+  "cohort": "All 15 June S01/E4 background_idle records (5 background, 5 kettle, 5 dry-pot), and all 40 matching November task records on November 7/8, plus their 10 same-day backgrounds and 10 hood-only context records.",
+  "excluded": "November 9 off-only records lack same-day background and an on counterpart, so do not enter these comparisons.",
+  "raw_features": "Full-record target-MAC packets only; float64 RX magnitude and joint sqrt(RX1 power + RX2 power); fixed 980 carrier median per packet, then L=temporal median and Q=1.4826 temporal MAD. No gain calibration, RX relabeling, interpolation or amplitude rescaling for L/Q.",
+  "target_mac": "00:16:ea:12:34:56",
+  "excluded_carriers_zero_based": [
+    32,
+    100,
+    166,
+    234,
+    274,
+    342,
+    408,
+    476,
+    519,
+    587,
+    653,
+    721,
+    761,
+    829,
+    895,
+    963
+  ],
+  "profile": "Temporal median magnitude per carrier separately for RX1/RX2/joint; use the fixed980 carriers. Normalize each record/channel profile by its own carrier median. For each date, subtract that date's background group median normalized profile. A condition template is the componentwise median of its normalized record profiles minus its same-date background template.",
+  "fixed_metrics": {
+    "raw_distance_pct": "200*norm(raw_a-raw_b)/(norm(raw_a)+norm(raw_b)); lower is closer",
+    "normalized_distance_pct": "Same symmetric distance on per-record normalized profiles; lower is closer",
+    "signed_delta_l2": "Euclidean distance between signed same-day-background-subtracted normalized profiles; lower is closer",
+    "signed_delta_cosine": "Dot product divided by the product of norms of signed background differences; higher is closer; zero norm is undefined"
+  },
+  "validation_first": "For kettle and dry-pot separately, use November 7 templates on every November 8 record, then reverse dates. Evaluate every whole record against both recorded-label templates in RX1, RX2 and joint separately under all four fixed metrics. No fitted model, tuning, selected metric, optimal threshold or within-record train/test split.",
+  "decisions": "Retain both template scores and a signed margin favoring on when positive. Exact ties remain ties; undefined cosine remains undefined. Report agreement counts with recorded labels, each label separately, and Cliff ranking of on-record versus off-record margins; no significance claim or binary stability cutoff.",
+  "direction_checks": "Report date-specific on-minus-off L/Q median differences and Cliff deltas, and the cross-date cosine between normalized on-minus-off template differences, separately for each task/channel.",
+  "june_comparison": "Compare June kettle only to November kettle on/off and June dry-pot only to November dry-pot on/off. Each November date remains separate. Report June group-template and all five individual-record scores for each channel/metric; no forced historical label and no cross-date pooling.",
+  "interpretation": "If November recorded-label distinctions change or collapse across days, June resemblance cannot identify historical running state. Even consistent November distinctions provide configuration-similarity evidence, not proof of June motor operation; date, scene and hardware differences remain possible influences.",
+  "independent_unit": "One complete recording. Carriers, packets, dependent pairwise scores and the two dates do not supply additional independent experimental repetitions."
+}

@@ -1,0 +1,3096 @@
+{
+  "scope": "Each November date separately; similarity to recorded configurations only; June status remains unknown.",
+  "comparisons": [
+    {
+      "task": "kettle",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-07",
+      "channel": "rx1",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 11.89590874069167,
+            "normalized_distance_pct": 12.198469295985957,
+            "signed_delta_l2": 1.2047307467390755,
+            "signed_delta_cosine": -0.01402808913616426
+          },
+          "on": {
+            "raw_distance_pct": 11.634712640151163,
+            "normalized_distance_pct": 11.670619498997329,
+            "signed_delta_l2": 1.1955064415636176,
+            "signed_delta_cosine": -0.2417469239548119
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.26119610054050746,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.5278497969886278,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.009224305175457914,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.22771883481864763,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 11.517484789363198,
+              "normalized_distance_pct": 11.932484458795214,
+              "signed_delta_l2": 1.0821185816128398,
+              "signed_delta_cosine": 0.06239662365202118
+            },
+            "on": {
+              "raw_distance_pct": 11.234691212076644,
+              "normalized_distance_pct": 11.398001557030922,
+              "signed_delta_l2": 1.0821081570697093,
+              "signed_delta_cosine": -0.18154977014345702
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.2827935772865544,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.5344829017642923,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 1.0424543130493902e-05,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2439463937954782,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.911619803722218,
+              "normalized_distance_pct": 13.204267676979148,
+              "signed_delta_l2": 1.6169691852315935,
+              "signed_delta_cosine": -0.009373470293963975
+            },
+            "on": {
+              "raw_distance_pct": 12.67751506974414,
+              "normalized_distance_pct": 12.758326581421633,
+              "signed_delta_l2": 1.6338899044784094,
+              "signed_delta_cosine": -0.22444272488824113
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.23410473397807685,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.44594109555751515,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.01692071924681593,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.21506925459427714,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 11.013257754711818,
+              "normalized_distance_pct": 11.722962698896895,
+              "signed_delta_l2": 1.1938783002489535,
+              "signed_delta_cosine": -0.0796689483214032
+            },
+            "on": {
+              "raw_distance_pct": 10.789522067634117,
+              "normalized_distance_pct": 11.154578214449108,
+              "signed_delta_l2": 1.176781625126544,
+              "signed_delta_cosine": -0.32816278569509394
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.22373568707770097,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.5683844844477868,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.017096675122409533,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.24849383737369074,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 11.687525103582718,
+              "normalized_distance_pct": 12.10787976913428,
+              "signed_delta_l2": 1.1515188382201884,
+              "signed_delta_cosine": -0.00555842695323075
+            },
+            "on": {
+              "raw_distance_pct": 11.400416801037188,
+              "normalized_distance_pct": 11.566401942250215,
+              "signed_delta_l2": 1.1315514601981946,
+              "signed_delta_cosine": -0.21481841621663642
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.2871083025455299,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.5414778268840656,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.019967378021993776,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.20925998926340567,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.209414772489437,
+              "normalized_distance_pct": 12.413596168150782,
+              "signed_delta_l2": 1.4512574142636463,
+              "signed_delta_cosine": 0.12096805394188599
+            },
+            "on": {
+              "raw_distance_pct": 12.002118728379369,
+              "normalized_distance_pct": 12.03072056397239,
+              "signed_delta_l2": 1.5622513227428216,
+              "signed_delta_cosine": -0.2791773213212338
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.20729604411006797,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.38287560417839295,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.11099390847917534,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4001453752631198,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "on": 5
+        },
+        "signed_delta_l2": {
+          "on": 3,
+          "off": 2
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "kettle",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-07",
+      "channel": "rx2",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 123.71816921063358,
+            "normalized_distance_pct": 74.23483443479563,
+            "signed_delta_l2": 3.5582875412051886,
+            "signed_delta_cosine": 0.6717324211536397
+          },
+          "on": {
+            "raw_distance_pct": 126.21462279193688,
+            "normalized_distance_pct": 74.33288114877035,
+            "signed_delta_l2": 2.8346954520244156,
+            "signed_delta_cosine": 0.6353569479610612
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -2.4964535813032995,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.09804671397472475,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.723592089180773,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.0363754731925785,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 122.28969883413828,
+              "normalized_distance_pct": 73.88132861214362,
+              "signed_delta_l2": 3.2881702043424377,
+              "signed_delta_cosine": 0.5347649650145496
+            },
+            "on": {
+              "raw_distance_pct": 124.8567235928412,
+              "normalized_distance_pct": 74.10246086241469,
+              "signed_delta_l2": 2.9576310884871577,
+              "signed_delta_cosine": 0.2802580455508392
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.567024758702928,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.22113225027106864,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.33053911585527995,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2545069194637104,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 123.26944611881036,
+              "normalized_distance_pct": 74.16195733493663,
+              "signed_delta_l2": 3.760513950365321,
+              "signed_delta_cosine": 0.12447955123735342
+            },
+            "on": {
+              "raw_distance_pct": 125.76387182616877,
+              "normalized_distance_pct": 74.22157766560049,
+              "signed_delta_l2": 2.9390342229898034,
+              "signed_delta_cosine": 0.2902592725502545
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.4944257073584026,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.05962033066386141,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.8214797273755177,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.16577972131290108,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 125.81641585567522,
+              "normalized_distance_pct": 74.01690360861285,
+              "signed_delta_l2": 3.421282250200051,
+              "signed_delta_cosine": 0.6115960685394948
+            },
+            "on": {
+              "raw_distance_pct": 128.28604941385026,
+              "normalized_distance_pct": 74.14727293698746,
+              "signed_delta_l2": 2.774694727470395,
+              "signed_delta_cosine": 0.5013458504113794
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.4696335581750475,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.1303693283746128,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.6465875227296562,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.11025021812811542,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 125.24374743538542,
+              "normalized_distance_pct": 74.24132377057964,
+              "signed_delta_l2": 3.749377873988578,
+              "signed_delta_cosine": 0.15853435677469974
+            },
+            "on": {
+              "raw_distance_pct": 127.70957860391144,
+              "normalized_distance_pct": 74.32011486617276,
+              "signed_delta_l2": 3.00606753326106,
+              "signed_delta_cosine": 0.17819567914882226
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.465831168526023,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.07879109559311814,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.7433103407275179,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.01966132237412252,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 123.5217444995679,
+              "normalized_distance_pct": 74.85784128620533,
+              "signed_delta_l2": 3.4569746345175063,
+              "signed_delta_cosine": 0.5722480181709819
+            },
+            "on": {
+              "raw_distance_pct": 126.04318582662049,
+              "normalized_distance_pct": 75.00463767108317,
+              "signed_delta_l2": 2.950772893873154,
+              "signed_delta_cosine": 0.25528898805004746
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.5214413270525853,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.1467963848778453,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.5062017406443524,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.31695903012093446,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "on": 5
+        },
+        "signed_delta_cosine": {
+          "off": 3,
+          "on": 2
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "kettle",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-07",
+      "channel": "joint",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 15.354851177235348,
+            "normalized_distance_pct": 14.417515167371805,
+            "signed_delta_l2": 0.9737099316260988,
+            "signed_delta_cosine": 0.1634590400852908
+          },
+          "on": {
+            "raw_distance_pct": 14.962922353983359,
+            "normalized_distance_pct": 13.42850743840547,
+            "signed_delta_l2": 1.0130255515970568,
+            "signed_delta_cosine": -0.1431223670679866
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.3919288232519893,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.9890077289663353,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.039315619970958005,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.3065814071532774,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 15.062351936062221,
+              "normalized_distance_pct": 14.172901880900179,
+              "signed_delta_l2": 0.8848124004692451,
+              "signed_delta_cosine": 0.23435977269739122
+            },
+            "on": {
+              "raw_distance_pct": 14.661375885721416,
+              "normalized_distance_pct": 13.179933588486243,
+              "signed_delta_l2": 0.9536789288122748,
+              "signed_delta_cosine": -0.1434453349123128
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.4009760503408053,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.992968292413936,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.06886652834302964,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.377805107609704,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 15.983608889099223,
+              "normalized_distance_pct": 15.103278794916518,
+              "signed_delta_l2": 1.2936578916106853,
+              "signed_delta_cosine": 0.0918386255279893
+            },
+            "on": {
+              "raw_distance_pct": 15.606779271277443,
+              "normalized_distance_pct": 14.181753732775611,
+              "signed_delta_l2": 1.3324801947892668,
+              "signed_delta_cosine": -0.1623386980239128
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.37682961782178026,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.9215250621409066,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.038822303178581485,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2541773235519021,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 15.0005354643191,
+              "normalized_distance_pct": 13.590340222770633,
+              "signed_delta_l2": 0.8084568390994324,
+              "signed_delta_cosine": 0.22676627952668624
+            },
+            "on": {
+              "raw_distance_pct": 14.61716752089384,
+              "normalized_distance_pct": 12.553504334328856,
+              "signed_delta_l2": 0.902001877577736,
+              "signed_delta_cosine": -0.29474207126641905
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.3833679434252595,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 1.036835888441777,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.09354503847830353,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.5215083507931053,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 16.024828000772796,
+              "normalized_distance_pct": 14.97818280181337,
+              "signed_delta_l2": 0.9831406952947869,
+              "signed_delta_cosine": -0.04790263485869183
+            },
+            "on": {
+              "raw_distance_pct": 15.615699929287898,
+              "normalized_distance_pct": 13.94018854306412,
+              "signed_delta_l2": 0.8702655016990439,
+              "signed_delta_cosine": -0.06018296909902044
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.4091280714848988,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 1.037994258749249,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.11287519359574294,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.012280334240328608,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 15.312308316359578,
+              "normalized_distance_pct": 14.356946394783058,
+              "signed_delta_l2": 1.1605305816824054,
+              "signed_delta_cosine": 0.2110671879188918
+            },
+            "on": {
+              "raw_distance_pct": 14.946666203960014,
+              "normalized_distance_pct": 13.449205730902312,
+              "signed_delta_l2": 1.2914970450545362,
+              "signed_delta_cosine": -0.23487785868452646
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.36564211239956457,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.9077406638807464,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.1309664633721308,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.44594504660341827,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "on": 5
+        },
+        "signed_delta_l2": {
+          "off": 4,
+          "on": 1
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "kettle",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-08",
+      "channel": "rx1",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 9.969085990053804,
+            "normalized_distance_pct": 10.019743766354555,
+            "signed_delta_l2": 1.6544433174702808,
+            "signed_delta_cosine": 0.32862895474753673
+          },
+          "on": {
+            "raw_distance_pct": 10.436939903012819,
+            "normalized_distance_pct": 10.536986716146558,
+            "signed_delta_l2": 1.7378719881215448,
+            "signed_delta_cosine": 0.10553192229456464
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.4678539129590149,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.5172429497920028,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.08342867065126391,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.22309703245297208,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 10.078164578122655,
+              "normalized_distance_pct": 10.005074145450724,
+              "signed_delta_l2": 1.5920054457476873,
+              "signed_delta_cosine": 0.3684417966797004
+            },
+            "on": {
+              "raw_distance_pct": 10.520567603640906,
+              "normalized_distance_pct": 10.507787937185451,
+              "signed_delta_l2": 1.6681281805663746,
+              "signed_delta_cosine": 0.13428692653544622
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.44240302551825117,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.5027137917347275,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.07612273481868725,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.23415487014425418,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 10.354444480217138,
+              "normalized_distance_pct": 10.248092759832536,
+              "signed_delta_l2": 1.7937015941729602,
+              "signed_delta_cosine": 0.36203708326030765
+            },
+            "on": {
+              "raw_distance_pct": 10.91104523116709,
+              "normalized_distance_pct": 10.928576702962712,
+              "signed_delta_l2": 1.9824072061378097,
+              "signed_delta_cosine": 0.12849843910965889
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.5566007509499524,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.6804839431301755,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.18870561196484958,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.23353864415064876,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 9.493403583106673,
+              "normalized_distance_pct": 9.475455079162481,
+              "signed_delta_l2": 2.013472159814354,
+              "signed_delta_cosine": -0.09431985642977951
+            },
+            "on": {
+              "raw_distance_pct": 9.848440876959282,
+              "normalized_distance_pct": 9.825326141073655,
+              "signed_delta_l2": 1.9755056897989662,
+              "signed_delta_cosine": -0.22711914525578114
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.3550372938526092,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.34987106191117334,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.037966470015387666,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.13279928882600162,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 10.174503395913222,
+              "normalized_distance_pct": 10.092621323730997,
+              "signed_delta_l2": 1.515884694796658,
+              "signed_delta_cosine": 0.4500355153556028
+            },
+            "on": {
+              "raw_distance_pct": 10.626422304999611,
+              "normalized_distance_pct": 10.616187070811236,
+              "signed_delta_l2": 1.613701880805668,
+              "signed_delta_cosine": 0.21597720751179939
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4519189090863893,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.5235657470802391,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.09781718600901002,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.23405830784380344,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 10.055628584308861,
+              "normalized_distance_pct": 9.987031102286934,
+              "signed_delta_l2": 1.9715548944186954,
+              "signed_delta_cosine": 0.1840033838572362
+            },
+            "on": {
+              "raw_distance_pct": 10.590123589488112,
+              "normalized_distance_pct": 10.644040254997018,
+              "signed_delta_l2": 2.124663066956965,
+              "signed_delta_cosine": -0.06681059380558431
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.5344950051792505,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.6570091527100832,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.15310817253826947,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2508139776628205,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 4,
+          "on": 1
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "kettle",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-08",
+      "channel": "rx2",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 38.23460199365211,
+            "normalized_distance_pct": 17.380746912339877,
+            "signed_delta_l2": 2.093652190365137,
+            "signed_delta_cosine": -0.07387116715785182
+          },
+          "on": {
+            "raw_distance_pct": 37.12689278082265,
+            "normalized_distance_pct": 16.729697603713117,
+            "signed_delta_l2": 2.2491269258224467,
+            "signed_delta_cosine": -0.1046424255304679
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 1.1077092128294623,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.6510493086267601,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.1554747354573096,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.030771258372616087,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 39.42142993004029,
+              "normalized_distance_pct": 15.62203672435205,
+              "signed_delta_l2": 2.946816981477557,
+              "signed_delta_cosine": -0.5568818636720034
+            },
+            "on": {
+              "raw_distance_pct": 38.30771096621664,
+              "normalized_distance_pct": 15.022744286063066,
+              "signed_delta_l2": 3.126893339225135,
+              "signed_delta_cosine": -0.6044190391642137
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 1.1137189638236507,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.5992924382889839,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.1800763577475779,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.04753717549221026,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 39.77249603784464,
+              "normalized_distance_pct": 18.189371130772066,
+              "signed_delta_l2": 1.9802330603647542,
+              "signed_delta_cosine": 0.23463231180015956
+            },
+            "on": {
+              "raw_distance_pct": 38.66340957467325,
+              "normalized_distance_pct": 17.528002843495578,
+              "signed_delta_l2": 2.1064041815419605,
+              "signed_delta_cosine": 0.2633286209240576
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 1.109086463171387,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.6613682872764883,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.1261711211772063,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.02869630912389806,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 34.609832460048274,
+              "normalized_distance_pct": 16.513827459580988,
+              "signed_delta_l2": 2.4181955720049406,
+              "signed_delta_cosine": -0.45955142487927914
+            },
+            "on": {
+              "raw_distance_pct": 33.5032459753131,
+              "normalized_distance_pct": 15.871818115493184,
+              "signed_delta_l2": 2.583960843322391,
+              "signed_delta_cosine": -0.5005055902496938
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 1.1065864847351747,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.6420093440878034,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.16576527131745022,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.04095416537041463,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 36.69599594940673,
+              "normalized_distance_pct": 18.189404086597257,
+              "signed_delta_l2": 1.9457391764106078,
+              "signed_delta_cosine": 0.33490801361668887
+            },
+            "on": {
+              "raw_distance_pct": 35.59432974242629,
+              "normalized_distance_pct": 17.5359996026576,
+              "signed_delta_l2": 2.0814422321285377,
+              "signed_delta_cosine": 0.3587971396857806
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 1.1016662069804397,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.6534044839396564,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.13570305571792995,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.023889126069091715,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 39.470770492954,
+              "normalized_distance_pct": 17.76460265256165,
+              "signed_delta_l2": 1.8823750755462216,
+              "signed_delta_cosine": 0.38701832464679
+            },
+            "on": {
+              "raw_distance_pct": 38.388756073751146,
+              "normalized_distance_pct": 17.14229623934776,
+              "signed_delta_l2": 2.068042745505006,
+              "signed_delta_cosine": 0.32099394546500726
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 1.0820144192028565,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.622306413213888,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.18566766995878425,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.06602437918178272,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "on": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 3,
+          "on": 2
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "kettle",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-08",
+      "channel": "joint",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 11.28163847402672,
+            "normalized_distance_pct": 8.281701890314176,
+            "signed_delta_l2": 2.277731292298321,
+            "signed_delta_cosine": 0.04240917421931766
+          },
+          "on": {
+            "raw_distance_pct": 11.287033250526001,
+            "normalized_distance_pct": 8.666009706433721,
+            "signed_delta_l2": 2.352170435867718,
+            "signed_delta_cosine": -0.05743644782875834
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.005394776499281662,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.384307816119545,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.07443914356939718,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.09984562204807601,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 11.353537027153898,
+              "normalized_distance_pct": 8.146423040069616,
+              "signed_delta_l2": 2.3072173994892613,
+              "signed_delta_cosine": -0.026061517268198213
+            },
+            "on": {
+              "raw_distance_pct": 11.343307958340882,
+              "normalized_distance_pct": 8.526067800430877,
+              "signed_delta_l2": 2.3771513427120614,
+              "signed_delta_cosine": -0.12941035739795265
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.01022906881301644,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.37964476036126094,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.06993394322280011,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.10334884012975443,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 11.93120614756272,
+              "normalized_distance_pct": 8.899774103137394,
+              "signed_delta_l2": 2.3203107339699454,
+              "signed_delta_cosine": 0.1265628572211796
+            },
+            "on": {
+              "raw_distance_pct": 11.975435646945476,
+              "normalized_distance_pct": 9.33475639322608,
+              "signed_delta_l2": 2.4238261405401778,
+              "signed_delta_cosine": 0.02643501827463835
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.04422949938275522,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4349822900886853,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.1035154065702324,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.10012783894654126,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 10.257703440513167,
+              "normalized_distance_pct": 7.565902062490884,
+              "signed_delta_l2": 2.472906048245423,
+              "signed_delta_cosine": -0.363923250970682
+            },
+            "on": {
+              "raw_distance_pct": 10.223239496690004,
+              "normalized_distance_pct": 7.904088683463208,
+              "signed_delta_l2": 2.516199623649385,
+              "signed_delta_cosine": -0.4471888937210108
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.034463943823162424,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.33818662097232366,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.04329357540396206,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.08326564275032877,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 10.9364723070672,
+              "normalized_distance_pct": 8.339183125569978,
+              "signed_delta_l2": 1.9484813804928023,
+              "signed_delta_cosine": 0.430853758809441
+            },
+            "on": {
+              "raw_distance_pct": 10.967157143474202,
+              "normalized_distance_pct": 8.678844344595671,
+              "signed_delta_l2": 2.01473427623871,
+              "signed_delta_cosine": 0.3408179845953606
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.03068483640700137,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.33966121902569313,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.06625289574590765,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.09003577421408038,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 11.688140246512749,
+              "normalized_distance_pct": 8.421510409753319,
+              "signed_delta_l2": 2.4521423794596107,
+              "signed_delta_cosine": -0.031195863321714493
+            },
+            "on": {
+              "raw_distance_pct": 11.71323777666438,
+              "normalized_distance_pct": 8.884505002150528,
+              "signed_delta_l2": 2.553834516451277,
+              "signed_delta_cosine": -0.1419773063107133
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.02509753015163163,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.46299459239720875,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.10169213699166635,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.11078144298899882,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 2,
+          "off": 3
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "dry_pot",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-07",
+      "channel": "rx1",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 12.971245809034079,
+            "normalized_distance_pct": 12.878516011105514,
+            "signed_delta_l2": 2.101911769979439,
+            "signed_delta_cosine": 0.297339321216698
+          },
+          "on": {
+            "raw_distance_pct": 13.403820934430778,
+            "normalized_distance_pct": 13.276328770571489,
+            "signed_delta_l2": 2.3023603478860832,
+            "signed_delta_cosine": -0.06493505093177503
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.4325751253966992,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.3978127594659746,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.20044857790664405,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.362274372148473,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.705058182117032,
+              "normalized_distance_pct": 12.77592161745595,
+              "signed_delta_l2": 2.1358426646116553,
+              "signed_delta_cosine": 0.27630524441433013
+            },
+            "on": {
+              "raw_distance_pct": 13.149970861897135,
+              "normalized_distance_pct": 13.17847385719714,
+              "signed_delta_l2": 2.3353345415377693,
+              "signed_delta_cosine": -0.08777525462274256
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.44491267978010285,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4025522397411905,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.19949187692611403,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.3640804990370727,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.934534248977815,
+              "normalized_distance_pct": 12.946603974368731,
+              "signed_delta_l2": 1.988389361685273,
+              "signed_delta_cosine": 0.3354155464833767
+            },
+            "on": {
+              "raw_distance_pct": 13.342275141884555,
+              "normalized_distance_pct": 13.305915343860582,
+              "signed_delta_l2": 2.171414098812445,
+              "signed_delta_cosine": 0.011818419812095199
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4077408929067392,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.3593113694918504,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.18302473712717182,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.3235971266712815,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 13.062046317226615,
+              "normalized_distance_pct": 13.105560374638928,
+              "signed_delta_l2": 2.154425533457747,
+              "signed_delta_cosine": 0.20607852915506433
+            },
+            "on": {
+              "raw_distance_pct": 13.536352097630797,
+              "normalized_distance_pct": 13.459143045889093,
+              "signed_delta_l2": 2.3219660445511745,
+              "signed_delta_cosine": -0.10977049268569404
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4743057804041815,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.3535826712501642,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.16754051109342738,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.31584902184075836,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.580412721858547,
+              "normalized_distance_pct": 12.59816868546083,
+              "signed_delta_l2": 1.8144174916462814,
+              "signed_delta_cosine": 0.27509080477340575
+            },
+            "on": {
+              "raw_distance_pct": 12.986306449500864,
+              "normalized_distance_pct": 12.917806114289954,
+              "signed_delta_l2": 1.9759850382499948,
+              "signed_delta_cosine": -0.023359349029596507
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4058937276423169,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.3196374288291235,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.16156754660371342,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.29845015380300227,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 14.291322562118678,
+              "normalized_distance_pct": 14.429522394844705,
+              "signed_delta_l2": 2.6517318219643635,
+              "signed_delta_cosine": 0.3187820676356206
+            },
+            "on": {
+              "raw_distance_pct": 14.734051179545752,
+              "normalized_distance_pct": 14.848217875458344,
+              "signed_delta_l2": 2.8497656225130044,
+              "signed_delta_cosine": -0.028297111711147068
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4427286174270737,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.41869548061363915,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.19803380054864084,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.3470791793467677,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "dry_pot",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-07",
+      "channel": "rx2",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 124.40738783254682,
+            "normalized_distance_pct": 70.1475179932335,
+            "signed_delta_l2": 3.5255501897972112,
+            "signed_delta_cosine": 0.42344357364323065
+          },
+          "on": {
+            "raw_distance_pct": 127.84985579032545,
+            "normalized_distance_pct": 72.64395308568996,
+            "signed_delta_l2": 2.669198621261613,
+            "signed_delta_cosine": 0.03684880353653711
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -3.442467957778632,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -2.4964350924564513,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.8563515685355982,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.3865947701066935,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 122.68625673539752,
+              "normalized_distance_pct": 70.09448277901532,
+              "signed_delta_l2": 3.714365334121799,
+              "signed_delta_cosine": 0.3284402978653164
+            },
+            "on": {
+              "raw_distance_pct": 126.15175429554964,
+              "normalized_distance_pct": 72.57147093322303,
+              "signed_delta_l2": 2.9550293362602758,
+              "signed_delta_cosine": -0.002347706914458751
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -3.465497560152116,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.476988154207703,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.7593359978615233,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.33078800477977516,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 124.46171867125766,
+              "normalized_distance_pct": 69.72472416478622,
+              "signed_delta_l2": 3.2302881285855376,
+              "signed_delta_cosine": 0.5557480260674654
+            },
+            "on": {
+              "raw_distance_pct": 127.97298451574426,
+              "normalized_distance_pct": 72.47859943806132,
+              "signed_delta_l2": 2.9842596934357104,
+              "signed_delta_cosine": 0.08811242078850999
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -3.5112658444866014,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.7538752732750993,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.2460284351498272,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4676356052789554,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 124.10837921182754,
+              "normalized_distance_pct": 70.31038462427067,
+              "signed_delta_l2": 3.3235875705106865,
+              "signed_delta_cosine": 0.5703898460076279
+            },
+            "on": {
+              "raw_distance_pct": 127.55206703407016,
+              "normalized_distance_pct": 72.86140835463304,
+              "signed_delta_l2": 2.489385215803494,
+              "signed_delta_cosine": 0.12647755612157283
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -3.443687822242623,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.551023730362374,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.8342023547071924,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.443912289886055,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 125.94920696899005,
+              "normalized_distance_pct": 69.62738321893673,
+              "signed_delta_l2": 3.746627249085525,
+              "signed_delta_cosine": 0.2937624088657192
+            },
+            "on": {
+              "raw_distance_pct": 129.32904505264423,
+              "normalized_distance_pct": 72.13257894485542,
+              "signed_delta_l2": 2.9125347980928913,
+              "signed_delta_cosine": -0.06877836151345681
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -3.379838083654178,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.5051957259186963,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.8340924509926335,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.362540770379176,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 125.23590496308763,
+              "normalized_distance_pct": 70.81327100640988,
+              "signed_delta_l2": 3.7544044660673883,
+              "signed_delta_cosine": 0.2770232809504282
+            },
+            "on": {
+              "raw_distance_pct": 128.56456573309475,
+              "normalized_distance_pct": 73.1554923377376,
+              "signed_delta_l2": 2.5145835224884383,
+              "signed_delta_cosine": 0.16816022351813584
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -3.3286607700071187,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -2.342221331327721,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 1.23982094357895,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.10886305743229238,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "on": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "dry_pot",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-07",
+      "channel": "joint",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 17.075096098163854,
+            "normalized_distance_pct": 14.664319420245812,
+            "signed_delta_l2": 1.5346398531943868,
+            "signed_delta_cosine": 0.31697671801783545
+          },
+          "on": {
+            "raw_distance_pct": 17.02856729625279,
+            "normalized_distance_pct": 14.744477447521291,
+            "signed_delta_l2": 1.6733271909430054,
+            "signed_delta_cosine": 0.0823671761207361
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.0465288019110659,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.08015802727547872,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.13868733774861863,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.23460954189709934,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 16.490543738213773,
+              "normalized_distance_pct": 14.44131535860205,
+              "signed_delta_l2": 1.5289737539900141,
+              "signed_delta_cosine": 0.29735718051265236
+            },
+            "on": {
+              "raw_distance_pct": 16.455095440379342,
+              "normalized_distance_pct": 14.526920542952736,
+              "signed_delta_l2": 1.6731971916452208,
+              "signed_delta_cosine": 0.050210907049503255
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.035448297834431486,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.08560518435068509,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.14422343765520673,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2471462734631491,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 17.320804069728492,
+              "normalized_distance_pct": 15.006447013350536,
+              "signed_delta_l2": 1.4422722731869766,
+              "signed_delta_cosine": 0.37949620562419195
+            },
+            "on": {
+              "raw_distance_pct": 17.258582767590905,
+              "normalized_distance_pct": 15.05979334911134,
+              "signed_delta_l2": 1.5604133212604587,
+              "signed_delta_cosine": 0.18684223579488787
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.06222130213758703,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.0533463357608035,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.11814104807348214,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.19265396982930408,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 16.20170210134051,
+              "normalized_distance_pct": 14.071778202786474,
+              "signed_delta_l2": 1.7249556061875526,
+              "signed_delta_cosine": 0.19703924306084097
+            },
+            "on": {
+              "raw_distance_pct": 16.190732224665283,
+              "normalized_distance_pct": 14.162930986333969,
+              "signed_delta_l2": 1.8578081771033343,
+              "signed_delta_cosine": -0.03881842381868806
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.010969876675225976,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.09115278354749456,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.13285257091578173,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.23585766687952903,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 17.25611106752159,
+              "normalized_distance_pct": 14.779587391998037,
+              "signed_delta_l2": 1.3357289868616988,
+              "signed_delta_cosine": 0.3076732489933302
+            },
+            "on": {
+              "raw_distance_pct": 17.16421539497117,
+              "normalized_distance_pct": 14.80036544828793,
+              "signed_delta_l2": 1.4247954652088002,
+              "signed_delta_cosine": 0.15460136519050618
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.09189567255042164,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.0207780562898936,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.08906647834710135,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.15307188380282402,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 17.841345820966293,
+              "normalized_distance_pct": 15.526444802838107,
+              "signed_delta_l2": 1.9616517050848938,
+              "signed_delta_cosine": 0.30394897960284395
+            },
+            "on": {
+              "raw_distance_pct": 17.822364339487702,
+              "normalized_distance_pct": 15.640547232377333,
+              "signed_delta_l2": 2.1027018846863377,
+              "signed_delta_cosine": 0.0687945515319279
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.018981481478590467,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.11410242953922634,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.14105017960144384,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.23515442807091605,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "dry_pot",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-08",
+      "channel": "rx1",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 13.137389963207193,
+            "normalized_distance_pct": 13.636923864321258,
+            "signed_delta_l2": 2.8172375590828604,
+            "signed_delta_cosine": -0.12829082535884853
+          },
+          "on": {
+            "raw_distance_pct": 13.295529922988665,
+            "normalized_distance_pct": 13.837989244679477,
+            "signed_delta_l2": 2.93381504999355,
+            "signed_delta_cosine": -0.19853873081255594
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.15813995978147233,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.20106538035821941,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.11657749091068936,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.0702479054537074,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.969212065812473,
+              "normalized_distance_pct": 13.600993136310137,
+              "signed_delta_l2": 2.8394602822299824,
+              "signed_delta_cosine": -0.13154934150737374
+            },
+            "on": {
+              "raw_distance_pct": 13.133455513590436,
+              "normalized_distance_pct": 13.80221468051885,
+              "signed_delta_l2": 2.9552166787588026,
+              "signed_delta_cosine": -0.20100783319678664
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.16424344777796307,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2012215442087122,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.1157563965288202,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.0694584916894129,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 13.361828000545936,
+              "normalized_distance_pct": 13.761446328699407,
+              "signed_delta_l2": 2.5521886250534074,
+              "signed_delta_cosine": 0.027698290038574366
+            },
+            "on": {
+              "raw_distance_pct": 13.492900856173033,
+              "normalized_distance_pct": 13.943518096724173,
+              "signed_delta_l2": 2.6692987483082904,
+              "signed_delta_cosine": -0.04213662195575249
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.1310728556270977,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.1820717680247661,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.11711012325488301,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.06983491199432686,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.013255855792181,
+              "normalized_distance_pct": 12.3889876261198,
+              "signed_delta_l2": 2.984211938789496,
+              "signed_delta_cosine": -0.2781954970564175
+            },
+            "on": {
+              "raw_distance_pct": 12.282525186170835,
+              "normalized_distance_pct": 12.653346733792272,
+              "signed_delta_l2": 3.1149351503014304,
+              "signed_delta_cosine": -0.36208874516830253
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.26926933037865375,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2643591076724725,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.13072321151193433,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.08389324811188503,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.967222377934473,
+              "normalized_distance_pct": 13.271533319985226,
+              "signed_delta_l2": 2.381911746365781,
+              "signed_delta_cosine": 0.02281580568051567
+            },
+            "on": {
+              "raw_distance_pct": 13.063461784889547,
+              "normalized_distance_pct": 13.418583072261447,
+              "signed_delta_l2": 2.4815131237305894,
+              "signed_delta_cosine": -0.03324649810688967
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.09623940695507471,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.14704975227622086,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.09960137736480856,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.05606230378740534,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 13.862792401009703,
+              "normalized_distance_pct": 14.67745990261624,
+              "signed_delta_l2": 3.3034092401312405,
+              "signed_delta_cosine": -0.11170484822325547
+            },
+            "on": {
+              "raw_distance_pct": 14.074985395444111,
+              "normalized_distance_pct": 14.917832326046875,
+              "signed_delta_l2": 3.430266733164016,
+              "signed_delta_cosine": -0.18823984541993075
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.21219299443440853,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.24037242343063525,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.12685749303277571,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.07653499719667528,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "dry_pot",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-08",
+      "channel": "rx2",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 33.18683674111065,
+            "normalized_distance_pct": 20.919360032127063,
+            "signed_delta_l2": 2.5126665277800457,
+            "signed_delta_cosine": -0.37436239872986343
+          },
+          "on": {
+            "raw_distance_pct": 32.84677413459598,
+            "normalized_distance_pct": 21.42891949961062,
+            "signed_delta_l2": 2.2489776848448795,
+            "signed_delta_cosine": -0.3542713812644092
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.340062606514671,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.5095594674835553,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.26368884293516626,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.02009101746545422,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 36.69071484428855,
+              "normalized_distance_pct": 22.082956424428808,
+              "signed_delta_l2": 2.673596805966317,
+              "signed_delta_cosine": -0.20525964675252306
+            },
+            "on": {
+              "raw_distance_pct": 36.344785901191685,
+              "normalized_distance_pct": 22.603580310206837,
+              "signed_delta_l2": 2.465138319364519,
+              "signed_delta_cosine": -0.20820394796676878
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.3459289430968653,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.5206238857780292,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.20845848660179822,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.0029443012142457148,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 32.2563907649236,
+              "normalized_distance_pct": 19.52488663595176,
+              "signed_delta_l2": 3.458705774608522,
+              "signed_delta_cosine": -0.7400947873051628
+            },
+            "on": {
+              "raw_distance_pct": 31.827887193956602,
+              "normalized_distance_pct": 19.82049618686991,
+              "signed_delta_l2": 3.109584415868923,
+              "signed_delta_cosine": -0.6483953984071977
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.4285035709669991,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2956095509181509,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.3491213587395987,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.09169938889796503,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 33.25825566153807,
+              "normalized_distance_pct": 19.686382720285753,
+              "signed_delta_l2": 2.6139600868134947,
+              "signed_delta_cosine": -0.650033391948367
+            },
+            "on": {
+              "raw_distance_pct": 32.91115034485124,
+              "normalized_distance_pct": 20.148396648394076,
+              "signed_delta_l2": 2.2882938865179936,
+              "signed_delta_cosine": -0.5782069854224436
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.34710531668683586,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.4620139281083233,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.3256662002955011,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.07182640652592331,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 31.07187879059603,
+              "normalized_distance_pct": 20.948253501197897,
+              "signed_delta_l2": 2.6885935858341847,
+              "signed_delta_cosine": -0.3914458631117236
+            },
+            "on": {
+              "raw_distance_pct": 30.80603053703546,
+              "normalized_distance_pct": 21.44954942897743,
+              "signed_delta_l2": 2.43925156088134,
+              "signed_delta_cosine": -0.38250418977623746
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.26584825356056996,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.5012959277795339,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.24934202495284463,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.008941673335486122,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 33.18919405836118,
+              "normalized_distance_pct": 21.66049717390214,
+              "signed_delta_l2": 2.2723573701145803,
+              "signed_delta_cosine": -0.10024986258107085
+            },
+            "on": {
+              "raw_distance_pct": 32.95503124663707,
+              "normalized_distance_pct": 22.24919514828843,
+              "signed_delta_l2": 2.0857441123628573,
+              "signed_delta_cosine": -0.135367847781706
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.23416281172411146,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.5886979743862888,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.186613257751723,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.03511798520063514,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "on": 5
+        },
+        "signed_delta_cosine": {
+          "off": 2,
+          "on": 3
+        }
+      },
+      "historical_hood_label_assigned": null
+    },
+    {
+      "task": "dry_pot",
+      "june_date": "2026-06-07",
+      "reference_date": "2026-11-08",
+      "channel": "joint",
+      "june_group_records": 5,
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 12.84395201453657,
+            "normalized_distance_pct": 11.672233049025117,
+            "signed_delta_l2": 2.261519969703682,
+            "signed_delta_cosine": 0.05427190709721611
+          },
+          "on": {
+            "raw_distance_pct": 12.759365772709005,
+            "normalized_distance_pct": 11.915978026525597,
+            "signed_delta_l2": 2.323083278945419,
+            "signed_delta_cosine": 0.011233070067390952
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.0845862418275658,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.24374497750048008,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.06156330924173714,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.04303883702982516,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_records": [
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.977603076274955,
+              "normalized_distance_pct": 11.565563392683833,
+              "signed_delta_l2": 2.2798669639288627,
+              "signed_delta_cosine": 0.027533967378485645
+            },
+            "on": {
+              "raw_distance_pct": 12.903472265348292,
+              "normalized_distance_pct": 11.820201542530114,
+              "signed_delta_l2": 2.346108172559803,
+              "signed_delta_cosine": -0.02028228295269636
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.07413081092666296,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2546381498462811,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.0662412086309403,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.047816250331182,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.8777024010615,
+              "normalized_distance_pct": 11.798926685628306,
+              "signed_delta_l2": 2.0956595360124814,
+              "signed_delta_cosine": 0.16062469115100902
+            },
+            "on": {
+              "raw_distance_pct": 12.800666600401597,
+              "normalized_distance_pct": 12.023532949320364,
+              "signed_delta_l2": 2.1510301575848674,
+              "signed_delta_cosine": 0.12406267545776377
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.07703580065990323,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.22460626369205805,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.055370621572385925,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.036562015693245256,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.495609527454521,
+              "normalized_distance_pct": 11.080354571004586,
+              "signed_delta_l2": 2.722221600581745,
+              "signed_delta_cosine": -0.27300257006407835
+            },
+            "on": {
+              "raw_distance_pct": 12.398485195379582,
+              "normalized_distance_pct": 11.312073698228325,
+              "signed_delta_l2": 2.763181723953297,
+              "signed_delta_cosine": -0.3003156935473305
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.09712433207493909,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2317191272237391,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.04096012337155219,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.027313123483252155,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 12.360245062881436,
+              "normalized_distance_pct": 11.351835039565461,
+              "signed_delta_l2": 1.9325976562004963,
+              "signed_delta_cosine": 0.2147849789482381
+            },
+            "on": {
+              "raw_distance_pct": 12.261927467039984,
+              "normalized_distance_pct": 11.556345256760494,
+              "signed_delta_l2": 1.9750308882187588,
+              "signed_delta_cosine": 0.18826654980723506
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.09831759584145239,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.2045102171950326,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.042433232018262546,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.026518429141003025,
+              "matches_recorded_label": null
+            }
+          }
+        },
+        {
+          "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+          "scores": {
+            "off": {
+              "raw_distance_pct": 13.647156799968686,
+              "normalized_distance_pct": 12.670780573830372,
+              "signed_delta_l2": 2.5998770579680817,
+              "signed_delta_cosine": 0.04062865869071771
+            },
+            "on": {
+              "raw_distance_pct": 13.576357388669834,
+              "normalized_distance_pct": 12.920411387051782,
+              "signed_delta_l2": 2.666380956892975,
+              "signed_delta_cosine": -0.0028891586469434365
+            }
+          },
+          "decisions": {
+            "raw_distance_pct": {
+              "preferred_recorded_label": "on",
+              "margin_favoring_on": 0.07079941129885192,
+              "matches_recorded_label": null
+            },
+            "normalized_distance_pct": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.24963081322141,
+              "matches_recorded_label": null
+            },
+            "signed_delta_l2": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.06650389892489317,
+              "matches_recorded_label": null
+            },
+            "signed_delta_cosine": {
+              "preferred_recorded_label": "off",
+              "margin_favoring_on": -0.04351781733766115,
+              "matches_recorded_label": null
+            }
+          }
+        }
+      ],
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      },
+      "historical_hood_label_assigned": null
+    }
+  ]
+}

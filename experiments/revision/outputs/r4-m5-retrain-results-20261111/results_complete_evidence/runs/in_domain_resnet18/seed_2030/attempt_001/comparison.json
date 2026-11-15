@@ -1,0 +1,37 @@
+{
+  "run_id": "in_domain_resnet18/seed_2030",
+  "protocol": "in_domain",
+  "modality": "csi",
+  "model": "resnet18",
+  "clean_test_n": 1218,
+  "old_all_test": {
+    "accuracy": 0.9705159705159705,
+    "balanced_accuracy": 0.9703418483449944,
+    "macro_f1": 0.9701562818935362,
+    "weighted_f1": 0.9705240749274429
+  },
+  "old_clean_test": {
+    "accuracy": 0.9704433497536946,
+    "balanced_accuracy": 0.9702694950505156,
+    "macro_f1": 0.9700671615551366,
+    "weighted_f1": 0.9704522594528734
+  },
+  "retrained_clean_test": {
+    "accuracy": 0.9638752052545156,
+    "balanced_accuracy": 0.9658294613683313,
+    "macro_f1": 0.9629492935669877,
+    "weighted_f1": 0.9639448609011274
+  },
+  "retraining_delta_pp": {
+    "accuracy": -0.6568144499178974,
+    "balanced_accuracy": -0.44400336821843744,
+    "macro_f1": -0.7117867988148951,
+    "weighted_f1": -0.650739855174598
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": -0.6640765261454851,
+    "balanced_accuracy": -0.45123869766631186,
+    "macro_f1": -0.7206988326548536,
+    "weighted_f1": -0.657921402631545
+  }
+}

@@ -1,0 +1,2 @@
+Scope update, 13 November 2026
+Current dataset: 7,201 records, including 241 unoccupied (64 original + 177 supplemental). The 26 hood-off heating records were moved outside the formal release by author choice. Historical analyses in this archive retain all 203 collected supplemental records, including those 26; no results have been recomputed for the selected subset. The author confirmed the original ten kitchen heating records used the hood-on setting.

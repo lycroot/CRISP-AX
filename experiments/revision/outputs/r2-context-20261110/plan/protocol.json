@@ -1,0 +1,987 @@
+{
+  "created_at_local": "2026-11-10T14:02:39.026475+08:00",
+  "purpose": "Matched comparison of seen versus unseen target environments with held-out test participants.",
+  "manifest_sha256": "7d7ea605819c2c988b068b3f86ed77419c5a801c0d49b279b74c671cfb654a00",
+  "cohort_count": 3638,
+  "actions": [
+    "fall_like",
+    "post_fall_wave",
+    "sit_down",
+    "stand_up"
+  ],
+  "environments": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "participants": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10"
+  ],
+  "selection_rule": "Sort each person/environment/action cell by SHA256('2026|'+sample_id); take a fixed prefix, with no model results used.",
+  "selection_seed": 2026,
+  "minimum_cell_count": 29,
+  "selected_train_or_val_windows_per_person_action": 28,
+  "seen_windows_per_person_action_in_target_room": 28,
+  "unseen_windows_per_person_action_in_each_of_two_other_rooms": 14,
+  "participant_protocol": "Five fixed two-person test folds; next pair for validation, remaining six people for training. Same people and test samples in both conditions.",
+  "run_count": 30,
+  "architecture": "r3d_18",
+  "pretrained": "R3D_18_Weights.KINETICS400_V1",
+  "pretrained_sha256": "b3b3357ead25631ec9c57362ff2128a92d0427e01e2cd184951a44380c3f2e9d",
+  "training": {
+    "epochs": 50,
+    "batch_size": 16,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "patience": 10,
+    "num_workers": 8,
+    "seed": 2026,
+    "device": "cuda",
+    "amp": true,
+    "pretrained": true,
+    "arch": "r3d_18"
+  },
+  "cache": {
+    "frames": 16,
+    "height": 128,
+    "width": 171,
+    "color_space": "RGB",
+    "implementation_version": 1
+  },
+  "primary_metric": "Macro-F1 per target room/test-person pair; paired seen-minus-unseen difference in percentage points.",
+  "aggregation": "Report all 15 matched pairs and per-room mean/population SD across 5 folds. No significance test treating rooms or correlated folds as independent samples.",
+  "scope": [
+    "Four common actions only; cannot replace the original 14-class benchmark.",
+    "Environment shift includes background, viewpoint, objects and behavior; this experiment does not isolate background pixels causally.",
+    "One architecture and one fixed model seed; estimates are descriptive for this dataset and these three rooms.",
+    "Keep all test windows; no exclusion based on predictions. Unoccupied supplemental candidates are not used."
+  ],
+  "split_sha256": {
+    "E1_test_P01_P02_seen_env.csv": "b2c62b549305b872d6b2a476d1a2376f799060769c352bf58f82832f9c65d486",
+    "E1_test_P01_P02_unseen_env.csv": "b60b580006208c8610bc84c5650f161b7051010af039891891d0bb1d1d9b30b2",
+    "E1_test_P03_P04_seen_env.csv": "f448611b942b5517183b899454bf42d4ff7a0edeb08554d3d95f45550c3694fc",
+    "E1_test_P03_P04_unseen_env.csv": "9276b1a82180fd8db9361c54c11f8f8340aa049990acefe270e4d1a88dae1ea2",
+    "E1_test_P05_P06_seen_env.csv": "f682b15b7ca93d290111d1b211ef216745c0cc29a21a59fe49b53da59d8787bb",
+    "E1_test_P05_P06_unseen_env.csv": "6ed8deedaf9912f7ec393efd85ab856690ce1d501733b7e25d3f7df5c79eae50",
+    "E1_test_P07_P08_seen_env.csv": "e00dd441bef9ee3931d9aca6af725238ae5c8aab0d53509f3f1884a47fb1e5cf",
+    "E1_test_P07_P08_unseen_env.csv": "32d57ed81e6bccd061913c852b39f3b124e0f2d90c1e6247d3791d6240fb42f6",
+    "E1_test_P09_P10_seen_env.csv": "43b65b61d991754418378523f4879fdf435613a3239f2009488af663d2267ce4",
+    "E1_test_P09_P10_unseen_env.csv": "be7028e7077183cc2ffcdb95151d07a5f4712bbd942a1340f89ddef29e0f0252",
+    "E2_test_P01_P02_seen_env.csv": "b822618c0d3bd4fd8d9f5229f593e35b63e7a7232986feffe3a4164b11ee194a",
+    "E2_test_P01_P02_unseen_env.csv": "bd41224a9e579b68166a952f6ef07775400a6ce4053dd183511b0855d5465190",
+    "E2_test_P03_P04_seen_env.csv": "416b62303c08f571f1a21bcffe86b6ef24739dc8e2d183b0b226cc7a1fcee462",
+    "E2_test_P03_P04_unseen_env.csv": "7d2dcb29b3bc17ce89e7856f851ab5105c8ef9ba3d26dda2621f9f3ac09d8a3e",
+    "E2_test_P05_P06_seen_env.csv": "d8e7c7db160d551625547ed3d2cccf071d2b21d146baf3ed1d1ff393f885d382",
+    "E2_test_P05_P06_unseen_env.csv": "d7318ade99447ae2eac631907f285fc5a08fb4dc1c78081e692a20e302dfc466",
+    "E2_test_P07_P08_seen_env.csv": "d74076bf51179a17edccc890fc74d03bf618e28ece0f376842879569a18d2ae3",
+    "E2_test_P07_P08_unseen_env.csv": "c547f43111c27d71ad12183ad44802581c4cb70d2ed695e7aae05da1c993447a",
+    "E2_test_P09_P10_seen_env.csv": "3d4f9b82f40ab100cc7429f998442b723796d5a0fc5c75ff97bde0c4a7c8a87f",
+    "E2_test_P09_P10_unseen_env.csv": "ed5ba5de4fa3b23db4bc8b0dc9e7ce0af329a4c5a79a2106906755e478636145",
+    "E3_test_P01_P02_seen_env.csv": "45b4881d95ac11d6d160f953576ceeae7ed4ff45d721e17304488383ff07889b",
+    "E3_test_P01_P02_unseen_env.csv": "1e8bad7716ff510162afa874e2907ebbeb8e2d7d18549f4b05f88fe73819cedd",
+    "E3_test_P03_P04_seen_env.csv": "6f9b4d453dacf33e180d08ca607886c8b17fa08d9e79e732b14e968e53fee056",
+    "E3_test_P03_P04_unseen_env.csv": "2d6153f55a13ff2c4ef48bd227ad1651c4f2598b84084d67d7565e42c1b4d042",
+    "E3_test_P05_P06_seen_env.csv": "ea416f0d9dd25dc7dc494524c1f5e7fe5a91640dac59f764d2269415e71f72e1",
+    "E3_test_P05_P06_unseen_env.csv": "8f79a42c597d9803b0cae41f8fe7ee51c0cd379a7108c188ebb0b641690e562f",
+    "E3_test_P07_P08_seen_env.csv": "78342f508477f15a8b2cd31d7c016875914f72b44eda8e0876061b061bc8e189",
+    "E3_test_P07_P08_unseen_env.csv": "e255796807394508a79bcf4b06d9d3734c5a953e9a637a32479e662e2c6ce5f7",
+    "E3_test_P09_P10_seen_env.csv": "0a64dc640c70b42ec90d708bcb564c612103c0d7cd6b24e1c845381bc36d8b37",
+    "E3_test_P09_P10_unseen_env.csv": "c2b0c598bb70878eae726683b4ddbe2ce2b2f95b1ef9662e84913b697c336afe"
+  },
+  "runs": [
+    {
+      "run_id": "E1_test_P01_P02_seen_env",
+      "target_environment": "E1",
+      "fold_index": 0,
+      "condition": "seen_env",
+      "train_people": [
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P03",
+        "P04"
+      ],
+      "test_people": [
+        "P01",
+        "P02"
+      ],
+      "train_environments": [
+        "E1"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 246,
+      "split_file": "historical-source:HS-aa6603b1e65afe70"
+    },
+    {
+      "run_id": "E1_test_P01_P02_unseen_env",
+      "target_environment": "E1",
+      "fold_index": 0,
+      "condition": "unseen_env",
+      "train_people": [
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P03",
+        "P04"
+      ],
+      "test_people": [
+        "P01",
+        "P02"
+      ],
+      "train_environments": [
+        "E2",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 246,
+      "split_file": "historical-source:HS-f407310575415733"
+    },
+    {
+      "run_id": "E1_test_P03_P04_seen_env",
+      "target_environment": "E1",
+      "fold_index": 1,
+      "condition": "seen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P05",
+        "P06"
+      ],
+      "test_people": [
+        "P03",
+        "P04"
+      ],
+      "train_environments": [
+        "E1"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 238,
+      "split_file": "historical-source:HS-2cc5e0eb142a83c9"
+    },
+    {
+      "run_id": "E1_test_P03_P04_unseen_env",
+      "target_environment": "E1",
+      "fold_index": 1,
+      "condition": "unseen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P05",
+        "P06"
+      ],
+      "test_people": [
+        "P03",
+        "P04"
+      ],
+      "train_environments": [
+        "E2",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 238,
+      "split_file": "historical-source:HS-79f03947114fca57"
+    },
+    {
+      "run_id": "E1_test_P05_P06_seen_env",
+      "target_environment": "E1",
+      "fold_index": 2,
+      "condition": "seen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P07",
+        "P08"
+      ],
+      "test_people": [
+        "P05",
+        "P06"
+      ],
+      "train_environments": [
+        "E1"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-b7113c7296ff5381"
+    },
+    {
+      "run_id": "E1_test_P05_P06_unseen_env",
+      "target_environment": "E1",
+      "fold_index": 2,
+      "condition": "unseen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P07",
+        "P08"
+      ],
+      "test_people": [
+        "P05",
+        "P06"
+      ],
+      "train_environments": [
+        "E2",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-10b44d3b78e8c225"
+    },
+    {
+      "run_id": "E1_test_P07_P08_seen_env",
+      "target_environment": "E1",
+      "fold_index": 3,
+      "condition": "seen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "val_people": [
+        "P09",
+        "P10"
+      ],
+      "test_people": [
+        "P07",
+        "P08"
+      ],
+      "train_environments": [
+        "E1"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 249,
+      "split_file": "historical-source:HS-43a8ad2a0608b932"
+    },
+    {
+      "run_id": "E1_test_P07_P08_unseen_env",
+      "target_environment": "E1",
+      "fold_index": 3,
+      "condition": "unseen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "val_people": [
+        "P09",
+        "P10"
+      ],
+      "test_people": [
+        "P07",
+        "P08"
+      ],
+      "train_environments": [
+        "E2",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 249,
+      "split_file": "historical-source:HS-34efe3bda1064cf8"
+    },
+    {
+      "run_id": "E1_test_P09_P10_seen_env",
+      "target_environment": "E1",
+      "fold_index": 4,
+      "condition": "seen_env",
+      "train_people": [
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "val_people": [
+        "P01",
+        "P02"
+      ],
+      "test_people": [
+        "P09",
+        "P10"
+      ],
+      "train_environments": [
+        "E1"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-0b787892f1e1ffe2"
+    },
+    {
+      "run_id": "E1_test_P09_P10_unseen_env",
+      "target_environment": "E1",
+      "fold_index": 4,
+      "condition": "unseen_env",
+      "train_people": [
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "val_people": [
+        "P01",
+        "P02"
+      ],
+      "test_people": [
+        "P09",
+        "P10"
+      ],
+      "train_environments": [
+        "E2",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-1f0ba97f1cdaa98f"
+    },
+    {
+      "run_id": "E2_test_P01_P02_seen_env",
+      "target_environment": "E2",
+      "fold_index": 0,
+      "condition": "seen_env",
+      "train_people": [
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P03",
+        "P04"
+      ],
+      "test_people": [
+        "P01",
+        "P02"
+      ],
+      "train_environments": [
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 246,
+      "split_file": "historical-source:HS-5d95b0afddb2cfbf"
+    },
+    {
+      "run_id": "E2_test_P01_P02_unseen_env",
+      "target_environment": "E2",
+      "fold_index": 0,
+      "condition": "unseen_env",
+      "train_people": [
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P03",
+        "P04"
+      ],
+      "test_people": [
+        "P01",
+        "P02"
+      ],
+      "train_environments": [
+        "E1",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 246,
+      "split_file": "historical-source:HS-1c959013c2b2d0cd"
+    },
+    {
+      "run_id": "E2_test_P03_P04_seen_env",
+      "target_environment": "E2",
+      "fold_index": 1,
+      "condition": "seen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P05",
+        "P06"
+      ],
+      "test_people": [
+        "P03",
+        "P04"
+      ],
+      "train_environments": [
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 241,
+      "split_file": "historical-source:HS-d5ab7b78743ed5e8"
+    },
+    {
+      "run_id": "E2_test_P03_P04_unseen_env",
+      "target_environment": "E2",
+      "fold_index": 1,
+      "condition": "unseen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P05",
+        "P06"
+      ],
+      "test_people": [
+        "P03",
+        "P04"
+      ],
+      "train_environments": [
+        "E1",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 241,
+      "split_file": "historical-source:HS-9e8c6fe7f7bf0faa"
+    },
+    {
+      "run_id": "E2_test_P05_P06_seen_env",
+      "target_environment": "E2",
+      "fold_index": 2,
+      "condition": "seen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P07",
+        "P08"
+      ],
+      "test_people": [
+        "P05",
+        "P06"
+      ],
+      "train_environments": [
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-98d6c9d8e6a205df"
+    },
+    {
+      "run_id": "E2_test_P05_P06_unseen_env",
+      "target_environment": "E2",
+      "fold_index": 2,
+      "condition": "unseen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P07",
+        "P08"
+      ],
+      "test_people": [
+        "P05",
+        "P06"
+      ],
+      "train_environments": [
+        "E1",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-3fee2fda4b1964ac"
+    },
+    {
+      "run_id": "E2_test_P07_P08_seen_env",
+      "target_environment": "E2",
+      "fold_index": 3,
+      "condition": "seen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "val_people": [
+        "P09",
+        "P10"
+      ],
+      "test_people": [
+        "P07",
+        "P08"
+      ],
+      "train_environments": [
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 245,
+      "split_file": "historical-source:HS-9461df7c0a12ac1d"
+    },
+    {
+      "run_id": "E2_test_P07_P08_unseen_env",
+      "target_environment": "E2",
+      "fold_index": 3,
+      "condition": "unseen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "val_people": [
+        "P09",
+        "P10"
+      ],
+      "test_people": [
+        "P07",
+        "P08"
+      ],
+      "train_environments": [
+        "E1",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 245,
+      "split_file": "historical-source:HS-4cfe3c34fcd71bc8"
+    },
+    {
+      "run_id": "E2_test_P09_P10_seen_env",
+      "target_environment": "E2",
+      "fold_index": 4,
+      "condition": "seen_env",
+      "train_people": [
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "val_people": [
+        "P01",
+        "P02"
+      ],
+      "test_people": [
+        "P09",
+        "P10"
+      ],
+      "train_environments": [
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 245,
+      "split_file": "historical-source:HS-2f08cb4f7b21863a"
+    },
+    {
+      "run_id": "E2_test_P09_P10_unseen_env",
+      "target_environment": "E2",
+      "fold_index": 4,
+      "condition": "unseen_env",
+      "train_people": [
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "val_people": [
+        "P01",
+        "P02"
+      ],
+      "test_people": [
+        "P09",
+        "P10"
+      ],
+      "train_environments": [
+        "E1",
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 245,
+      "split_file": "historical-source:HS-eff12851798db20d"
+    },
+    {
+      "run_id": "E3_test_P01_P02_seen_env",
+      "target_environment": "E3",
+      "fold_index": 0,
+      "condition": "seen_env",
+      "train_people": [
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P03",
+        "P04"
+      ],
+      "test_people": [
+        "P01",
+        "P02"
+      ],
+      "train_environments": [
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-3684d07f7734d57c"
+    },
+    {
+      "run_id": "E3_test_P01_P02_unseen_env",
+      "target_environment": "E3",
+      "fold_index": 0,
+      "condition": "unseen_env",
+      "train_people": [
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P03",
+        "P04"
+      ],
+      "test_people": [
+        "P01",
+        "P02"
+      ],
+      "train_environments": [
+        "E1",
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-515e82a67883adc3"
+    },
+    {
+      "run_id": "E3_test_P03_P04_seen_env",
+      "target_environment": "E3",
+      "fold_index": 1,
+      "condition": "seen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P05",
+        "P06"
+      ],
+      "test_people": [
+        "P03",
+        "P04"
+      ],
+      "train_environments": [
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-d45e4949310ab546"
+    },
+    {
+      "run_id": "E3_test_P03_P04_unseen_env",
+      "target_environment": "E3",
+      "fold_index": 1,
+      "condition": "unseen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P05",
+        "P06"
+      ],
+      "test_people": [
+        "P03",
+        "P04"
+      ],
+      "train_environments": [
+        "E1",
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-fe5adb61ea50a0e2"
+    },
+    {
+      "run_id": "E3_test_P05_P06_seen_env",
+      "target_environment": "E3",
+      "fold_index": 2,
+      "condition": "seen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P07",
+        "P08"
+      ],
+      "test_people": [
+        "P05",
+        "P06"
+      ],
+      "train_environments": [
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-ecf7f59c6a9146a9"
+    },
+    {
+      "run_id": "E3_test_P05_P06_unseen_env",
+      "target_environment": "E3",
+      "fold_index": 2,
+      "condition": "unseen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P09",
+        "P10"
+      ],
+      "val_people": [
+        "P07",
+        "P08"
+      ],
+      "test_people": [
+        "P05",
+        "P06"
+      ],
+      "train_environments": [
+        "E1",
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 240,
+      "split_file": "historical-source:HS-f1047e462475212a"
+    },
+    {
+      "run_id": "E3_test_P07_P08_seen_env",
+      "target_environment": "E3",
+      "fold_index": 3,
+      "condition": "seen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "val_people": [
+        "P09",
+        "P10"
+      ],
+      "test_people": [
+        "P07",
+        "P08"
+      ],
+      "train_environments": [
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 245,
+      "split_file": "historical-source:HS-e25815d57ee5ea24"
+    },
+    {
+      "run_id": "E3_test_P07_P08_unseen_env",
+      "target_environment": "E3",
+      "fold_index": 3,
+      "condition": "unseen_env",
+      "train_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "val_people": [
+        "P09",
+        "P10"
+      ],
+      "test_people": [
+        "P07",
+        "P08"
+      ],
+      "train_environments": [
+        "E1",
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 245,
+      "split_file": "historical-source:HS-d55347675b4aba8a"
+    },
+    {
+      "run_id": "E3_test_P09_P10_seen_env",
+      "target_environment": "E3",
+      "fold_index": 4,
+      "condition": "seen_env",
+      "train_people": [
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "val_people": [
+        "P01",
+        "P02"
+      ],
+      "test_people": [
+        "P09",
+        "P10"
+      ],
+      "train_environments": [
+        "E3"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 243,
+      "split_file": "historical-source:HS-317618ab17736ee7"
+    },
+    {
+      "run_id": "E3_test_P09_P10_unseen_env",
+      "target_environment": "E3",
+      "fold_index": 4,
+      "condition": "unseen_env",
+      "train_people": [
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "val_people": [
+        "P01",
+        "P02"
+      ],
+      "test_people": [
+        "P09",
+        "P10"
+      ],
+      "train_environments": [
+        "E1",
+        "E2"
+      ],
+      "train_samples": 672,
+      "val_samples": 224,
+      "test_samples": 243,
+      "split_file": "historical-source:HS-264a86df0c680b74"
+    }
+  ]
+}

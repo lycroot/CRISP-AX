@@ -1,0 +1,82 @@
+{
+  "dataset_root": "source-ref/P001382",
+  "cache_root": "source-ref/P001380",
+  "device": "cuda",
+  "class_names": [
+    "bed_fall_sim",
+    "bend_pick",
+    "brush_teeth",
+    "fall_like",
+    "get_up",
+    "lie_down",
+    "post_fall_wave",
+    "reading",
+    "sit_down",
+    "stand_up",
+    "support_wall",
+    "turn_over",
+    "walk",
+    "wash_hands"
+  ],
+  "cache_config": {
+    "target_packets": 256,
+    "target_subcarriers": 128,
+    "low_energy_ratio": 0.05,
+    "signature": "amplitude_logz_t256_f128_low0.05_v1"
+  },
+  "training_config": {
+    "epochs": 50,
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0,
+    "dropout": 0.1,
+    "patience": 10,
+    "num_workers": 8,
+    "seed": 2030,
+    "device": "cuda",
+    "arch": "transformer"
+  },
+  "model": {
+    "arch": "transformer",
+    "description": "Linear packet projection with learned positions and a Transformer encoder",
+    "trainable_parameters": 696206
+  },
+  "runtime": {
+    "software_versions": {
+      "python": "3.12.3",
+      "numpy": "2.5.0",
+      "torch": "2.8.0+cu128",
+      "matplotlib": "3.10.5"
+    },
+    "accelerator": {
+      "cuda_available": true,
+      "cuda_runtime": "12.8",
+      "cudnn": 91002,
+      "device_name": "NVIDIA GeForce RTX 4090"
+    }
+  },
+  "in_domain_split": {
+    "protocol": "person_action_stratified_in_domain",
+    "stratification": [
+      "person_id",
+      "action_id"
+    ],
+    "target_ratios": {
+      "train": 0.65,
+      "validation": 0.175,
+      "test": 0.175
+    },
+    "seed": 2030,
+    "total_samples": 6960,
+    "counts": {
+      "train": 4547,
+      "validation": 1192,
+      "test": 1221
+    },
+    "actual_ratios": {
+      "train": 0.6533045977011495,
+      "validation": 0.17126436781609194,
+      "test": 0.17543103448275862
+    }
+  }
+}

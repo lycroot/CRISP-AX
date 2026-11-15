@@ -1,0 +1,79 @@
+{
+  "accuracy": 0.8658536585365854,
+  "balanced_accuracy": 0.8637820512820513,
+  "macro_f1": 0.8590393477490252,
+  "weighted_f1": 0.858150111100544,
+  "num_samples": 246,
+  "per_class": [
+    {
+      "class_index": 0,
+      "class_name": "fall_like",
+      "precision": 1.0,
+      "recall": 0.5166666666666667,
+      "f1": 0.6813186813186815,
+      "support": 60
+    },
+    {
+      "class_index": 1,
+      "class_name": "post_fall_wave",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 61
+    },
+    {
+      "class_index": 2,
+      "class_name": "sit_down",
+      "precision": 0.6777777777777778,
+      "recall": 0.9384615384615385,
+      "f1": 0.7870967741935484,
+      "support": 65
+    },
+    {
+      "class_index": 3,
+      "class_name": "stand_up",
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "support": 60
+    }
+  ],
+  "confusion_matrix": [
+    [
+      31,
+      0,
+      29,
+      0
+    ],
+    [
+      0,
+      61,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      61,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      60
+    ]
+  ],
+  "test_loss": 0.4399232631776391,
+  "best_epoch": 1,
+  "best_val_macro_f1": 1.0,
+  "arch": "r3d_18",
+  "protocol": "matched_seen_unseen_environment",
+  "condition": "unseen_env",
+  "target_environment": "E1",
+  "test_people": [
+    "P01",
+    "P02"
+  ],
+  "confusion_matrix_png_written": true
+}

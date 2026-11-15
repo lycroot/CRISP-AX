@@ -1,0 +1,256 @@
+{
+  "november_background_and_hood_only": [
+    {
+      "date": "2026-11-07",
+      "task": "background",
+      "sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "record_count": 5,
+      "L_Q_by_channel": {
+        "rx1": {
+          "L": [
+            137.81507873535156,
+            140.76576232910156,
+            136.82379150390625,
+            140.0946044921875,
+            140.56137084960938
+          ],
+          "Q": [
+            3.26418137550354,
+            2.4685416221618652,
+            2.7040212154388428,
+            4.602810382843018,
+            4.612945556640625
+          ]
+        },
+        "rx2": {
+          "L": [
+            12.369317054748535,
+            12.165525436401367,
+            12.649110794067383,
+            13.379035949707031,
+            13.601470947265625
+          ],
+          "Q": [
+            0.9853619337081909,
+            0.6832205057144165,
+            0.6561326384544373,
+            1.0821870565414429,
+            0.8538761138916016
+          ]
+        },
+        "joint": {
+          "L": [
+            138.65965270996094,
+            141.5811767578125,
+            137.52362060546875,
+            140.85809326171875,
+            141.385986328125
+          ],
+          "Q": [
+            3.283071279525757,
+            2.5592360496520996,
+            2.8293280601501465,
+            4.705291271209717,
+            4.643757343292236
+          ]
+        }
+      },
+      "role": "Background supplies the same-date reference; hood-only records document context and are not substituted for task-matched on/off templates."
+    },
+    {
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R001",
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R002",
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R003",
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R004",
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R005"
+      ],
+      "record_count": 5,
+      "L_Q_by_channel": {
+        "rx1": {
+          "L": [
+            138.2931671142578,
+            140.46707153320312,
+            138.90823364257812,
+            140.52401733398438,
+            140.21234130859375
+          ],
+          "Q": [
+            4.75892972946167,
+            3.5063345432281494,
+            4.83848237991333,
+            4.105032444000244,
+            3.734438896179199
+          ]
+        },
+        "rx2": {
+          "L": [
+            15.033296585083008,
+            13.152946472167969,
+            13.928388595581055,
+            15.620499610900879,
+            14.03566837310791
+          ],
+          "Q": [
+            0.8942915201187134,
+            1.0963785648345947,
+            1.3194904327392578,
+            1.2251043319702148,
+            0.929372251033783
+          ]
+        },
+        "joint": {
+          "L": [
+            139.25515747070312,
+            141.25506591796875,
+            139.76315307617188,
+            141.5150146484375,
+            141.1417236328125
+          ],
+          "Q": [
+            4.876533508300781,
+            3.6316189765930176,
+            4.851773262023926,
+            4.2343549728393555,
+            3.768169403076172
+          ]
+        }
+      },
+      "role": "Background supplies the same-date reference; hood-only records document context and are not substituted for task-matched on/off templates."
+    },
+    {
+      "date": "2026-11-08",
+      "task": "background",
+      "sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "record_count": 5,
+      "L_Q_by_channel": {
+        "rx1": {
+          "L": [
+            140.29342651367188,
+            140.79232788085938,
+            138.15478515625,
+            140.07318115234375,
+            139.83810424804688
+          ],
+          "Q": [
+            2.689293622970581,
+            2.460080623626709,
+            2.7043378353118896,
+            2.6685373783111572,
+            2.55876088142395
+          ]
+        },
+        "rx2": {
+          "L": [
+            82.37110900878906,
+            82.09750366210938,
+            80.61479187011719,
+            82.52877807617188,
+            81.9603500366211
+          ],
+          "Q": [
+            0.9547223448753357,
+            1.0793054103851318,
+            0.8909942507743835,
+            0.8102200031280518,
+            0.7939882278442383
+          ]
+        },
+        "joint": {
+          "L": [
+            162.7197265625,
+            162.6053466796875,
+            159.5281219482422,
+            162.37379455566406,
+            161.51315307617188
+          ],
+          "Q": [
+            2.3310635089874268,
+            2.285705089569092,
+            2.475645065307617,
+            2.269428014755249,
+            2.2441585063934326
+          ]
+        }
+      },
+      "role": "Background supplies the same-date reference; hood-only records document context and are not substituted for task-matched on/off templates."
+    },
+    {
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R001",
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R002",
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R003",
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R004",
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R005"
+      ],
+      "record_count": 5,
+      "L_Q_by_channel": {
+        "rx1": {
+          "L": [
+            138.32296752929688,
+            141.6041259765625,
+            143.03497314453125,
+            143.21487426757812,
+            140.07676696777344
+          ],
+          "Q": [
+            3.8013906478881836,
+            4.105032444000244,
+            2.754786491394043,
+            2.8331286907196045,
+            3.824431896209717
+          ]
+        },
+        "rx2": {
+          "L": [
+            77.09085083007812,
+            80.28075408935547,
+            79.55814361572266,
+            81.00617218017578,
+            80.293212890625
+          ],
+          "Q": [
+            1.607545018196106,
+            4.086877822875977,
+            1.0999486446380615,
+            0.9298147559165955,
+            2.330927848815918
+          ]
+        },
+        "joint": {
+          "L": [
+            158.02926635742188,
+            162.9370880126953,
+            163.67495727539062,
+            164.9560546875,
+            161.31336975097656
+          ],
+          "Q": [
+            3.937138080596924,
+            5.530396938323975,
+            2.3940677642822266,
+            2.5183568000793457,
+            3.6723849773406982
+          ]
+        }
+      },
+      "role": "Background supplies the same-date reference; hood-only records document context and are not substituted for task-matched on/off templates."
+    }
+  ]
+}

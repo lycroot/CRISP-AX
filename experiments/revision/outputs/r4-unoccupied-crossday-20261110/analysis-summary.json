@@ -1,0 +1,169 @@
+{
+  "created_utc": "2026-11-10T09:13:41.852915+00:00",
+  "records": 203,
+  "primary_date_records": 194,
+  "extra_records_without_same_day_background": 9,
+  "primary_comparisons": 15,
+  "secondary_comparisons": 24,
+  "kitchen_targeted_secondary_comparisons": 4,
+  "features": {
+    "L": {
+      "status_counts": {
+        "direction_inconsistent": 9,
+        "same_direction_limited": 5,
+        "direction_ranking_consistent": 1
+      },
+      "primary_rule_passed": [
+        "E4_dry_pot_hood_on__vs__E4_background"
+      ],
+      "sensitivity_robust": [
+        "E4_dry_pot_hood_on__vs__E4_background"
+      ],
+      "same_direction_limited": [
+        "E1_heater_transition__vs__E1_background",
+        "E2_heater_transition__vs__E2_background",
+        "E3_faucet__vs__E3_background",
+        "E4_hood__vs__E4_background",
+        "E4_kettle_hood_on__vs__E4_background"
+      ],
+      "opposite_directions": [
+        "E1_heater_cloth_front__vs__E1_background",
+        "E1_heater_stable__vs__E1_background",
+        "E2_heater_stable__vs__E2_background",
+        "E3_bucket_filling_sim__vs__E3_background",
+        "E3_bucket_overflow_sim__vs__E3_background",
+        "E3_exhaust_fan__vs__E3_background",
+        "E3_shower__vs__E3_background",
+        "E4_dry_pot_hood_off__vs__E4_background",
+        "E4_kettle_hood_off__vs__E4_background"
+      ]
+    },
+    "Q": {
+      "status_counts": {
+        "direction_inconsistent": 14,
+        "same_direction_limited": 1
+      },
+      "primary_rule_passed": [],
+      "sensitivity_robust": [],
+      "same_direction_limited": [
+        "E4_hood__vs__E4_background"
+      ],
+      "opposite_directions": [
+        "E1_heater_cloth_front__vs__E1_background",
+        "E1_heater_stable__vs__E1_background",
+        "E1_heater_transition__vs__E1_background",
+        "E2_heater_stable__vs__E2_background",
+        "E2_heater_transition__vs__E2_background",
+        "E3_bucket_filling_sim__vs__E3_background",
+        "E3_bucket_overflow_sim__vs__E3_background",
+        "E3_exhaust_fan__vs__E3_background",
+        "E3_faucet__vs__E3_background",
+        "E3_shower__vs__E3_background",
+        "E4_dry_pot_hood_off__vs__E4_background",
+        "E4_dry_pot_hood_on__vs__E4_background",
+        "E4_kettle_hood_off__vs__E4_background",
+        "E4_kettle_hood_on__vs__E4_background"
+      ]
+    }
+  },
+  "secondary_features": {
+    "L": {
+      "status_counts": {
+        "direction_inconsistent": 17,
+        "same_direction_limited": 5,
+        "direction_ranking_consistent": 2
+      },
+      "primary_rule_passed": [
+        "E3_faucet__vs__E3_exhaust_fan",
+        "E3_shower__vs__E3_exhaust_fan"
+      ],
+      "sensitivity_robust": [
+        "E3_faucet__vs__E3_exhaust_fan",
+        "E3_shower__vs__E3_exhaust_fan"
+      ],
+      "same_direction_limited": [
+        "E2_heater_transition__vs__E2_heater_stable",
+        "E3_bucket_overflow_sim__vs__E3_bucket_filling_sim",
+        "E4_kettle_hood_on__vs__E4_dry_pot_hood_off",
+        "E4_dry_pot_hood_on__vs__E4_hood",
+        "E4_kettle_hood_on__vs__E4_hood"
+      ],
+      "opposite_directions": [
+        "E1_heater_stable__vs__E1_heater_cloth_front",
+        "E1_heater_transition__vs__E1_heater_cloth_front",
+        "E1_heater_transition__vs__E1_heater_stable",
+        "E3_exhaust_fan__vs__E3_bucket_filling_sim",
+        "E3_faucet__vs__E3_bucket_filling_sim",
+        "E3_shower__vs__E3_bucket_filling_sim",
+        "E3_exhaust_fan__vs__E3_bucket_overflow_sim",
+        "E3_faucet__vs__E3_bucket_overflow_sim",
+        "E3_shower__vs__E3_bucket_overflow_sim",
+        "E3_shower__vs__E3_faucet",
+        "E4_dry_pot_hood_on__vs__E4_dry_pot_hood_off",
+        "E4_hood__vs__E4_dry_pot_hood_off",
+        "E4_kettle_hood_off__vs__E4_dry_pot_hood_off",
+        "E4_kettle_hood_off__vs__E4_dry_pot_hood_on",
+        "E4_kettle_hood_on__vs__E4_dry_pot_hood_on",
+        "E4_kettle_hood_off__vs__E4_hood",
+        "E4_kettle_hood_on__vs__E4_kettle_hood_off"
+      ]
+    },
+    "Q": {
+      "status_counts": {
+        "direction_ranking_consistent": 1,
+        "same_direction_limited": 18,
+        "direction_inconsistent": 5
+      },
+      "primary_rule_passed": [
+        "E1_heater_stable__vs__E1_heater_cloth_front"
+      ],
+      "sensitivity_robust": [
+        "E1_heater_stable__vs__E1_heater_cloth_front"
+      ],
+      "same_direction_limited": [
+        "E1_heater_transition__vs__E1_heater_cloth_front",
+        "E1_heater_transition__vs__E1_heater_stable",
+        "E3_shower__vs__E3_bucket_filling_sim",
+        "E3_faucet__vs__E3_bucket_overflow_sim",
+        "E3_shower__vs__E3_bucket_overflow_sim",
+        "E3_faucet__vs__E3_exhaust_fan",
+        "E3_shower__vs__E3_exhaust_fan",
+        "E3_shower__vs__E3_faucet",
+        "E4_dry_pot_hood_on__vs__E4_dry_pot_hood_off",
+        "E4_hood__vs__E4_dry_pot_hood_off",
+        "E4_kettle_hood_off__vs__E4_dry_pot_hood_off",
+        "E4_kettle_hood_on__vs__E4_dry_pot_hood_off",
+        "E4_dry_pot_hood_on__vs__E4_hood",
+        "E4_kettle_hood_off__vs__E4_dry_pot_hood_on",
+        "E4_kettle_hood_on__vs__E4_dry_pot_hood_on",
+        "E4_kettle_hood_off__vs__E4_hood",
+        "E4_kettle_hood_on__vs__E4_hood",
+        "E4_kettle_hood_on__vs__E4_kettle_hood_off"
+      ],
+      "opposite_directions": [
+        "E2_heater_transition__vs__E2_heater_stable",
+        "E3_bucket_overflow_sim__vs__E3_bucket_filling_sim",
+        "E3_exhaust_fan__vs__E3_bucket_filling_sim",
+        "E3_faucet__vs__E3_bucket_filling_sim",
+        "E3_exhaust_fan__vs__E3_bucket_overflow_sim"
+      ]
+    }
+  },
+  "record_unit": "One full approximately 60-second recording; no independent-day inference.",
+  "classification_or_inferential_tests": false,
+  "source_hashes": {
+    "protocol": "7f515b04f0e95bf02055c8cb88328eb2d45f956ebfd9fbabab4892cc0b7d3aac",
+    "records": "1de22a997cb486765dca03ab1398d6f47787b63126f31769682795ca2668bda3",
+    "profiles": "535fc2c5ba32c0b3f47bc5e0029ce1741a53e14085fc9544c639b52117fd6dca",
+    "analysis_script": "41a9949753bc5a3af5918ee38a6976bed2f0e42592c8b13d4d4ada2d8346eda4"
+  },
+  "python": "source-ref/P001328.exe",
+  "numpy": "2.2.6",
+  "all_main_comparisons_reported": true,
+  "figures": [
+    "historical-source:HS-f687023b94ddd7d8",
+    "historical-source:HS-59976b6d2a7f7057",
+    "historical-source:HS-0a551260b1de5320",
+    "historical-source:HS-ddd307d439f0b57f"
+  ]
+}

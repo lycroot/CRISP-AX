@@ -1,0 +1,27 @@
+{
+  "bundle_id": "675c90687e05e292fa7604dd1dca12f9c623c7a5180014974be1a1e6061c417c",
+  "dataset": {
+    "human_samples_verified": 6960,
+    "manifest_sha256": "7d7ea605819c2c988b068b3f86ed77419c5a801c0d49b279b74c671cfb654a00",
+    "dataset_manifest_rows": 7024,
+    "new_unoccupied_records_used": 0
+  },
+  "runtime": {
+    "versions": {
+      "python": "3.12.3",
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "numpy": "2.5.0",
+      "pillow": "11.3.0",
+      "pyav": "17.1.0",
+      "matplotlib": "3.10.5"
+    },
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda": "12.8",
+    "cudnn": 91002,
+    "device_memory_bytes": 25252724736
+  },
+  "cache_files": 13886,
+  "complete": true,
+  "cache_inventory_sha256": "e30d6a148afcd5156e5038878aecfd28095e355791742622c03553c228c45215"
+}

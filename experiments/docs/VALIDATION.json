@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "chinese_text_files": 0,
+  "broken_markdown_links": 0,
+  "parsed_file_types": {
+    "": 2,
+    ".json": 1105,
+    ".md": 11,
+    ".txt": 5,
+    ".csv": 1406,
+    ".py": 114,
+    ".sh": 6,
+    ".svg": 1,
+    ".log": 105
+  },
+  "tests": [
+    {
+      "component": "baseline-csi-2dcnn",
+      "passed": 38,
+      "skipped": 0
+    },
+    {
+      "component": "baseline-video-r3d18",
+      "passed": 47,
+      "skipped": 0
+    }
+  ],
+  "prediction_runs_verified": 240,
+  "maximum_metric_error": 2.220446049250313e-16,
+  "r1_records": 1360,
+  "r1_maximum_curve_error": 0.0,
+  "saved_analysis_files_verified": 7,
+  "video_cache_real_samples": 1,
+  "context_input_samples": 3638,
+  "warning_runs_verified": 105,
+  "runtime": {
+    "python": "3.10.20",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0+cpu",
+    "av": "17.1.0",
+    "scipy": "1.15.2"
+  },
+  "full_training_rerun": false,
+  "data_archives_modified": false
+}

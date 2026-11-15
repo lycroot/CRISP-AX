@@ -1,0 +1,37 @@
+{
+  "run_id": "video_loso_r3d_18/test_P04_val_P05",
+  "protocol": "loso",
+  "modality": "video",
+  "model": "r3d_18",
+  "clean_test_n": 689,
+  "old_all_test": {
+    "accuracy": 0.9970972423802612,
+    "balanced_accuracy": 0.9952380952380953,
+    "macro_f1": 0.9952327983473701,
+    "weighted_f1": 0.9970940135063794
+  },
+  "old_clean_test": {
+    "accuracy": 0.9970972423802612,
+    "balanced_accuracy": 0.9952380952380953,
+    "macro_f1": 0.9952327983473701,
+    "weighted_f1": 0.9970940135063794
+  },
+  "retrained_clean_test": {
+    "accuracy": 0.9985486211901307,
+    "balanced_accuracy": 0.9976190476190476,
+    "macro_f1": 0.9976183860596197,
+    "weighted_f1": 0.99854821791733
+  },
+  "retraining_delta_pp": {
+    "accuracy": 0.14513788098694524,
+    "balanced_accuracy": 0.23809523809523725,
+    "macro_f1": 0.2385587712249615,
+    "weighted_f1": 0.14542044109505659
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 0.14513788098694524,
+    "balanced_accuracy": 0.23809523809523725,
+    "macro_f1": 0.2385587712249615,
+    "weighted_f1": 0.14542044109505659
+  }
+}

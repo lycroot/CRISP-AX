@@ -1,0 +1,37 @@
+{
+  "run_id": "loso_bilstm/test_P10_val_P01",
+  "protocol": "loso",
+  "modality": "csi",
+  "model": "bilstm",
+  "clean_test_n": 693,
+  "old_all_test": {
+    "accuracy": 0.18876080691642652,
+    "balanced_accuracy": 0.18742586162032177,
+    "macro_f1": 0.12918365398724235,
+    "weighted_f1": 0.13373812801122065
+  },
+  "old_clean_test": {
+    "accuracy": 0.18759018759018758,
+    "balanced_accuracy": 0.18531467231701423,
+    "macro_f1": 0.12676444922326988,
+    "weighted_f1": 0.13226818317410804
+  },
+  "retrained_clean_test": {
+    "accuracy": 0.24675324675324675,
+    "balanced_accuracy": 0.2267959688876355,
+    "macro_f1": 0.21532781896516692,
+    "weighted_f1": 0.24534726248962668
+  },
+  "retraining_delta_pp": {
+    "accuracy": 5.916305916305917,
+    "balanced_accuracy": 4.148129657062127,
+    "macro_f1": 8.856336974189706,
+    "weighted_f1": 11.307907931551863
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 5.7992439836820235,
+    "balanced_accuracy": 3.937010726731374,
+    "macro_f1": 8.614416497792456,
+    "weighted_f1": 11.160913447840603
+  }
+}

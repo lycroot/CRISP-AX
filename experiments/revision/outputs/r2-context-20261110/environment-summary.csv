@@ -1,0 +1,4 @@
+environment,folds,test_samples,seen_accuracy_mean,seen_accuracy_std_population,unseen_accuracy_mean,unseen_accuracy_std_population,seen_macro_f1_mean,seen_macro_f1_std_population,unseen_macro_f1_mean,unseen_macro_f1_std_population,delta_macro_f1_pp_mean,delta_macro_f1_pp_std_population
+E1,5,1213,1.0,0.0,0.9213999511059199,0.0391291980959831,1.0,0.0,0.9193410709343356,0.0413334407269254,8.065892906566436,4.13334407269254
+E2,5,1217,1.0,0.0,0.8683032474198059,0.046068601822890194,1.0,0.0,0.8531948506219782,0.060547292126817844,14.680514937802185,6.054729212681784
+E3,5,1208,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0

@@ -1,0 +1,8 @@
+{
+  "completed_runs_verified": 105,
+  "groups_verified": 14,
+  "evidence_sha256": "ab2b7a2ff230c25a93ed1fd9b83d44ee6adbeeb4433206413a0ef2a6a2e89570",
+  "bundle_sha256": "1ed78cd2553888786e609a6c3bbc699c47794f5153713cad0f75f41f031d93a0",
+  "remote_checkpoint_hashes_in_completion_records": true,
+  "split_membership_order_config_runtime_and_metrics_verified": true
+}

@@ -1,0 +1,25 @@
+
+START 2026-11-11 12:31:20
+epoch=001 train_loss=1.6454 train_macro_f1=0.3674 val_loss=3.3868 val_macro_f1=0.0641
+epoch=002 train_loss=0.8674 train_macro_f1=0.6368 val_loss=4.9796 val_macro_f1=0.0821
+epoch=003 train_loss=0.6216 train_macro_f1=0.7374 val_loss=4.0224 val_macro_f1=0.0943
+epoch=004 train_loss=0.5046 train_macro_f1=0.7845 val_loss=5.6577 val_macro_f1=0.0850
+epoch=005 train_loss=0.3861 train_macro_f1=0.8357 val_loss=5.2799 val_macro_f1=0.0878
+epoch=006 train_loss=0.3085 train_macro_f1=0.8712 val_loss=5.8397 val_macro_f1=0.0613
+epoch=007 train_loss=0.3056 train_macro_f1=0.8727 val_loss=6.4092 val_macro_f1=0.0458
+epoch=008 train_loss=0.2876 train_macro_f1=0.8787 val_loss=6.5453 val_macro_f1=0.0614
+epoch=009 train_loss=0.2570 train_macro_f1=0.8871 val_loss=6.9434 val_macro_f1=0.0755
+epoch=010 train_loss=0.1703 train_macro_f1=0.9218 val_loss=6.6922 val_macro_f1=0.0925
+epoch=011 train_loss=0.2762 train_macro_f1=0.8873 val_loss=6.3150 val_macro_f1=0.0954
+epoch=012 train_loss=0.2008 train_macro_f1=0.9122 val_loss=6.6071 val_macro_f1=0.0533
+epoch=013 train_loss=0.3873 train_macro_f1=0.8603 val_loss=6.5738 val_macro_f1=0.0519
+epoch=014 train_loss=0.1763 train_macro_f1=0.9207 val_loss=6.7402 val_macro_f1=0.0712
+epoch=015 train_loss=0.1641 train_macro_f1=0.9328 val_loss=6.6586 val_macro_f1=0.0584
+epoch=016 train_loss=0.1609 train_macro_f1=0.9308 val_loss=6.6808 val_macro_f1=0.0511
+epoch=017 train_loss=0.1471 train_macro_f1=0.9371 val_loss=6.7046 val_macro_f1=0.0896
+epoch=018 train_loss=0.0908 train_macro_f1=0.9607 val_loss=7.4642 val_macro_f1=0.0809
+epoch=019 train_loss=0.2113 train_macro_f1=0.9132 val_loss=7.6057 val_macro_f1=0.0553
+epoch=020 train_loss=0.1354 train_macro_f1=0.9431 val_loss=5.9930 val_macro_f1=0.0734
+epoch=021 train_loss=0.1469 train_macro_f1=0.9361 val_loss=7.4993 val_macro_f1=0.0633
+early_stop epoch=21
+COMPLETE loso_bilstm/test_P04_val_P05: {'accuracy': 7.111756168359945, 'balanced_accuracy': 2.6480292491528417, 'macro_f1': 6.372089182208615, 'weighted_f1': 9.34683771674446}

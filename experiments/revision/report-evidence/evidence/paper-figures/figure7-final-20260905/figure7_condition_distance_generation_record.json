@@ -1,0 +1,258 @@
+{
+  "figure": "Figure 7 — unoccupied-environment condition distances",
+  "generated_utc": "2026-09-05T08:52:35+00:00",
+  "generator": {
+    "script": "make_fig7_paperhue.py",
+    "script_sha256": "e27fefc32f53e0d5bb6f31d6a3a5bc1f489f14822bc321a9b865ea2b075d75ba",
+    "python": "3.11.15",
+    "matplotlib": "3.10.9",
+    "numpy": "2.4.4",
+    "font_policy": "Arial if available, else Liberation Sans, else DejaVu Sans",
+    "resolved_font": "Arial"
+  },
+  "source_data": {
+    "state_distance_statistics.csv": {
+      "sha256": "6b99e5d9d0f9a586d0dfd71f73cba9244dad7a7c092dc54c37a528645286934c",
+      "bytes": 3887,
+      "frozen_copy": "source_data/state_distance_statistics.csv"
+    },
+    "nearest_state_separation.csv": {
+      "sha256": "4055523630356b3ef2c4264b68dc8e99590353255e9c41e29bcf82a2edcc2885",
+      "bytes": 2683,
+      "frozen_copy": "source_data/nearest_state_separation.csv"
+    },
+    "distance_pairs.csv": {
+      "sha256": "de37f99a9430701051f4671c193c26572797e5d0c7f3af8ff35569b9c752a39c",
+      "bytes": 562796,
+      "frozen_copy": "source_data/distance_pairs.csv"
+    }
+  },
+  "assertions": {
+    "n_within_condition_pairs": 126,
+    "n_matched_between_condition_pairs": 585,
+    "n_condition_rows": 13,
+    "values_recomputed": false,
+    "ecdf_smoothing_or_binning": false
+  },
+  "figure_spec": {
+    "width_in": 7.2,
+    "height_in": 5.579,
+    "dpi_raster": 600,
+    "ratio_axis_scale": "log2",
+    "ratio_axis_limits": [
+      0.65,
+      3.55
+    ],
+    "ratio_axis_ticks": [
+      0.75,
+      1,
+      1.5,
+      2,
+      3
+    ],
+    "ecdf_x_limits": [
+      0,
+      55
+    ],
+    "ecdf_line_pt": 1.0,
+    "min_font_pt": 6.6
+  },
+  "palette": {
+    "within": "#714b14",
+    "nearest": "#0f78a5",
+    "between": "#56005c",
+    "below_one_flag": "#141414",
+    "text": "#28303a",
+    "heading": "#626c78",
+    "axis": "#465463",
+    "grid": "#e4eaf0",
+    "rule": "#ccd4dc",
+    "major_rule": "#aeb9c4",
+    "reference": "#7b8792",
+    "selection_criteria": {
+      "contrast_on_white_min": 4.8,
+      "pairwise_relative_luminance_min": 1.45,
+      "ciede2000_min_under_machado_cvd": 15,
+      "measured_min_ciede2000": 43.7,
+      "measured_min_cvd_ciede2000": 15.1,
+      "measured_min_luminance_ratio": 1.89,
+      "hue_sources": {
+        "within": "#fccc54 (fig.1/2 amber)",
+        "nearest": "#006cc0 (fig.2 blue)",
+        "between": "#784884 (fig.1 purple)"
+      }
+    }
+  },
+  "rows_drawn": [
+    {
+      "code": "L1",
+      "label": "Clean",
+      "room": "Living room",
+      "within_mean": 11.18,
+      "within_sd": 2.49,
+      "nearest_mean": 14.78,
+      "between_mean": 26.55,
+      "between_sd": 15.68,
+      "separation_ratio": 1.32,
+      "below_one": false
+    },
+    {
+      "code": "L2",
+      "label": "Fabric in front of heater",
+      "room": "Living room",
+      "within_mean": 14.08,
+      "within_sd": 5.91,
+      "nearest_mean": 44.15,
+      "between_mean": 45.61,
+      "between_sd": 3.67,
+      "separation_ratio": 3.13,
+      "below_one": false
+    },
+    {
+      "code": "L3",
+      "label": "Heater stable",
+      "room": "Living room",
+      "within_mean": 13.95,
+      "within_sd": 4.32,
+      "nearest_mean": 10.73,
+      "between_mean": 24.49,
+      "between_sd": 15.52,
+      "separation_ratio": 0.77,
+      "below_one": true
+    },
+    {
+      "code": "L4",
+      "label": "Heater start-up",
+      "room": "Living room",
+      "within_mean": 7.83,
+      "within_sd": 2.18,
+      "nearest_mean": 10.73,
+      "between_mean": 24.25,
+      "between_sd": 16.33,
+      "separation_ratio": 1.37,
+      "below_one": false
+    },
+    {
+      "code": "B1",
+      "label": "Bucket filling",
+      "room": "Bathroom",
+      "within_mean": 6.05,
+      "within_sd": 1.67,
+      "nearest_mean": 9.47,
+      "between_mean": 16.47,
+      "between_sd": 5.12,
+      "separation_ratio": 1.57,
+      "below_one": false
+    },
+    {
+      "code": "B2",
+      "label": "Bucket overflow",
+      "room": "Bathroom",
+      "within_mean": 7.19,
+      "within_sd": 2.39,
+      "nearest_mean": 9.47,
+      "between_mean": 16.78,
+      "between_sd": 5.21,
+      "separation_ratio": 1.32,
+      "below_one": false
+    },
+    {
+      "code": "B3",
+      "label": "Clean",
+      "room": "Bathroom",
+      "within_mean": 7.27,
+      "within_sd": 3.24,
+      "nearest_mean": 16.97,
+      "between_mean": 20.85,
+      "between_sd": 6.41,
+      "separation_ratio": 2.33,
+      "below_one": false
+    },
+    {
+      "code": "B4",
+      "label": "Exhaust fan",
+      "room": "Bathroom",
+      "within_mean": 9.32,
+      "within_sd": 3.7,
+      "nearest_mean": 19.73,
+      "between_mean": 24.53,
+      "between_sd": 7.0,
+      "separation_ratio": 2.12,
+      "below_one": false
+    },
+    {
+      "code": "B5",
+      "label": "Sink flow",
+      "room": "Bathroom",
+      "within_mean": 12.9,
+      "within_sd": 7.35,
+      "nearest_mean": 17.35,
+      "between_mean": 20.63,
+      "between_sd": 5.91,
+      "separation_ratio": 1.34,
+      "below_one": false
+    },
+    {
+      "code": "B6",
+      "label": "Shower flow",
+      "room": "Bathroom",
+      "within_mean": 7.45,
+      "within_sd": 2.18,
+      "nearest_mean": 14.89,
+      "between_mean": 23.95,
+      "between_sd": 6.94,
+      "separation_ratio": 2.0,
+      "below_one": false
+    },
+    {
+      "code": "K1",
+      "label": "Clean",
+      "room": "Kitchen",
+      "within_mean": 19.49,
+      "within_sd": 8.67,
+      "nearest_mean": 17.82,
+      "between_mean": 22.14,
+      "between_sd": 8.6,
+      "separation_ratio": 0.91,
+      "below_one": true
+    },
+    {
+      "code": "K2",
+      "label": "Dry-pot heating",
+      "room": "Kitchen",
+      "within_mean": 10.89,
+      "within_sd": 2.03,
+      "nearest_mean": 17.95,
+      "between_mean": 22.21,
+      "between_sd": 7.78,
+      "separation_ratio": 1.65,
+      "below_one": false
+    },
+    {
+      "code": "K3",
+      "label": "Kettle boiling",
+      "room": "Kitchen",
+      "within_mean": 9.35,
+      "within_sd": 2.28,
+      "nearest_mean": 17.82,
+      "between_mean": 17.88,
+      "between_sd": 4.53,
+      "separation_ratio": 1.9,
+      "below_one": false
+    }
+  ],
+  "artifacts": {
+    "figure7_condition_distance.png": {
+      "sha256": "9ac36d63d3a7df585fa76f6fcb74ae9815c7cc21b6f51af8169227b735449d08",
+      "bytes": 709022
+    },
+    "figure7_condition_distance.svg": {
+      "sha256": "602f25f17e7d6a4a7bcf58bfa10e2b271e1e75fba6c79eaaeae8a205e8164b1a",
+      "bytes": 73960
+    },
+    "figure7_condition_distance.pdf": {
+      "sha256": "6cbacea2f029c22a8b5d24fdcfa45e4598641f6a85543e196320ca9849006cc2",
+      "bytes": 33235
+    }
+  }
+}

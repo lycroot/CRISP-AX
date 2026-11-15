@@ -1,0 +1,87 @@
+{
+  "analysis_id": "r4-unoccupied-crossday-20261110",
+  "status": "retrospective exploratory protocol fixed before this full feature extraction; earlier diagnostic data were already examined",
+  "question": "Which labeled state-to-background differences recur across the two available comparable dates, and how do these compare with same-state cross-date drift?",
+  "cohort": "All 203 complete paired candidates from the current mapping, including original and supplemental repetitions, retaining quality flags. This is an analysis cohort, not a new release or final replacement decision.",
+  "unit": "One full approximately 60-second recording. Packets, subcarriers, 1-second summaries and pairwise distances are not independent experimental repetitions. Conditions were collected in successive blocks; independent resets were not verified.",
+  "primary_dates": {
+    "E1": [
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "E2": [
+      "2026-11-08",
+      "2026-11-09"
+    ],
+    "E3": [
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "E4": [
+      "2026-11-07",
+      "2026-11-08"
+    ]
+  },
+  "extra_date_policy": "The 9 extra E1/E4 records on November 9 have no same-day background. Show their raw record features separately; do not borrow another day's background or count them as a full third-day controlled repetition.",
+  "expected_target_mac": "00:16:ea:12:34:56",
+  "primary_source_selection": "Use only packets from the known injected transmitter. Preserve their positions on the original complete FTM time axis; no interpolation, RX relabeling, detrending or amplitude rescaling before primary feature calculation. Source filtering affects derived calculations only.",
+  "fixed_excluded_subcarriers_zero_based": [
+    32,
+    100,
+    166,
+    234,
+    274,
+    342,
+    408,
+    476,
+    519,
+    587,
+    653,
+    721,
+    761,
+    829,
+    895,
+    963
+  ],
+  "envelope": "For each packet, compute abs(complex IQ) per RX and joint amplitude sqrt(abs(RX1)^2+abs(RX2)^2); take the median across the fixed 980 subcarriers. No assumption of RX independence or physical gain calibration.",
+  "primary_features": {
+    "L": "median over packets of joint envelope (raw amplitude units)",
+    "Q": "1.4826 times median absolute deviation of joint envelope about its temporal median (raw amplitude units)"
+  },
+  "diagnostic_features": [
+    "100*Q/L",
+    "1-second envelope medians and their P95-P05 divided by L",
+    "median last10s minus first10s relative to first10s",
+    "RX1/RX2 versions of L and Q",
+    "joint per-subcarrier temporal medians and normalized profile shape"
+  ],
+  "primary_comparisons": "All 15 non-background conditions versus same-room, same-date background, with all recorded members retained. Each room contributes its designated two dates.",
+  "secondary_comparisons": "Exhaustive remaining 24 within-room condition pairs on the same designated two dates, including hood-matched and hood-on versus hood-off kitchen comparisons; keep secondary results separate from the 15 main background comparisons.",
+  "per_date_statistics": [
+    "record count and all record values",
+    "condition median minus reference median",
+    "100*(condition median/reference median-1) when denominator>0",
+    "Cliff dominance delta=(number(x>y)-number(x<y))/(n_x*n_y)",
+    "leave-one-record-out differences, removing every candidate from either group, maintaining at least 3 per group"
+  ],
+  "descriptive_recurrence_rule": "A feature is direction-and-ranking consistent when both date median differences are nonzero with the same sign, each day's Cliff delta has that sign and abs(delta)>=0.6, and every one-record-deletion median difference retains that nonzero sign. This is a fixed descriptive label, not a significance test or a validated discrimination threshold. Report effect magnitudes; tiny effects remain tiny even if ordering is consistent.",
+  "sensitivity_variants": [
+    "all source packets, fixed980",
+    "target source, all996",
+    "target source fixed980 excluding records with any known other-source packet or >200ms gap (5 flagged records)",
+    "target source fixed980 excluding the 12 follow-up captures on November9 (timing-batch sensitivity)",
+    "RX1 and RX2 separately, target source fixed980"
+  ],
+  "robust_label_rule": "The primary direction-and-ranking result must also meet the same recurrence rule with the same direction under all-source, full996, no-technical-warning and no-followup variants. RX disagreement is reported as channel dependence, not used to swap RX or rewrite the joint result.",
+  "profile_diagnostics": "For each record compute joint temporal-median profile; scale by its own fixed980 median for shape-only diagnostics, report raw amplitude separately. Compare the date-specific state-minus-background median normalized profiles by cosine; show within-condition and between-condition distances descriptively. No profile-pair/subcarrier counts are treated as n, and profile results alone do not establish general state recognition.",
+  "inference": "No p-values, record bootstrap confidence intervals, classifier training or cross-window random splits. Two dates and sequential condition blocks support descriptive recurrence in this setup, not independent repeated-day inference or causal isolation of device state from acquisition order.",
+  "sources": [
+    "historical-source:HS-dc35c6bf2fc9283f",
+    "historical-source:HS-53cfac481b83e023",
+    "historical-source:HS-7eb5d95d20a95312",
+    "tools/collection_docs/compare_unoccupied_repeats.py",
+    "tools/collection_docs/audit_unoccupied_sources.py",
+    "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm"
+  ],
+  "reporting": "Show every main comparison and retain negative or inconsistent results. Interpret conditions as recorded labels, preserve scene/batch annotations, and do not infer temperature, water-flow magnitude, hazardousness or physical gain correction from CSI alone. Quantitative results may be provided in R4-7; any manuscript update must respect editor E7's integrity/QC scope."
+}

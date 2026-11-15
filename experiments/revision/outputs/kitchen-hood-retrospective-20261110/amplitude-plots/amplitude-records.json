@@ -1,0 +1,5487 @@
+{
+  "records": [
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+      "date": "2026-06-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 121622153847552,
+      "source_dat_path": "historical-source:HS-6a5f8d57273ffd48",
+      "sha256": "2e0b404d73f032818f7a47cd0fe306a098363103351e9747b616fefe290c628e",
+      "features": {
+        "rx1": {
+          "L": 141.9057654688457,
+          "Q": 4.113532569308251
+        },
+        "rx2": {
+          "L": 68.11019057326075,
+          "Q": 3.183566841326898
+        },
+        "joint": {
+          "L": 161.63307204612218,
+          "Q": 4.007619646016384
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002696926239877939,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008036155486479402,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0001309593062615022,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00039135661791078746,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00028087935061194,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008366854162886739,
+          "passed": true
+        }
+      },
+      "all_packets": 5932,
+      "target_packets": 5932,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5932
+      },
+      "target_byte41_counts": {
+        "0": 5932
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.000206375,
+      "target_first_s": 0.0,
+      "target_last_s": 60.000206375,
+      "max_gap_ms": 10.21825,
+      "target_max_gap_ms": 10.218250000001206,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+      "date": "2026-06-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 121718181507840,
+      "source_dat_path": "historical-source:HS-4bd185f4ff95c393",
+      "sha256": "d600918997975f554cc2824fa129980eab021aec255e639dc3e1661eca17a6d6",
+      "features": {
+        "rx1": {
+          "L": 142.79442353309068,
+          "Q": 3.2379782366111067
+        },
+        "rx2": {
+          "L": 67.60177512462228,
+          "Q": 6.009920727374187
+        },
+        "joint": {
+          "L": 162.03083315255702,
+          "Q": 4.7575031122521185
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00027526848134584725,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008193140965886414,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0001279843709198758,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0003852307563647628,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002817022323142737,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008398405625484884,
+          "passed": true
+        }
+      },
+      "all_packets": 5948,
+      "target_packets": 5948,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5948
+      },
+      "target_byte41_counts": {
+        "0": 5948
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9919906,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9919906,
+      "max_gap_ms": 10.32365,
+      "target_max_gap_ms": 10.323649999996576,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+      "date": "2026-06-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 121797582085888,
+      "source_dat_path": "historical-source:HS-c3276e1fb6e822a1",
+      "sha256": "568e02a03b8e4cbaad5c9d1c79c4f3b7601d7c3eb2738dbdc3d5002ba6d484a3",
+      "features": {
+        "rx1": {
+          "L": 145.83552379307312,
+          "Q": 3.665507123695758
+        },
+        "rx2": {
+          "L": 61.5223536610881,
+          "Q": 1.636078138673003
+        },
+        "joint": {
+          "L": 161.10864551887101,
+          "Q": 3.5165283728124717
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002690274559427053,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008012159378267825,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00010922381625277922,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0003254307375755161,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002764569944702089,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008231039391830564,
+          "passed": true
+        }
+      },
+      "all_packets": 5948,
+      "target_packets": 5948,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5948
+      },
+      "target_byte41_counts": {
+        "0": 5948
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.00303665,
+      "target_first_s": 0.0,
+      "target_last_s": 60.00303665,
+      "max_gap_ms": 10.234575,
+      "target_max_gap_ms": 10.234575000000135,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+      "date": "2026-06-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 121873651374336,
+      "source_dat_path": "historical-source:HS-49b132f6472cde21",
+      "sha256": "4e59940fc46a95b918dab64ee490e4d3473d917ec7c3bcab474a1d0b87839c1d",
+      "features": {
+        "rx1": {
+          "L": 145.00172411743046,
+          "Q": 3.424435187208596
+        },
+        "rx2": {
+          "L": 67.57765639038102,
+          "Q": 2.438063537818884
+        },
+        "joint": {
+          "L": 162.93480277662727,
+          "Q": 4.080672125037202
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00026574850198812783,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0007912632427178323,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00011850146984215826,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0003537056618370116,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002753229928202927,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008202794124372303,
+          "passed": true
+        }
+      },
+      "all_packets": 5942,
+      "target_packets": 5942,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5942
+      },
+      "target_byte41_counts": {
+        "0": 5942
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9971723,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9971723,
+      "max_gap_ms": 10.2335,
+      "target_max_gap_ms": 10.23349999999823,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R005",
+      "date": "2026-06-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 121950041244928,
+      "source_dat_path": "historical-source:HS-ea0df777b16c2b9b",
+      "sha256": "35ebf9c35e5c2a878ca858520fdf707bed73cbc102aba3c9e598e6a956eddfb2",
+      "features": {
+        "rx1": {
+          "L": 144.15267697533127,
+          "Q": 4.968796801269751
+        },
+        "rx2": {
+          "L": 61.40032573203501,
+          "Q": 3.2263994369752704
+        },
+        "joint": {
+          "L": 159.4678558688881,
+          "Q": 6.0745513778094296
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002699976321309805,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008053355850279331,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00011316622840240598,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00033863744465634227,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002769861603155732,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008271124679595232,
+          "passed": true
+        }
+      },
+      "all_packets": 5934,
+      "target_packets": 5934,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5934
+      },
+      "target_byte41_counts": {
+        "0": 5934
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.996674425,
+      "target_first_s": 0.0,
+      "target_last_s": 59.996674425,
+      "max_gap_ms": 11.0495,
+      "target_max_gap_ms": 11.049499999998602,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "start_relative_ns": 122741866667520,
+      "source_dat_path": "historical-source:HS-ce51187df99df868",
+      "sha256": "75da4293294ef74e394ffb703013fe0c8243dd4fcb92e4efc042f0e60665a947",
+      "features": {
+        "rx1": {
+          "L": 142.52367671602457,
+          "Q": 3.014718021390334
+        },
+        "rx2": {
+          "L": 65.15365321821265,
+          "Q": 4.8204989295438585
+        },
+        "joint": {
+          "L": 158.83322693937166,
+          "Q": 4.571595904373006
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002668414090294391,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0007941132062114775,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00017844160902313888,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0005337122129276395,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002765392418950796,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008243539487011731,
+          "passed": true
+        }
+      },
+      "all_packets": 5946,
+      "target_packets": 5946,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5946
+      },
+      "target_byte41_counts": {
+        "0": 5946
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99677185,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99677185,
+      "max_gap_ms": 10.2665,
+      "target_max_gap_ms": 10.266500000000178,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "start_relative_ns": 122817741115648,
+      "source_dat_path": "historical-source:HS-e3fdf9d718d3a6be",
+      "sha256": "130f8edb4c29d55c7926000ee87d7d5598911fceff7b292385c545390507d5f3",
+      "features": {
+        "rx1": {
+          "L": 141.168098301955,
+          "Q": 4.082713403570916
+        },
+        "rx2": {
+          "L": 64.59101362594497,
+          "Q": 6.794282659692977
+        },
+        "joint": {
+          "L": 158.3066641686152,
+          "Q": 6.017286203704554
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00027234540903009474,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008114521624520421,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00013173138722777367,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00039708943222649395,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00028089553234167397,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008386499248445034,
+          "passed": true
+        }
+      },
+      "all_packets": 5940,
+      "target_packets": 5940,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5940
+      },
+      "target_byte41_counts": {
+        "0": 5940
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.00122255,
+      "target_first_s": 0.0,
+      "target_last_s": 60.00122255,
+      "max_gap_ms": 20.14825,
+      "target_max_gap_ms": 20.14825000000009,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "start_relative_ns": 122891317456640,
+      "source_dat_path": "historical-source:HS-ecd078d59a226409",
+      "sha256": "250ce7c88871ee85ac385c01fbb59bce04cffb2b8361e2088a4470c0c706eca5",
+      "features": {
+        "rx1": {
+          "L": 142.919541801249,
+          "Q": 4.087215985598982
+        },
+        "rx2": {
+          "L": 68.15598791663484,
+          "Q": 4.428497942855208
+        },
+        "joint": {
+          "L": 161.02555180224573,
+          "Q": 4.382682437263424
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00027011215570382774,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008048344170674682,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0001241755671799183,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0003724287380464375,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00028052617562934756,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008359958883374929,
+          "passed": true
+        }
+      },
+      "all_packets": 5952,
+      "target_packets": 5952,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5952
+      },
+      "target_byte41_counts": {
+        "0": 5952
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9978993,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9978993,
+      "max_gap_ms": 10.207425,
+      "target_max_gap_ms": 10.207424999997272,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "start_relative_ns": 122972077427968,
+      "source_dat_path": "historical-source:HS-5ab52d73658bb5c8",
+      "sha256": "20ccaef13c7ca46de1b09e1440b23067d25f5fd6565bcc5d8a967c0ae07346c2",
+      "features": {
+        "rx1": {
+          "L": 142.9860060756991,
+          "Q": 3.420052401679811
+        },
+        "rx2": {
+          "L": 65.95831919253638,
+          "Q": 6.932913344343534
+        },
+        "joint": {
+          "L": 161.81006581933667,
+          "Q": 4.402095805915132
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002668720844667405,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0007945907418616116,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00012903181777801365,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0003892169042956084,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00027637145831249654,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.000823694805148989,
+          "passed": true
+        }
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.00014985,
+      "target_first_s": 0.0,
+      "target_last_s": 60.00014985,
+      "max_gap_ms": 10.2015,
+      "target_max_gap_ms": 10.201500000000863,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "start_relative_ns": 123050424648704,
+      "source_dat_path": "historical-source:HS-4eb647990af5943e",
+      "sha256": "950c68729b0b583d6898d243ae09ee6f84f87e20009e36b2ad7c00e2981212d5",
+      "features": {
+        "rx1": {
+          "L": 140.7621705018303,
+          "Q": 4.413766818807448
+        },
+        "rx2": {
+          "L": 63.09515825502838,
+          "Q": 3.7955823032320533
+        },
+        "joint": {
+          "L": 157.8559452021375,
+          "Q": 5.873408743325896
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002695256262086332,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008034066995605826,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00012033314123982564,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0003604315861593932,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002766313264146447,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008258685120381415,
+          "passed": true
+        }
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99757635,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99757635,
+      "max_gap_ms": 10.63695,
+      "target_max_gap_ms": 10.636949999998535,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "start_relative_ns": 123331293933568,
+      "source_dat_path": "historical-source:HS-e893926561cbefb0",
+      "sha256": "b05b852882b280273f66a14db3fb34b62f2da362b51d2855db868430314f3a9b",
+      "features": {
+        "rx1": {
+          "L": 139.4435363955941,
+          "Q": 4.127963458315792
+        },
+        "rx2": {
+          "L": 62.8350713531136,
+          "Q": 6.9662556797114155
+        },
+        "joint": {
+          "L": 159.21051414703146,
+          "Q": 6.168997777923859
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.000267853494733572,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0007981759263202548,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00014035869389772415,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00042283511720597744,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00027686465182341635,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008268422679975629,
+          "passed": true
+        }
+      },
+      "all_packets": 5940,
+      "target_packets": 5940,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5940
+      },
+      "target_byte41_counts": {
+        "0": 5940
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99825165,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99825165,
+      "max_gap_ms": 10.261225,
+      "target_max_gap_ms": 10.261225000000707,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "start_relative_ns": 123401989971456,
+      "source_dat_path": "historical-source:HS-bdf4af4e7c552286",
+      "sha256": "e03e6df3f29eb2a308ad288503e85d2bb70dd2af3cbc13a0d7196af1b0bbf76a",
+      "features": {
+        "rx1": {
+          "L": 140.48118894844657,
+          "Q": 3.608851468064499
+        },
+        "rx2": {
+          "L": 67.9558483149562,
+          "Q": 5.818620767574648
+        },
+        "joint": {
+          "L": 160.83451630091326,
+          "Q": 5.889211751317009
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.000270455377176404,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008053959463723004,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00012981885811313987,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00039048795588314533,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00027982500614598393,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008353535085916519,
+          "passed": true
+        }
+      },
+      "all_packets": 5944,
+      "target_packets": 5944,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5944
+      },
+      "target_byte41_counts": {
+        "0": 5944
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9914466,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9914466,
+      "max_gap_ms": 10.20975,
+      "target_max_gap_ms": 10.20975000000135,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "start_relative_ns": 123475807340032,
+      "source_dat_path": "historical-source:HS-70619ee8d15589b6",
+      "sha256": "0bf75b4e840fbd1a35b80150d30ff1ffd8d53357907280b593898c4abca71964",
+      "features": {
+        "rx1": {
+          "L": 139.27311256664973,
+          "Q": 3.510852717965147
+        },
+        "rx2": {
+          "L": 66.09840455304874,
+          "Q": 2.7483877077342043
+        },
+        "joint": {
+          "L": 158.44075074132988,
+          "Q": 3.840351987151021
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00026718713343143463,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0007956115296110511,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0001287601626245305,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0003844207094516605,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002760800707619637,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008222950273193419,
+          "passed": true
+        }
+      },
+      "all_packets": 5947,
+      "target_packets": 5947,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5947
+      },
+      "target_byte41_counts": {
+        "0": 5947
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.00298465,
+      "target_first_s": 0.0,
+      "target_last_s": 60.00298465,
+      "max_gap_ms": 10.209975,
+      "target_max_gap_ms": 10.209975000002203,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "start_relative_ns": 123544830261504,
+      "source_dat_path": "historical-source:HS-aa4e6d1b80b76bf3",
+      "sha256": "cd93b2af50eab4ac885db587ded0492b0177e708e4b265ae1c0f17140ced42c9",
+      "features": {
+        "rx1": {
+          "L": 140.96262848653663,
+          "Q": 3.8052538417553667
+        },
+        "rx2": {
+          "L": 67.19374806122997,
+          "Q": 7.352009756767032
+        },
+        "joint": {
+          "L": 162.013597287937,
+          "Q": 5.833295137104036
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002643174957484007,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0007873831782490015,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00013184180716052651,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0003979487519245595,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0002724672667682171,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.000813483027741313,
+          "passed": true
+        }
+      },
+      "all_packets": 5947,
+      "target_packets": 5947,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5947
+      },
+      "target_byte41_counts": {
+        "0": 5947
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99801455,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99801455,
+      "max_gap_ms": 20.326825,
+      "target_max_gap_ms": 20.32682499999794,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "start_relative_ns": 123614139561216,
+      "source_dat_path": "historical-source:HS-1c32bc80828da754",
+      "sha256": "7c5a9ebd1adb18003bf17fd789d13e45a203e8a4ca3fafd4bc15a01b715a3072",
+      "features": {
+        "rx1": {
+          "L": 137.90032364179055,
+          "Q": 3.815385912552814
+        },
+        "rx2": {
+          "L": 66.15509645381518,
+          "Q": 2.4711003494191854
+        },
+        "joint": {
+          "L": 158.1486411197088,
+          "Q": 4.141067036522244
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00026177274412475526,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0007798471488058567,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00013330306683201343,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00039762689266353846,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.00027067220071330667,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0008065464207902551,
+          "passed": true
+        }
+      },
+      "all_packets": 5938,
+      "target_packets": 5938,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5938
+      },
+      "target_byte41_counts": {
+        "0": 5938
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99011175,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99011175,
+      "max_gap_ms": 10.86275,
+      "target_max_gap_ms": 10.862749999999366,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+      "date": "2026-11-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13349006468705418,
+      "source_dat_path": "historical-source:HS-1687507b8b489629",
+      "sha256": "d33d2e87484492a146f32710cc82543a08a0f9feb84ec86fdd8c900de72e1309",
+      "features": {
+        "rx1": {
+          "L": 137.8150797117869,
+          "Q": 3.2641796306371456
+        },
+        "rx2": {
+          "L": 12.36931687685298,
+          "Q": 0.9853611139893124
+        },
+        "joint": {
+          "L": 138.65965516596205,
+          "Q": 3.2830696971134445
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 9.764353308128193e-07,
+          "tolerance": 0.00033241810160689056,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.7448663944819032e-06,
+          "tolerance": 0.0009887991473078728,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.7789555428748827e-07,
+          "tolerance": 0.0002709240943659097,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 8.197188785530329e-07,
+          "tolerance": 0.0008042978006415069,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 2.456001112705053e-06,
+          "tolerance": 0.00037492503179237247,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.5824123122953893e-06,
+          "tolerance": 0.0011148586636409163,
+          "passed": true
+        }
+      },
+      "all_packets": 5951,
+      "target_packets": 5951,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5951
+      },
+      "target_byte41_counts": {
+        "0": 5926,
+        "1": 25
+      },
+      "target_byte41_transitions": 2,
+      "ftm_span_s": 60.040569125,
+      "target_first_s": 0.0,
+      "target_last_s": 60.040569125,
+      "max_gap_ms": 20.136175,
+      "target_max_gap_ms": 20.136174999997536,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+      "date": "2026-11-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13349098562878793,
+      "source_dat_path": "historical-source:HS-b91333cbc8c761da",
+      "sha256": "7af40aa4d73b79160acfbc8f95b1c671ba48ba070f64b4581df95454d3d61636",
+      "features": {
+        "rx1": {
+          "L": 140.76575840142897,
+          "Q": 2.4685427916214246
+        },
+        "rx2": {
+          "L": 12.165525060596439,
+          "Q": 0.6832193672073629
+        },
+        "joint": {
+          "L": 141.58117594561398,
+          "Q": 2.559242859926886
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 3.927672594272735e-06,
+          "tolerance": 0.0002749643463175744,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.1694595594136104e-06,
+          "tolerance": 0.000817678461316973,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.7580492850963765e-07,
+          "tolerance": 5.019263335270807e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.1385070536329422e-06,
+          "tolerance": 0.00014978487160988152,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 8.12198521771279e-07,
+          "tolerance": 0.0002767923579085618,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 6.810274786328563e-06,
+          "tolerance": 0.0008231854299083352,
+          "passed": true
+        }
+      },
+      "all_packets": 5944,
+      "target_packets": 5944,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5944
+      },
+      "target_byte41_counts": {
+        "0": 5944
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.025011875,
+      "target_first_s": 0.0,
+      "target_last_s": 60.025011875,
+      "max_gap_ms": 10.195,
+      "target_max_gap_ms": 10.195000000003063,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+      "date": "2026-11-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13349173221657861,
+      "source_dat_path": "historical-source:HS-d91a1bd501dcaa30",
+      "sha256": "f2ad6ba007f874c62a4bc76ecd7a2d569fda8029bda06307266b98e0c7ab9fa7",
+      "features": {
+        "rx1": {
+          "L": 136.82379022001726,
+          "Q": 2.7040146900218436
+        },
+        "rx2": {
+          "L": 12.649110640673518,
+          "Q": 0.6561320799757712
+        },
+        "joint": {
+          "L": 137.5236275470092,
+          "Q": 2.8293391801816297
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.2838889915656182e-06,
+          "tolerance": 0.0002808016142807901,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 6.525416999192402e-06,
+          "tolerance": 0.0008352117147296667,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.5339386472135175e-07,
+          "tolerance": 5.076020534033887e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 5.584786660906005e-07,
+          "tolerance": 0.0001514678297098726,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 6.941540448224259e-06,
+          "tolerance": 0.00028414055122993886,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.1120031483180526e-05,
+          "tolerance": 0.0008452318143099546,
+          "passed": true
+        }
+      },
+      "all_packets": 5946,
+      "target_packets": 5946,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5946
+      },
+      "target_byte41_counts": {
+        "0": 5946
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.0276194,
+      "target_first_s": 0.0,
+      "target_last_s": 60.0276194,
+      "max_gap_ms": 20.327825,
+      "target_max_gap_ms": 20.327824999998967,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+      "date": "2026-11-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13349239674545802,
+      "source_dat_path": "historical-source:HS-6ba938648b03cf57",
+      "sha256": "e3a2a74c96893c25d0ee417c16c5c1fd7b964f8e1daaeb0c5d3273b91b70448d",
+      "features": {
+        "rx1": {
+          "L": 140.0946089677421,
+          "Q": 4.602808066520359
+        },
+        "rx2": {
+          "L": 13.379035964562537,
+          "Q": 1.0821872851978587
+        },
+        "joint": {
+          "L": 140.85808443110147,
+          "Q": 4.705275730500998
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 4.475554590044339e-06,
+          "tolerance": 0.0002797502384055406,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.316322659012826e-06,
+          "tolerance": 0.0008339049527421594,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.4855505270361391e-08,
+          "tolerance": 4.887057366431691e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 2.2865641580160911e-07,
+          "tolerance": 0.0001459430786781013,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 8.830617275634722e-06,
+          "tolerance": 0.0002822215319611132,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.5540708719008478e-05,
+          "tolerance": 0.0008413305622525513,
+          "passed": true
+        }
+      },
+      "all_packets": 5939,
+      "target_packets": 5939,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5939
+      },
+      "target_byte41_counts": {
+        "0": 5939
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.0268528,
+      "target_first_s": 0.0,
+      "target_last_s": 60.0268528,
+      "max_gap_ms": 20.169975,
+      "target_max_gap_ms": 20.169974999998175,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R005",
+      "date": "2026-11-07",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13349309173187395,
+      "source_dat_path": "historical-source:HS-bf29f6e198f2356c",
+      "sha256": "97aaade2c803763ebabe98535a27e975c506173c32a80e1b5ecf3c0f904a9ed2",
+      "features": {
+        "rx1": {
+          "L": 140.5613685426572,
+          "Q": 4.61292935867943
+        },
+        "rx2": {
+          "L": 13.601470508735444,
+          "Q": 0.8538775317736059
+        },
+        "joint": {
+          "L": 141.38599630081825,
+          "Q": 4.643745116513698
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.3069521830620943e-06,
+          "tolerance": 0.0002762776566669345,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.619796119456396e-05,
+          "tolerance": 0.0008236177382059395,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 4.385301810572173e-07,
+          "tolerance": 5.017450894229114e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.4178820043619922e-06,
+          "tolerance": 0.00014973113138694316,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 9.972693248982978e-06,
+          "tolerance": 0.0002788074780255556,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.2226778538071414e-05,
+          "tolerance": 0.0008311485289596021,
+          "passed": true
+        }
+      },
+      "all_packets": 5947,
+      "target_packets": 5947,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5947
+      },
+      "target_byte41_counts": {
+        "0": 5947
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.0222253,
+      "target_first_s": 0.0,
+      "target_last_s": 60.0222253,
+      "max_gap_ms": 10.22325,
+      "target_max_gap_ms": 10.223250000000128,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R001",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13350047385395749,
+      "source_dat_path": "historical-source:HS-bc4c4d4613a294b1",
+      "sha256": "93143beead59996b06cb1b4894d5c81f34c281d60d6cb5561369fc23e7b586ef",
+      "features": {
+        "rx1": {
+          "L": 138.2931668593933,
+          "Q": 4.758937764835785
+        },
+        "rx2": {
+          "L": 15.033296378372908,
+          "Q": 0.8942913009676908
+        },
+        "joint": {
+          "L": 139.2551612527896,
+          "Q": 4.87653392407756
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.548645170463715e-07,
+          "tolerance": 0.0002814308973029256,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 8.035374115422655e-06,
+          "tolerance": 0.0008390373550355434,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.0671009970385512e-07,
+          "tolerance": 5.2374001825228333e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 2.1915102255132268e-07,
+          "tolerance": 0.00015625306696165353,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 3.7820864804416487e-06,
+          "tolerance": 0.0002837096981238574,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 4.1577677833970483e-07,
+          "tolerance": 0.0008459066157229245,
+          "passed": true
+        }
+      },
+      "all_packets": 5948,
+      "target_packets": 5948,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5948
+      },
+      "target_byte41_counts": {
+        "0": 5948
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.978021825,
+      "target_first_s": 0.0,
+      "target_last_s": 59.978021825,
+      "max_gap_ms": 10.882,
+      "target_max_gap_ms": 10.882000000000058,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R002",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13350113055882793,
+      "source_dat_path": "historical-source:HS-f52190340a74d36a",
+      "sha256": "bb6f4bfc2acc5adcfa78bfdb62a7d9b41a7ce03af5823ab01234f419d427d7b1",
+      "features": {
+        "rx1": {
+          "L": 140.467077948285,
+          "Q": 3.5063309199567394
+        },
+        "rx2": {
+          "L": 13.152946437965905,
+          "Q": 1.096379069830028
+        },
+        "joint": {
+          "L": 141.25508090870113,
+          "Q": 3.6315947248232154
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 6.415081884370011e-06,
+          "tolerance": 0.00027754544862546027,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 3.6232714100137287e-06,
+          "tolerance": 0.0008263216586783528,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.420206340365439e-08,
+          "tolerance": 5.190301817492582e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 5.049954332481121e-07,
+          "tolerance": 0.0001549484150018543,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.4990732381647831e-05,
+          "tolerance": 0.00027974211843684316,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.425176980214161e-05,
+          "tolerance": 0.000832954712677747,
+          "passed": true
+        }
+      },
+      "all_packets": 5941,
+      "target_packets": 5941,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5941
+      },
+      "target_byte41_counts": {
+        "0": 5941
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.98412775,
+      "target_first_s": 0.0,
+      "target_last_s": 59.98412775,
+      "max_gap_ms": 10.23475,
+      "target_max_gap_ms": 10.23475000000218,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R003",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13350178349513050,
+      "source_dat_path": "historical-source:HS-6c0656af904f2183",
+      "sha256": "2c34ffb4a1bc1e30d6e0463a3adae201f1c68cd08b79f010abb3590d66fc501b",
+      "features": {
+        "rx1": {
+          "L": 138.90822713459025,
+          "Q": 4.838466690815326
+        },
+        "rx2": {
+          "L": 13.92838827718412,
+          "Q": 1.3194894878462797
+        },
+        "joint": {
+          "L": 139.76315044770098,
+          "Q": 4.8517723783743785
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 6.507987876602783e-06,
+          "tolerance": 0.0002833071048371494,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.5689098003868196e-05,
+          "tolerance": 0.0008446765132248402,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.1839693548363357e-07,
+          "tolerance": 5.153372330823913e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 9.448929780830895e-07,
+          "tolerance": 0.00015406616148538888,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 2.628470895160717e-06,
+          "tolerance": 0.0002858955995179713,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 8.836495473119044e-07,
+          "tolerance": 0.0008523646392859519,
+          "passed": true
+        }
+      },
+      "all_packets": 5934,
+      "target_packets": 5934,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5934
+      },
+      "target_byte41_counts": {
+        "0": 5934
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9778649,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9778649,
+      "max_gap_ms": 11.12975,
+      "target_max_gap_ms": 11.129750000000271,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R004",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13350241940022297,
+      "source_dat_path": "historical-source:HS-19d32079ffdeea97",
+      "sha256": "f919c56aa61b592f1e1c7969122ddad74d80db1e8e2d5107cd72f9d3c8136927",
+      "features": {
+        "rx1": {
+          "L": 140.5240192541469,
+          "Q": 4.105030325307647
+        },
+        "rx2": {
+          "L": 15.620499351813308,
+          "Q": 1.2251044528639683
+        },
+        "joint": {
+          "L": 141.51501218468775,
+          "Q": 4.2343612023624955
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.9201625320874882e-06,
+          "tolerance": 0.000281312910374254,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.118692597363747e-06,
+          "tolerance": 0.0008380638901144266,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.5908757095294277e-07,
+          "tolerance": 5.428409349406138e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.2089375345247788e-07,
+          "tolerance": 0.00016213153139688075,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 2.4637497517687734e-06,
+          "tolerance": 0.00028357020346447825,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 6.229523140000026e-06,
+          "tolerance": 0.0008448805892840028,
+          "passed": true
+        }
+      },
+      "all_packets": 5944,
+      "target_packets": 5944,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5944
+      },
+      "target_byte41_counts": {
+        "0": 5944
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.977449575,
+      "target_first_s": 0.0,
+      "target_last_s": 59.977449575,
+      "max_gap_ms": 10.188075,
+      "target_max_gap_ms": 10.18807499999852,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R005",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13350320508407645,
+      "source_dat_path": "historical-source:HS-3e8192af386e367f",
+      "sha256": "ca3d3a3df0d6c1e3176fc56136852658a6d45ebffe5fc6cd756528c8a2d5358f",
+      "features": {
+        "rx1": {
+          "L": 140.2123388699721,
+          "Q": 3.7344323451424875
+        },
+        "rx2": {
+          "L": 14.035668847618199,
+          "Q": 0.9293716229195751
+        },
+        "joint": {
+          "L": 141.14172997329726,
+          "Q": 3.7681549887333827
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.4386216637140024e-06,
+          "tolerance": 0.00027926216716878116,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 6.551036711766045e-06,
+          "tolerance": 0.0008316296152770519,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 4.745102888392694e-07,
+          "tolerance": 5.382137533160858e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 6.281142078679025e-07,
+          "tolerance": 0.00016054481966421008,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 6.340484759448373e-06,
+          "tolerance": 0.0002812999882735312,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.4414342789148549e-05,
+          "tolerance": 0.0008377042831853032,
+          "passed": true
+        }
+      },
+      "all_packets": 5931,
+      "target_packets": 5931,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5931
+      },
+      "target_byte41_counts": {
+        "0": 5931
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9765706,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9765706,
+      "max_gap_ms": 14.7221,
+      "target_max_gap_ms": 14.722100000000182,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13350924068143426,
+      "source_dat_path": "historical-source:HS-12214841eb1ecb25",
+      "sha256": "c0e2d23df3d0f22d2de86f7ecbd71b0659e0e29c4a5886ba5e1e17e3b84d0f5b",
+      "features": {
+        "rx1": {
+          "L": 138.50085139271192,
+          "Q": 2.441715743109306
+        },
+        "rx2": {
+          "L": 13.892443989449804,
+          "Q": 0.8165863172845762
+        },
+        "joint": {
+          "L": 139.33231652195647,
+          "Q": 2.5196812446398194
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 3.09947557752821e-06,
+          "tolerance": 0.0002815084299072623,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 4.555746635048763e-06,
+          "tolerance": 0.0008370574214495718,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.3252841724618065e-07,
+          "tolerance": 5.1054987125098705e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 8.957223813776949e-07,
+          "tolerance": 0.00015234191960189492,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.0613753346433441e-05,
+          "tolerance": 0.0002836087078321725,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.1666737133774205e-05,
+          "tolerance": 0.0008433594484813511,
+          "passed": true
+        }
+      },
+      "all_packets": 5946,
+      "target_packets": 5946,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5946
+      },
+      "target_byte41_counts": {
+        "0": 5946
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.032993175,
+      "target_first_s": 0.0,
+      "target_last_s": 60.032993175,
+      "max_gap_ms": 10.79025,
+      "target_max_gap_ms": 10.790249999999446,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13351009444324026,
+      "source_dat_path": "historical-source:HS-8a8cfb97e220c89b",
+      "sha256": "c1d51cc94e2a0326ebcab031d9118a7e10bad902dff8b6009fac6d452f025b1b",
+      "features": {
+        "rx1": {
+          "L": 139.6119612161479,
+          "Q": 3.2793044516713836
+        },
+        "rx2": {
+          "L": 16.201668046348402,
+          "Q": 1.7224769745632629
+        },
+        "joint": {
+          "L": 140.78795673481596,
+          "Q": 3.2383092660767123
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 7.777992721003102e-06,
+          "tolerance": 0.0002798672649078071,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.1152950070147938e-05,
+          "tolerance": 0.0008329898118972778,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.607038709356857e-07,
+          "tolerance": 6.199616473168135e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 2.5375332635135806e-07,
+          "tolerance": 0.00018547370564192533,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 7.132371536044957e-06,
+          "tolerance": 0.0002835124614648521,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.4184011788653805e-05,
+          "tolerance": 0.0008437593933194876,
+          "passed": true
+        }
+      },
+      "all_packets": 5942,
+      "target_packets": 5942,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5942
+      },
+      "target_byte41_counts": {
+        "0": 5942
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.01563675,
+      "target_first_s": 0.0,
+      "target_last_s": 60.01563675,
+      "max_gap_ms": 20.3245,
+      "target_max_gap_ms": 20.32450000000008,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13351076472728564,
+      "source_dat_path": "historical-source:HS-dbc09ae444263e28",
+      "sha256": "c4c106e9f8d8b9486fa0cd18b03faa7204b2f6e83a3cd0fd432a144dccad5a34",
+      "features": {
+        "rx1": {
+          "L": 139.61822900090192,
+          "Q": 3.8989296156690996
+        },
+        "rx2": {
+          "L": 14.142135623730951,
+          "Q": 1.1313715546830914
+        },
+        "joint": {
+          "L": 140.59515646241462,
+          "Q": 3.9952976549485566
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 3.903245669789612e-06,
+          "tolerance": 0.00028460429166443646,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.2118147294515325e-06,
+          "tolerance": 0.000847626943141222,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.6137635106570087e-09,
+          "tolerance": 5.343980956240557e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 5.6575181206497405e-08,
+          "tolerance": 0.00015953868569340557,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 2.6538208715010114e-06,
+          "tolerance": 0.0002874675556086004,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 7.852397287066992e-06,
+          "tolerance": 0.0008562090224586427,
+          "passed": true
+        }
+      },
+      "all_packets": 5938,
+      "target_packets": 5938,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5938
+      },
+      "target_byte41_counts": {
+        "0": 5938
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.006309375,
+      "target_first_s": 0.0,
+      "target_last_s": 60.006309375,
+      "max_gap_ms": 20.33905,
+      "target_max_gap_ms": 20.339050000004022,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13351142020304866,
+      "source_dat_path": "historical-source:HS-b7152bdbfa794c78",
+      "sha256": "cee28b3539cdbda2514b9d072ba24682023fd0655e8e6e589e46f5c5cf72f867",
+      "features": {
+        "rx1": {
+          "L": 138.1103963102044,
+          "Q": 2.426950477294729
+        },
+        "rx2": {
+          "L": 14.212670403551895,
+          "Q": 0.9687283844683773
+        },
+        "joint": {
+          "L": 139.06832834363723,
+          "Q": 2.464076337382796
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.0286627798450354e-06,
+          "tolerance": 0.00028236652724444866,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.1943511769807458e-05,
+          "tolerance": 0.0008395877666771412,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 7.731898499230283e-08,
+          "tolerance": 5.192929529584944e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 2.174641483554396e-07,
+          "tolerance": 0.0001549344160594046,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 5.13784641498205e-07,
+          "tolerance": 0.00028548811678774655,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.3885066511676314e-05,
+          "tolerance": 0.0008488792809657753,
+          "passed": true
+        }
+      },
+      "all_packets": 5937,
+      "target_packets": 5937,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5937
+      },
+      "target_byte41_counts": {
+        "0": 5937
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99980695,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99980695,
+      "max_gap_ms": 20.12,
+      "target_max_gap_ms": 20.119999999998583,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13351231035924798,
+      "source_dat_path": "historical-source:HS-10623bcd7fb1903e",
+      "sha256": "0409cc74888f176448662957a703f9db75f24b68ea9a8189accc48dd20f1c8ac",
+      "features": {
+        "rx1": {
+          "L": 138.6560492612894,
+          "Q": 2.558328524187089
+        },
+        "rx2": {
+          "L": 13.095675624185603,
+          "Q": 0.7498914958335946
+        },
+        "joint": {
+          "L": 139.4775801369171,
+          "Q": 2.6247896467038494
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.374452776621183e-06,
+          "tolerance": 0.000284049310721457,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.4885387412965088e-06,
+          "tolerance": 0.000844702823087573,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.5574077849578316e-07,
+          "tolerance": 5.0355447456240654e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 8.581779410432588e-07,
+          "tolerance": 0.00015026764594949782,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 4.701950075514105e-06,
+          "tolerance": 0.0002856664650607854,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 6.7438295978661245e-06,
+          "tolerance": 0.0008495614165440202,
+          "passed": true
+        }
+      },
+      "all_packets": 5941,
+      "target_packets": 5941,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5941
+      },
+      "target_byte41_counts": {
+        "0": 5941
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99060035,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99060035,
+      "max_gap_ms": 20.180475,
+      "target_max_gap_ms": 20.18047500000364,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13351326413939518,
+      "source_dat_path": "historical-source:HS-fd5d7bc9deadfa32",
+      "sha256": "27ad9fefb9d81723ebe9fdc08a1eac13f5b5fb8794232d5d8835e273ee391b04",
+      "features": {
+        "rx1": {
+          "L": 140.470631007169,
+          "Q": 3.628097503760265
+        },
+        "rx2": {
+          "L": 13.92838827718412,
+          "Q": 0.869877318279472
+        },
+        "joint": {
+          "L": 141.37095746562002,
+          "Q": 3.641554394893342
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.1082674745921395e-05,
+          "tolerance": 0.0002827029093168676,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 7.837393687815108e-06,
+          "tolerance": 0.0008417306817136705,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.1839693548363357e-07,
+          "tolerance": 5.4367799748433754e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 7.973459659194049e-08,
+          "tolerance": 0.00016216507356148213,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.0447215856856928e-06,
+          "tolerance": 0.00028583992389030755,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 7.113285368731681e-06,
+          "tolerance": 0.0008510453626513481,
+          "passed": true
+        }
+      },
+      "all_packets": 5942,
+      "target_packets": 5942,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5942
+      },
+      "target_byte41_counts": {
+        "0": 5942
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.988855475,
+      "target_first_s": 0.0,
+      "target_last_s": 59.988855475,
+      "max_gap_ms": 10.2058,
+      "target_max_gap_ms": 10.205800000001375,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13351397334703123,
+      "source_dat_path": "historical-source:HS-ae9eb24481516cf2",
+      "sha256": "b239f3c1a1aaf76c6b0698100bcefda74ed93791703bca4417958e1b985e39bc",
+      "features": {
+        "rx1": {
+          "L": 138.33383344283214,
+          "Q": 2.5073196213539957
+        },
+        "rx2": {
+          "L": 13.746957249092624,
+          "Q": 0.8463626909087972
+        },
+        "joint": {
+          "L": 139.159978893617,
+          "Q": 2.5864838216704165
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.655722769555723e-06,
+          "tolerance": 0.00028177807689644396,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.7935799478129297e-06,
+          "tolerance": 0.0008379195351153612,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 5.298380401086433e-07,
+          "tolerance": 5.6556986237410456e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.5972364708627396e-07,
+          "tolerance": 0.00016865645011421293,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 5.749085744355398e-06,
+          "tolerance": 0.0002843245165422559,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.0873872007266527e-06,
+          "tolerance": 0.000845545728225261,
+          "passed": true
+        }
+      },
+      "all_packets": 5940,
+      "target_packets": 5940,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5940
+      },
+      "target_byte41_counts": {
+        "0": 5940
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.98448235,
+      "target_first_s": 0.0,
+      "target_last_s": 59.98448235,
+      "max_gap_ms": 10.2955,
+      "target_max_gap_ms": 10.295500000000013,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13351461205788499,
+      "source_dat_path": "historical-source:HS-c8d3a883845ee190",
+      "sha256": "51226eafdf323ceb61a5f410a38805504c4c999c4ca95212178ea60c9ede10fc",
+      "features": {
+        "rx1": {
+          "L": 140.00892818425788,
+          "Q": 2.9650135802508757
+        },
+        "rx2": {
+          "L": 13.435015956036224,
+          "Q": 0.8110008901966509
+        },
+        "joint": {
+          "L": 140.88115369990794,
+          "Q": 2.965066396721982
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.7926563202763646e-06,
+          "tolerance": 0.0002764224773272872,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 5.407404763957402e-06,
+          "tolerance": 0.0008224755874834955,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.7763046261952695e-07,
+          "tolerance": 5.50163458683528e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.006661564439959e-06,
+          "tolerance": 0.00016408813826274127,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.0850873309209419e-05,
+          "tolerance": 0.00027948679053224623,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.1095363131884426e-06,
+          "tolerance": 0.0008315619779750705,
+          "passed": true
+        }
+      },
+      "all_packets": 5949,
+      "target_packets": 5949,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5949
+      },
+      "target_byte41_counts": {
+        "0": 5949
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.98687725,
+      "target_first_s": 0.0,
+      "target_last_s": 59.98687725,
+      "max_gap_ms": 10.242825,
+      "target_max_gap_ms": 10.242824999999955,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13351526987107929,
+      "source_dat_path": "historical-source:HS-820b92949dbfeb62",
+      "sha256": "55199ae95121f8f4f205c9bf5332879c252bf8454f9ee27aba28468942e5d8d3",
+      "features": {
+        "rx1": {
+          "L": 140.44571792384136,
+          "Q": 2.4609859848177376
+        },
+        "rx2": {
+          "L": 13.24730525104612,
+          "Q": 0.7703970528517556
+        },
+        "joint": {
+          "L": 141.34532127633446,
+          "Q": 2.500864673081037
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 8.695325732333004e-06,
+          "tolerance": 0.0002766395336948335,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 3.2426475904401286e-07,
+          "tolerance": 0.0008226385107263923,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.3466428384087976e-07,
+          "tolerance": 5.169231371837668e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.4758978676976398e-06,
+          "tolerance": 0.000154231718624942,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.563772804047403e-05,
+          "tolerance": 0.00027888736804015934,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.7489241960942934e-05,
+          "tolerance": 0.000829341821372509,
+          "passed": true
+        }
+      },
+      "all_packets": 5943,
+      "target_packets": 5943,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5943
+      },
+      "target_byte41_counts": {
+        "0": 5943
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9879815,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9879815,
+      "max_gap_ms": 10.20925,
+      "target_max_gap_ms": 10.209250000002612,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13351590107881688,
+      "source_dat_path": "historical-source:HS-f417ac4c5a29cd77",
+      "sha256": "48c1c0c6351e29f7720f99bfbfc39dfb0d83df4b611ddffdfd305e3f948f6a71",
+      "features": {
+        "rx1": {
+          "L": 141.07267540392854,
+          "Q": 3.5922483069186217
+        },
+        "rx2": {
+          "L": 12.727922061357855,
+          "Q": 0.8338097933288761
+        },
+        "joint": {
+          "L": 141.95685889301393,
+          "Q": 3.6188464514604832
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.2083761450630846e-06,
+          "tolerance": 0.0002794282045215368,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.5602756024080122e-05,
+          "tolerance": 0.0008319863118231297,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.7821734011345143e-07,
+          "tolerance": 5.00656315125525e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 3.334231779561492e-10,
+          "tolerance": 0.00014940828259568661,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 4.510306382599083e-06,
+          "tolerance": 0.00028182650567032397,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 9.333311679515788e-06,
+          "tolerance": 0.0008391231531277299,
+          "passed": true
+        }
+      },
+      "all_packets": 5948,
+      "target_packets": 5948,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5948
+      },
+      "target_byte41_counts": {
+        "0": 5948
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9860943,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9860943,
+      "max_gap_ms": 10.729275,
+      "target_max_gap_ms": 10.729275000000982,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13351753543869735,
+      "source_dat_path": "historical-source:HS-40cbca9a516601e7",
+      "sha256": "49d8ac0e57a2084bc49371bc7690d52337c7099155c6fe1847218c378dffef00",
+      "features": {
+        "rx1": {
+          "L": 140.7178027004532,
+          "Q": 2.536915782655414
+        },
+        "rx2": {
+          "L": 14.142135623730951,
+          "Q": 0.771523980654809
+        },
+        "joint": {
+          "L": 141.71979386096118,
+          "Q": 2.454562669012014
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.2546249195111159e-06,
+          "tolerance": 0.0002780054637696594,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 8.348191912865843e-06,
+          "tolerance": 0.0008267611847259104,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.6137635106570087e-09,
+          "tolerance": 0.0002342721854802221,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 8.777532289894197e-08,
+          "tolerance": 0.000695617578458041,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 8.995484137130916e-06,
+          "tolerance": 0.0003168998227920383,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.456209367895923e-05,
+          "tolerance": 0.0009420122369192541,
+          "passed": true
+        }
+      },
+      "all_packets": 5938,
+      "target_packets": 5937,
+      "other_source_packets": 1,
+      "other_source_indices_zero_based": [
+        1363
+      ],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5937,
+        "2e:c3:8c:ab:c0:0f": 1
+      },
+      "target_byte41_counts": {
+        "0": 5937
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.979846125,
+      "target_first_s": 0.0,
+      "target_last_s": 59.979846125,
+      "max_gap_ms": 20.3248,
+      "target_max_gap_ms": 20.32480000000092,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13351841654953620,
+      "source_dat_path": "historical-source:HS-48c31322549b0170",
+      "sha256": "135a8ceaa074e5792d5919be1b2f6dd0b289fe037fb84b6f0f40f138f512a4b5",
+      "features": {
+        "rx1": {
+          "L": 140.089257261219,
+          "Q": 2.8881559158685666
+        },
+        "rx2": {
+          "L": 14.212670403551895,
+          "Q": 1.2166600702696337
+        },
+        "joint": {
+          "L": 141.23561845961302,
+          "Q": 2.810179868028634
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 6.654796635530147e-06,
+          "tolerance": 0.00028049861430190504,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.3849603845539349e-05,
+          "tolerance": 0.0008344888919964433,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 7.731898499230283e-08,
+          "tolerance": 5.163950481801294e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 4.293031201640929e-07,
+          "tolerance": 0.00015428176266141236,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 7.761090103031165e-06,
+          "tolerance": 0.0002829681907314807,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.3032243721955439e-05,
+          "tolerance": 0.0008417372591793537,
+          "passed": true
+        }
+      },
+      "all_packets": 5937,
+      "target_packets": 5937,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5937
+      },
+      "target_byte41_counts": {
+        "0": 5937
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99179995,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99179995,
+      "max_gap_ms": 10.67555,
+      "target_max_gap_ms": 10.675550000001977,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13351906476433029,
+      "source_dat_path": "historical-source:HS-35c75b901e9f37ea",
+      "sha256": "29472ae5c7ec45ab9025e945e2a496a6f627155de67d6efd6a39000ece5715a6",
+      "features": {
+        "rx1": {
+          "L": 139.62270578650777,
+          "Q": 2.6081960810915525
+        },
+        "rx2": {
+          "L": 14.212670403551895,
+          "Q": 0.8186215287959995
+        },
+        "joint": {
+          "L": 140.69292771292436,
+          "Q": 2.5304098223397635
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 5.395132859575824e-06,
+          "tolerance": 0.0002803624083753675,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 6.6147550050743575e-06,
+          "tolerance": 0.0008338179904967546,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 7.731898499230283e-08,
+          "tolerance": 5.544449595618062e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 7.217292208316906e-08,
+          "tolerance": 0.00016535769100300968,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 4.4159818912703486e-06,
+          "tolerance": 0.00028174257022328675,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 6.446714153174327e-06,
+          "tolerance": 0.000837836239952594,
+          "passed": true
+        }
+      },
+      "all_packets": 5946,
+      "target_packets": 5946,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5946
+      },
+      "target_byte41_counts": {
+        "0": 5946
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.988569075,
+      "target_first_s": 0.0,
+      "target_last_s": 59.988569075,
+      "max_gap_ms": 10.2075,
+      "target_max_gap_ms": 10.207499999999925,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13351970518420565,
+      "source_dat_path": "historical-source:HS-24f93357fe0a0342",
+      "sha256": "f0ba1cd5a892dfd863fcc7f021e41662dd69a58b22d6be8be43deebc666c2fde",
+      "features": {
+        "rx1": {
+          "L": 139.490140430322,
+          "Q": 2.682441585360535
+        },
+        "rx2": {
+          "L": 14.317821063276353,
+          "Q": 1.0360810968743166
+        },
+        "joint": {
+          "L": 140.60849625811989,
+          "Q": 2.609698834180588
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.391943638713201e-06,
+          "tolerance": 0.00027559208683669567,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.496539123875152e-06,
+          "tolerance": 0.0008197438437491655,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 4.394091934756261e-07,
+          "tolerance": 5.412469181464985e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 4.980431398404761e-07,
+          "tolerance": 0.0001614786306163296,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 6.267885510169435e-06,
+          "tolerance": 0.00027862799470312893,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.922773117308708e-06,
+          "tolerance": 0.0008286765078082681,
+          "passed": true
+        }
+      },
+      "all_packets": 5942,
+      "target_packets": 5942,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5942
+      },
+      "target_byte41_counts": {
+        "0": 5942
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9807917,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9807917,
+      "max_gap_ms": 20.12995,
+      "target_max_gap_ms": 20.12994999999762,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13352042325763006,
+      "source_dat_path": "historical-source:HS-72022348585ae517",
+      "sha256": "3f43a37d80c75c7b7495a0d0ce474f8d43b9339a329f6a3025b57ff083942e21",
+      "features": {
+        "rx1": {
+          "L": 138.57301935015903,
+          "Q": 2.7210220684205275
+        },
+        "rx2": {
+          "L": 13.96419413859206,
+          "Q": 1.2027558409483363
+        },
+        "joint": {
+          "L": 139.60658716216136,
+          "Q": 2.6049757484330347
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 9.214294095727382e-06,
+          "tolerance": 0.0002766066463664174,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.1383453486502049e-05,
+          "tolerance": 0.0008227889775298536,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.5919846774181678e-07,
+          "tolerance": 5.1621889724629e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 2.0630050401315714e-07,
+          "tolerance": 0.00015421626449096948,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.0738229264006804e-05,
+          "tolerance": 0.0002796900807879865,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.5939570505340015e-05,
+          "tolerance": 0.0008318213513121009,
+          "passed": true
+        }
+      },
+      "all_packets": 5931,
+      "target_packets": 5931,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5931
+      },
+      "target_byte41_counts": {
+        "0": 5931
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.985446775,
+      "target_first_s": 0.0,
+      "target_last_s": 59.985446775,
+      "max_gap_ms": 10.1945,
+      "target_max_gap_ms": 10.19449999999722,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13352471301841189,
+      "source_dat_path": "historical-source:HS-926741579482d77c",
+      "sha256": "b8cc2bcb7f46aa4593d482747643368b79e65a9fd0259263ef14c57c615a5902",
+      "features": {
+        "rx1": {
+          "L": 138.28593546600084,
+          "Q": 2.6630081570766313
+        },
+        "rx2": {
+          "L": 13.601470508735444,
+          "Q": 0.6437424572275726
+        },
+        "joint": {
+          "L": 139.2066799358309,
+          "Q": 2.612598280459362
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.0177586489135138e-06,
+          "tolerance": 0.00028147612465545535,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.0898006303227135e-06,
+          "tolerance": 0.0008371726726181805,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 4.385301810572173e-07,
+          "tolerance": 5.00656315125525e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.3860033599710775e-06,
+          "tolerance": 0.00014940828259568661,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 3.6202067121848813e-07,
+          "tolerance": 0.0002831079764291644,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 4.668683093900228e-06,
+          "tolerance": 0.0008419633377343416,
+          "passed": true
+        }
+      },
+      "all_packets": 5943,
+      "target_packets": 5943,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5943
+      },
+      "target_byte41_counts": {
+        "0": 5943
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.0382865,
+      "target_first_s": 0.0,
+      "target_last_s": 60.0382865,
+      "max_gap_ms": 10.50275,
+      "target_max_gap_ms": 10.50275000000056,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13352536231429198,
+      "source_dat_path": "historical-source:HS-0e8dbadb7b73e0d3",
+      "sha256": "c0290fcd30ab0b8f2bf51bffa43bce198a51904989a19d3386321804df9f652a",
+      "features": {
+        "rx1": {
+          "L": 140.87759115198378,
+          "Q": 2.6146617418106843
+        },
+        "rx2": {
+          "L": 13.24730525104612,
+          "Q": 0.9564826935573021
+        },
+        "joint": {
+          "L": 141.74448157078166,
+          "Q": 2.570437505268518
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.8421568458725233e-06,
+          "tolerance": 0.00027645370573736727,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.866562653913718e-07,
+          "tolerance": 0.0008222340838983655,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.3466428384087976e-07,
+          "tolerance": 5.206048444961198e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.4896829991783989e-08,
+          "tolerance": 0.00015532341785728931,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 5.252422283774649e-06,
+          "tolerance": 0.00027919700369238853,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 3.411793176422151e-06,
+          "tolerance": 0.0008303262875415385,
+          "passed": true
+        }
+      },
+      "all_packets": 5947,
+      "target_packets": 5947,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5947
+      },
+      "target_byte41_counts": {
+        "0": 5947
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.02325875,
+      "target_first_s": 0.0,
+      "target_last_s": 60.02325875,
+      "max_gap_ms": 10.2954,
+      "target_max_gap_ms": 10.295399999999955,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13352600386198747,
+      "source_dat_path": "historical-source:HS-7d4a488a7b5c4fef",
+      "sha256": "5a8d6ae7e08dd2f26b779fb3f0d5e662c650d8ea6134f8ee41e83f8075d97df0",
+      "features": {
+        "rx1": {
+          "L": 141.4999989108039,
+          "Q": 2.6558905792340406
+        },
+        "rx2": {
+          "L": 13.92838827718412,
+          "Q": 0.7321328242584659
+        },
+        "joint": {
+          "L": 142.53420137022505,
+          "Q": 2.6407398766451236
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.0891961039760645e-06,
+          "tolerance": 0.0002797307388391346,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.2044896208429634e-05,
+          "tolerance": 0.0008319904445670545,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.1839693548363357e-07,
+          "tolerance": 5.3312014642870054e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 6.874367191045394e-07,
+          "tolerance": 0.00015903446183074266,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 8.834853076677973e-06,
+          "tolerance": 0.00028179906075820327,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 5.680935895036043e-06,
+          "tolerance": 0.0008381090010516346,
+          "passed": true
+        }
+      },
+      "all_packets": 5948,
+      "target_packets": 5948,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5948
+      },
+      "target_byte41_counts": {
+        "0": 5948
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.0024448,
+      "target_first_s": 0.0,
+      "target_last_s": 60.0024448,
+      "max_gap_ms": 20.16925,
+      "target_max_gap_ms": 20.169250000002137,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13352663601974268,
+      "source_dat_path": "historical-source:HS-b94a6a2b2a1fd6eb",
+      "sha256": "184fb37b9432bba336ae3e771f0cbd83a9f405b52c9ae56a17c4f4144ffd8a38",
+      "features": {
+        "rx1": {
+          "L": 140.89177339595204,
+          "Q": 2.5208633050496965
+        },
+        "rx2": {
+          "L": 13.601470508735444,
+          "Q": 0.6649817873229179
+        },
+        "joint": {
+          "L": 141.80612092271014,
+          "Q": 2.4480534336057818
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.1272016706698196e-05,
+          "tolerance": 0.0002724672667682171,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.813026026775688e-05,
+          "tolerance": 0.0008103240397758782,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 4.385301810572173e-07,
+          "tolerance": 5.043666169513017e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 5.911599006980239e-07,
+          "tolerance": 0.00015050846559461206,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 9.034617391989741e-07,
+          "tolerance": 0.0002749726118054241,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 7.941433540548104e-06,
+          "tolerance": 0.0008176834671758115,
+          "passed": true
+        }
+      },
+      "all_packets": 5937,
+      "target_packets": 5937,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5937
+      },
+      "target_byte41_counts": {
+        "0": 5937
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.011139625,
+      "target_first_s": 0.0,
+      "target_last_s": 60.011139625,
+      "max_gap_ms": 40.67105,
+      "target_max_gap_ms": 40.67104999999671,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13352727222091625,
+      "source_dat_path": "historical-source:HS-ddb8fb744e88fd3e",
+      "sha256": "7e5d4d8783bf654585f340c1892fdac2af2ada6c6776b93699f1826eb2293a8f",
+      "features": {
+        "rx1": {
+          "L": 140.4439380797174,
+          "Q": 2.634686453447218
+        },
+        "rx2": {
+          "L": 13.379035964562537,
+          "Q": 0.9470825956789529
+        },
+        "joint": {
+          "L": 141.42400745687476,
+          "Q": 2.639187106683963
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.1292669626072893e-06,
+          "tolerance": 0.0002756762260105461,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 3.7981127452013652e-06,
+          "tolerance": 0.0008199478033930063,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.4855505270361391e-08,
+          "tolerance": 5.069745748187415e-05,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.02982201932722e-06,
+          "tolerance": 0.0001512817689217627,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 3.7735939883987157e-06,
+          "tolerance": 0.0002772618317976594,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.631738894809388e-06,
+          "tolerance": 0.0008246536599472165,
+          "passed": true
+        }
+      },
+      "all_packets": 5934,
+      "target_packets": 5934,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5934
+      },
+      "target_byte41_counts": {
+        "0": 5934
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 60.00370115,
+      "target_first_s": 0.0,
+      "target_last_s": 60.00370115,
+      "max_gap_ms": 50.4588,
+      "target_max_gap_ms": 50.45880000000125,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+      "date": "2026-11-08",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13415667781265307,
+      "source_dat_path": "historical-source:HS-cf4c77f69a1c51c9",
+      "sha256": "ee483e7e3ab1bf9183d331b55f263c0fd89b825378c3f381c247d5d0ac8e60dd",
+      "features": {
+        "rx1": {
+          "L": 140.29341063789903,
+          "Q": 2.68933000925067
+        },
+        "rx2": {
+          "L": 82.37111121718596,
+          "Q": 0.9547160684360603
+        },
+        "joint": {
+          "L": 162.7197207594705,
+          "Q": 2.3310554429182857
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.5875772845674874e-05,
+          "tolerance": 0.0002783847157843411,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 3.6386280088951395e-05,
+          "tolerance": 0.0008280311012640595,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.2083968929109687e-06,
+          "tolerance": 0.00012883430463261902,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 6.276439275421097e-06,
+          "tolerance": 0.0003829731431324035,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 5.803029495154988e-06,
+          "tolerance": 0.00029751582769677043,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 8.06606914105501e-06,
+          "tolerance": 0.0008844169788062572,
+          "passed": true
+        }
+      },
+      "all_packets": 5948,
+      "target_packets": 5948,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5948
+      },
+      "target_byte41_counts": {
+        "0": 5948
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.991581475,
+      "target_first_s": 0.0,
+      "target_last_s": 59.991581475,
+      "max_gap_ms": 10.2685,
+      "target_max_gap_ms": 10.268500000000014,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+      "date": "2026-11-08",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13415733089761142,
+      "source_dat_path": "historical-source:HS-664248fd78eeb7ba",
+      "sha256": "8ec6ea98a4505308394e5bc4e7a62b96b99c06826843a4b63fd6670a1036262c",
+      "features": {
+        "rx1": {
+          "L": 140.7923339743603,
+          "Q": 2.4600941778729326
+        },
+        "rx2": {
+          "L": 82.09750300709517,
+          "Q": 1.0793020414695251
+        },
+        "joint": {
+          "L": 162.60534958598515,
+          "Q": 2.2857208317138054
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 6.093500928727735e-06,
+          "tolerance": 0.000275008991593495,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.3554246223623778e-05,
+          "tolerance": 0.0008178027928806841,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 6.550142046535257e-07,
+          "tolerance": 0.00012784928549081087,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 3.3689156067051584e-06,
+          "tolerance": 0.0003801280108746141,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 2.9062976523164252e-06,
+          "tolerance": 0.00029749900568276644,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.5742144713559725e-05,
+          "tolerance": 0.0008843238465487957,
+          "passed": true
+        }
+      },
+      "all_packets": 5949,
+      "target_packets": 5949,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5949
+      },
+      "target_byte41_counts": {
+        "0": 5949
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.989259575,
+      "target_first_s": 0.0,
+      "target_last_s": 59.989259575,
+      "max_gap_ms": 10.27975,
+      "target_max_gap_ms": 10.279750000002252,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+      "date": "2026-11-08",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13415803234034084,
+      "source_dat_path": "historical-source:HS-654bae50b5d914be",
+      "sha256": "838d99e99354759b896a8cef2eb56fc6a1516ee14599d40bdd91e6442b19c354",
+      "features": {
+        "rx1": {
+          "L": 138.15477607351772,
+          "Q": 2.704328353924057
+        },
+        "rx2": {
+          "L": 80.61479781531148,
+          "Q": 0.8909895254053323
+        },
+        "joint": {
+          "L": 159.52811566679708,
+          "Q": 2.475643953504519
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 9.082732276510797e-06,
+          "tolerance": 0.00027387560112401843,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 9.481387832632748e-06,
+          "tolerance": 0.000814675004221499,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 5.9451942888699705e-06,
+          "tolerance": 0.0001299309078603983,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 4.725369051272743e-06,
+          "tolerance": 0.0003862247976940125,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 6.281445109834749e-06,
+          "tolerance": 0.0002952434588223696,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.111803098030606e-06,
+          "tolerance": 0.0008778168703429401,
+          "passed": true
+        }
+      },
+      "all_packets": 5944,
+      "target_packets": 5944,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5944
+      },
+      "target_byte41_counts": {
+        "0": 5944
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9897851,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9897851,
+      "max_gap_ms": 10.3143,
+      "target_max_gap_ms": 10.31430000000455,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+      "date": "2026-11-08",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13415870169919942,
+      "source_dat_path": "historical-source:HS-e496cc4c0bf7615b",
+      "sha256": "3818a7835fd8bf032a3abf4ec03a2df3449f462eb1d305583e06515665f917da",
+      "features": {
+        "rx1": {
+          "L": 140.07318849985188,
+          "Q": 2.668554390089271
+        },
+        "rx2": {
+          "L": 82.52877485221671,
+          "Q": 0.8102254135906097
+        },
+        "joint": {
+          "L": 162.37379683514368,
+          "Q": 2.2694358382209807
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 7.347508130806091e-06,
+          "tolerance": 0.00027255737222731113,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.701177811375132e-05,
+          "tolerance": 0.0008107320754788816,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.22395516150209e-06,
+          "tolerance": 0.00013297174882609397,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 5.410462557975393e-06,
+          "tolerance": 0.0003952415136154741,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 2.2794796166181186e-06,
+          "tolerance": 0.0002956974785774946,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 7.823465731693346e-06,
+          "tolerance": 0.0008789664134383202,
+          "passed": true
+        }
+      },
+      "all_packets": 5936,
+      "target_packets": 5936,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5936
+      },
+      "target_byte41_counts": {
+        "0": 5936
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99373445,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99373445,
+      "max_gap_ms": 10.2695,
+      "target_max_gap_ms": 10.26949999999971,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R005",
+      "date": "2026-11-08",
+      "task": "background",
+      "recorded_hood_label": null,
+      "start_relative_ns": 13415942159626594,
+      "source_dat_path": "historical-source:HS-55009b3e8bf17e2d",
+      "sha256": "23e8f56690b80b84fb62ac5868efcfafff8b532320e9a9ed8d2dfc561127bf7e",
+      "features": {
+        "rx1": {
+          "L": 139.83810102956323,
+          "Q": 2.5587464328840106
+        },
+        "rx2": {
+          "L": 81.96035167305796,
+          "Q": 0.7939925765234177
+        },
+        "joint": {
+          "L": 161.51314604789823,
+          "Q": 2.2441694088189506
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 3.218483641376224e-06,
+          "tolerance": 0.00027587739168666303,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.4448539939593275e-05,
+          "tolerance": 0.0008204719051718712,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.6364368633503545e-06,
+          "tolerance": 0.00013094542373437434,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 4.348679179422277e-06,
+          "tolerance": 0.0003892330569215119,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 7.02827364307268e-06,
+          "tolerance": 0.0002951956994365901,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.0902425517933523e-05,
+          "tolerance": 0.0008774544694460928,
+          "passed": true
+        }
+      },
+      "all_packets": 5928,
+      "target_packets": 5928,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5928
+      },
+      "target_byte41_counts": {
+        "0": 5928
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.985427,
+      "target_first_s": 0.0,
+      "target_last_s": 59.985427,
+      "max_gap_ms": 11.332175,
+      "target_max_gap_ms": 11.332174999999722,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R001",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13416043514553946,
+      "source_dat_path": "historical-source:HS-d6b41a2bf25b83c1",
+      "sha256": "3e44472a7e1f2b7d92939c8d6a45de33179277f8444f37966e6f78c53b3bf1c5",
+      "features": {
+        "rx1": {
+          "L": 138.3229722080526,
+          "Q": 3.801393084330846
+        },
+        "rx2": {
+          "L": 77.09085439748874,
+          "Q": 1.6075472044875503
+        },
+        "joint": {
+          "L": 158.02926363857955,
+          "Q": 3.9371490033993934
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 4.678755715303851e-06,
+          "tolerance": 0.00027527508791536093,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.4364426622902613e-06,
+          "tolerance": 0.0008198709692806005,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.5674106158012364e-06,
+          "tolerance": 0.0001268530177185312,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 2.1862914443282477e-06,
+          "tolerance": 0.0003776776429731399,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 2.7188423246116145e-06,
+          "tolerance": 0.0002937208628281951,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.0922802469615078e-05,
+          "tolerance": 0.0008746958337724209,
+          "passed": true
+        }
+      },
+      "all_packets": 5932,
+      "target_packets": 5932,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5932
+      },
+      "target_byte41_counts": {
+        "0": 5932
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9885182,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9885182,
+      "max_gap_ms": 20.10625,
+      "target_max_gap_ms": 20.106249999999992,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R002",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13416143748942264,
+      "source_dat_path": "historical-source:HS-a3a5d7b8b3a42a3d",
+      "sha256": "b855d4c4d8999e7d9c83340e2f8a0322aa38a577579b8308df2ba8bfecc82ef3",
+      "features": {
+        "rx1": {
+          "L": 141.60413089611356,
+          "Q": 4.105035773379495
+        },
+        "rx2": {
+          "L": 80.2807573457052,
+          "Q": 4.086887082911371
+        },
+        "joint": {
+          "L": 162.93708659283237,
+          "Q": 5.530397486169625
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 4.919551059856531e-06,
+          "tolerance": 0.00027112712268717587,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 3.32937925051624e-06,
+          "tolerance": 0.0008078610408119857,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.2563497285309495e-06,
+          "tolerance": 0.00012764280836563557,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 9.260035394476063e-06,
+          "tolerance": 0.0003823840233962983,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.419862940110761e-06,
+          "tolerance": 0.00029279975569806993,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 5.478456506224916e-07,
+          "tolerance": 0.0008734840084798634,
+          "passed": true
+        }
+      },
+      "all_packets": 5938,
+      "target_packets": 5938,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5938
+      },
+      "target_byte41_counts": {
+        "0": 5938
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.999254975,
+      "target_first_s": 0.0,
+      "target_last_s": 59.999254975,
+      "max_gap_ms": 10.24405,
+      "target_max_gap_ms": 10.244049999997173,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R003",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13416217796514856,
+      "source_dat_path": "historical-source:HS-9c882a28a805aa31",
+      "sha256": "6232320700142f6d974d418a6b13044aee4a0d02cc2304ea33c36200ddf46760",
+      "features": {
+        "rx1": {
+          "L": 143.03495922359608,
+          "Q": 2.754814224318183
+        },
+        "rx2": {
+          "L": 79.55814086729117,
+          "Q": 1.0999392888862665
+        },
+        "joint": {
+          "L": 163.67496570476862,
+          "Q": 2.394090265325646
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.3920935174382976e-05,
+          "tolerance": 0.0002693957067094743,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.7732924139822757e-05,
+          "tolerance": 0.0008014393388293684,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.7484314841785817e-06,
+          "tolerance": 0.00012352199701126665,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 9.35575179505932e-06,
+          "tolerance": 0.0003673164173960686,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 8.42937799916399e-06,
+          "tolerance": 0.00029026655829511583,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.2501043419609346e-05,
+          "tolerance": 0.0008629816002212465,
+          "passed": true
+        }
+      },
+      "all_packets": 5941,
+      "target_packets": 5941,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5941
+      },
+      "target_byte41_counts": {
+        "0": 5941
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9871238,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9871238,
+      "max_gap_ms": 10.270325,
+      "target_max_gap_ms": 10.270325000000469,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R004",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13416285268327428,
+      "source_dat_path": "historical-source:HS-2fa7a8f321497cc9",
+      "sha256": "10d6c51e0227c06c656913eaf673cf4050eb4f9b9c47e44e657725a47b9d4938",
+      "features": {
+        "rx1": {
+          "L": 143.21486883761762,
+          "Q": 2.8331496293910368
+        },
+        "rx2": {
+          "L": 81.00617260431454,
+          "Q": 0.9298184070102434
+        },
+        "joint": {
+          "L": 164.95604889879212,
+          "Q": 2.5183308386358925
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 5.4299605096730374e-06,
+          "tolerance": 0.00026864008395932615,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.0938671432269018e-05,
+          "tolerance": 0.0007992734317667782,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 4.241387614456471e-07,
+          "tolerance": 0.00012336358486209065,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 3.6510936479716705e-06,
+          "tolerance": 0.0003667513665277511,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 5.788707881038135e-06,
+          "tolerance": 0.00029181965510360897,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.5961443453237365e-05,
+          "tolerance": 0.0008677052683196962,
+          "passed": true
+        }
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.997269525,
+      "target_first_s": 0.0,
+      "target_last_s": 59.997269525,
+      "max_gap_ms": 10.245,
+      "target_max_gap_ms": 10.244999999997617,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R005",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13416352085295738,
+      "source_dat_path": "historical-source:HS-a1f583be44f4c860",
+      "sha256": "5d47dc69f76b27b0ee9a9db60a9ad8e90299cafee09d5a666e9c8dd0be8367fb",
+      "features": {
+        "rx1": {
+          "L": 140.07676411140147,
+          "Q": 3.8244292703551706
+        },
+        "rx2": {
+          "L": 80.2932116986803,
+          "Q": 2.3309218999941628
+        },
+        "joint": {
+          "L": 161.31335773932562,
+          "Q": 3.6723585541668635
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.85637196384414e-06,
+          "tolerance": 0.0002737892500590533,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.625854546245421e-06,
+          "tolerance": 0.0008154871175065637,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.1919447047148424e-06,
+          "tolerance": 0.00012940836313646287,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 5.948821755197287e-06,
+          "tolerance": 0.00038594461511820555,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.2011650937893137e-05,
+          "tolerance": 0.00029379670741036534,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.6423173834722036e-05,
+          "tolerance": 0.0008746682433411479,
+          "passed": true
+        }
+      },
+      "all_packets": 5931,
+      "target_packets": 5931,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5931
+      },
+      "target_byte41_counts": {
+        "0": 5931
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99150045,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99150045,
+      "max_gap_ms": 20.324475,
+      "target_max_gap_ms": 20.32447500000245,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13416882082367104,
+      "source_dat_path": "historical-source:HS-682102c1e01aae92",
+      "sha256": "d6443506d565379eb7be4f3db29323bb062bb71ee9f42d14f01dedf69d7f80e4",
+      "features": {
+        "rx1": {
+          "L": 141.61032233311775,
+          "Q": 3.1566775458107834
+        },
+        "rx2": {
+          "L": 85.5102333057278,
+          "Q": 1.456715225734904
+        },
+        "joint": {
+          "L": 165.36624797198235,
+          "Q": 3.0992555615673294
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.2881958753041545e-06,
+          "tolerance": 0.00027534610126167536,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 6.539572829922236e-07,
+          "tolerance": 0.0008194667170755565,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.2876613883227037e-06,
+          "tolerance": 0.00012965762289240956,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 4.411182210173337e-06,
+          "tolerance": 0.00038585002766922116,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 6.516904221598452e-06,
+          "tolerance": 0.00029717019060626626,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.6212202095022832e-05,
+          "tolerance": 0.0008841247181408107,
+          "passed": true
+        }
+      },
+      "all_packets": 5951,
+      "target_packets": 5951,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5951
+      },
+      "target_byte41_counts": {
+        "0": 5951
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.98654825,
+      "target_first_s": 0.0,
+      "target_last_s": 59.98654825,
+      "max_gap_ms": 10.22395,
+      "target_max_gap_ms": 10.223950000000093,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13416956637839330,
+      "source_dat_path": "historical-source:HS-d6f4f050f1d069ae",
+      "sha256": "f7a8afc8686316b292d60e77424c2379eea79e505dc8bd611be99967cfe58fb8",
+      "features": {
+        "rx1": {
+          "L": 143.01046786478776,
+          "Q": 3.2585480225875343
+        },
+        "rx2": {
+          "L": 97.082439194738,
+          "Q": 1.991449006016322
+        },
+        "joint": {
+          "L": 173.72175659504313,
+          "Q": 2.9076662649203144
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 3.354908812980284e-07,
+          "tolerance": 0.00027331049204804003,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.3714757313442192e-07,
+          "tolerance": 0.0008135278476402164,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.586827844515028e-06,
+          "tolerance": 0.00014491456386167556,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 8.352215357554371e-06,
+          "tolerance": 0.0004315998521633446,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 6.135978196653014e-07,
+          "tolerance": 0.0003002983867190778,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 4.232973972673193e-06,
+          "tolerance": 0.0008932177443057299,
+          "passed": true
+        }
+      },
+      "all_packets": 5938,
+      "target_packets": 5938,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5938
+      },
+      "target_byte41_counts": {
+        "0": 5938
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9846304,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9846304,
+      "max_gap_ms": 11.0629,
+      "target_max_gap_ms": 11.062899999998876,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13417029700879693,
+      "source_dat_path": "historical-source:HS-5b02094b8ad141c8",
+      "sha256": "012d97af6e3caf957841a2204140efe8815df2f0553707b667e3aa67f48991e0",
+      "features": {
+        "rx1": {
+          "L": 143.40502030278714,
+          "Q": 3.9336085204885194
+        },
+        "rx2": {
+          "L": 97.0,
+          "Q": 1.5675962035932294
+        },
+        "joint": {
+          "L": 174.52362503974285,
+          "Q": 3.9561111511387783
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 6.264701198688272e-06,
+          "tolerance": 0.00027150256210006773,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 4.883005431111087e-07,
+          "tolerance": 0.0008088107570074499,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 0.0,
+          "tolerance": 0.0001460741477785632,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 2.867487882696196e-06,
+          "tolerance": 0.00043463404290378094,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 4.434274103459757e-06,
+          "tolerance": 0.0002987087063957006,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 7.432540420904132e-06,
+          "tolerance": 0.0008895039209164679,
+          "passed": true
+        }
+      },
+      "all_packets": 5926,
+      "target_packets": 5926,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5926
+      },
+      "target_byte41_counts": {
+        "0": 5926
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99103445,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99103445,
+      "max_gap_ms": 231.4714,
+      "target_max_gap_ms": 231.47140000000022,
+      "gaps_over_100ms": 1,
+      "gaps_over_200ms": 1
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13417121027147909,
+      "source_dat_path": "historical-source:HS-cda50e4c80902856",
+      "sha256": "438901a69d0259e575fa7a82ad2238003e0be7f1e8753b6eef5d5121dd131581",
+      "features": {
+        "rx1": {
+          "L": 144.0850305309192,
+          "Q": 2.5905918854406047
+        },
+        "rx2": {
+          "L": 96.60745312862771,
+          "Q": 1.511951064498624
+        },
+        "joint": {
+          "L": 174.9971352532715,
+          "Q": 2.0746222569540795
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 8.558262948099582e-06,
+          "tolerance": 0.0002723771322052926,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.051247809646938e-05,
+          "tolerance": 0.0008101232233457267,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 7.360495857255955e-07,
+          "tolerance": 0.00014217745047062635,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.8125460536921878e-06,
+          "tolerance": 0.0004230265039950609,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 3.905615244548244e-06,
+          "tolerance": 0.000297310936730355,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 9.401042824652706e-06,
+          "tolerance": 0.0008835649350658059,
+          "passed": true
+        }
+      },
+      "all_packets": 5952,
+      "target_packets": 5952,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5952
+      },
+      "target_byte41_counts": {
+        "0": 5952
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.996196225,
+      "target_first_s": 0.0,
+      "target_last_s": 59.996196225,
+      "max_gap_ms": 13.42625,
+      "target_max_gap_ms": 13.426249999994866,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13417185518102470,
+      "source_dat_path": "historical-source:HS-7b7e8d34a5bfe2af",
+      "sha256": "e68ff2020c28665249f8587becf15353b10291401ad44308dcfe4a3cd9729d12",
+      "features": {
+        "rx1": {
+          "L": 139.21655763661363,
+          "Q": 2.7835309424993104
+        },
+        "rx2": {
+          "L": 95.44108130150245,
+          "Q": 1.5581184852331724
+        },
+        "joint": {
+          "L": 169.68279054736965,
+          "Q": 2.8117045166154173
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 4.902238629256317e-06,
+          "tolerance": 0.0002706016239244491,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 8.829534380971893e-06,
+          "tolerance": 0.0008050425094552338,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 3.115467293923757e-06,
+          "tolerance": 0.00014620795263908803,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 3.956577166563946e-06,
+          "tolerance": 0.0004350217350292951,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 9.745599101051994e-06,
+          "tolerance": 0.0002993960224557668,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.1801515075848812e-05,
+          "tolerance": 0.0008904505521059036,
+          "passed": true
+        }
+      },
+      "all_packets": 5942,
+      "target_packets": 5942,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5942
+      },
+      "target_byte41_counts": {
+        "0": 5942
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.982252175,
+      "target_first_s": 0.0,
+      "target_last_s": 59.982252175,
+      "max_gap_ms": 40.2705,
+      "target_max_gap_ms": 40.27050000000543,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13417292891604597,
+      "source_dat_path": "historical-source:HS-b397316340c0379d",
+      "sha256": "daed028c3a77eafce2f803e159516224d01c9b8617a4c6311e9d7109fd6c7eaa",
+      "features": {
+        "rx1": {
+          "L": 143.57924489084306,
+          "Q": 2.16926405230128
+        },
+        "rx2": {
+          "L": 95.71833680126291,
+          "Q": 1.0762874297015521
+        },
+        "joint": {
+          "L": 173.3551252994543,
+          "Q": 1.651638971208987
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 9.259547567808113e-06,
+          "tolerance": 0.0002722251520026475,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.482137120551897e-05,
+          "tolerance": 0.000809270772151649,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.2114324050571668e-06,
+          "tolerance": 0.0001429143885616213,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 2.0674578997681436e-06,
+          "tolerance": 0.00042479619150981307,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 7.75718632439748e-06,
+          "tolerance": 0.0002983080339618027,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 2.0279050412463917e-05,
+          "tolerance": 0.0008861180976964533,
+          "passed": true
+        }
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9881096,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9881096,
+      "max_gap_ms": 10.26725,
+      "target_max_gap_ms": 10.267249999998285,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13417359313091843,
+      "source_dat_path": "historical-source:HS-0fb14c79e74173ea",
+      "sha256": "ba123135a86a2a887e877f0b49eca624138dbd04ecf526bf6b61ae6b7df17657",
+      "features": {
+        "rx1": {
+          "L": 144.52853262116673,
+          "Q": 4.033508796725441
+        },
+        "rx2": {
+          "L": 92.82510119824497,
+          "Q": 1.5580981932622655
+        },
+        "joint": {
+          "L": 172.4412334150125,
+          "Q": 4.318345559344046
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.3143801425030688e-06,
+          "tolerance": 0.00026907309074886143,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.8882416004117886e-06,
+          "tolerance": 0.0008017022046260536,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.5615206595830387e-06,
+          "tolerance": 0.00013691787899006158,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 5.01051123302787e-06,
+          "tolerance": 0.00040747481398284435,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.0270481254792685e-05,
+          "tolerance": 0.00029068300500512123,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 7.616772897733881e-06,
+          "tolerance": 0.0008660515304654837,
+          "passed": true
+        }
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99285845,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99285845,
+      "max_gap_ms": 20.2799,
+      "target_max_gap_ms": 20.279899999998463,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13417423703991976,
+      "source_dat_path": "historical-source:HS-27049456189bd40c",
+      "sha256": "2f097d040917f2298d942fff18fe627eb6bdd2964148058ed8e0f6eaa87a883e",
+      "features": {
+        "rx1": {
+          "L": 143.98263633462034,
+          "Q": 2.579269270963014
+        },
+        "rx2": {
+          "L": 93.00537618869137,
+          "Q": 1.418071526565078
+        },
+        "joint": {
+          "L": 172.15036924580448,
+          "Q": 2.154114467734492
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 8.365734629478538e-07,
+          "tolerance": 0.00026476100902073085,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.039021557502906e-05,
+          "tolerance": 0.0007875291630625725,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.534453159341865e-06,
+          "tolerance": 0.00013609504094347358,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 8.564911362363148e-06,
+          "tolerance": 0.00040490139508619905,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 9.138382608853135e-06,
+          "tolerance": 0.0002886578440666199,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 5.466574823920212e-06,
+          "tolerance": 0.0008579825516790152,
+          "passed": true
+        }
+      },
+      "all_packets": 5936,
+      "target_packets": 5936,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5936
+      },
+      "target_byte41_counts": {
+        "0": 5936
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99358025,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99358025,
+      "max_gap_ms": 10.268,
+      "target_max_gap_ms": 10.267999999999944,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13417489866739430,
+      "source_dat_path": "historical-source:HS-18e8dc50e358ecb1",
+      "sha256": "fc89da9fa39c243c5df4ebe1322c9edaaab9c83c56ce10d9806fadff0f4df2e0",
+      "features": {
+        "rx1": {
+          "L": 144.05727374102457,
+          "Q": 3.2120602564932024
+        },
+        "rx2": {
+          "L": 96.19771250886697,
+          "Q": 1.7250185180519875
+        },
+        "joint": {
+          "L": 174.919981495721,
+          "Q": 3.309897085904285
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 7.753116051389952e-06,
+          "tolerance": 0.0002718440373428166,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.7123342668234898e-06,
+          "tolerance": 0.0008091351483017206,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 4.378984158392996e-06,
+          "tolerance": 0.00015068355423863977,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 5.26197898942371e-06,
+          "tolerance": 0.00044845195952802896,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.4144352462608367e-06,
+          "tolerance": 0.0002960985875688493,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.8021344348362334e-05,
+          "tolerance": 0.0008811480947770178,
+          "passed": true
+        }
+      },
+      "all_packets": 5939,
+      "target_packets": 5939,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5939
+      },
+      "target_byte41_counts": {
+        "0": 5939
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.991161,
+      "target_first_s": 0.0,
+      "target_last_s": 59.991161,
+      "max_gap_ms": 10.20375,
+      "target_max_gap_ms": 10.203749999998735,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13417555155976111,
+      "source_dat_path": "historical-source:HS-5567e12bb8b7054f",
+      "sha256": "b58ad2ccbc250fc15a1c5d93b13dd8a1e0bdfbba963452e8e27a4c61edbe012f",
+      "features": {
+        "rx1": {
+          "L": 145.5626959066146,
+          "Q": 4.235007569322074
+        },
+        "rx2": {
+          "L": 98.06247926269089,
+          "Q": 2.904698597313471
+        },
+        "joint": {
+          "L": 176.92157824019534,
+          "Q": 5.387308266978294
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.457643205389104e-06,
+          "tolerance": 0.0002677040465641767,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 3.5314469686298366e-06,
+          "tolerance": 0.0007978348294273019,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.1508744794118684e-06,
+          "tolerance": 0.00014514033682644367,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 3.0864492130966426e-06,
+          "tolerance": 0.0004331402597017586,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 8.415976594733365e-06,
+          "tolerance": 0.00029484735568985343,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 3.3058640358518687e-07,
+          "tolerance": 0.0008794191526249051,
+          "passed": true
+        }
+      },
+      "all_packets": 5946,
+      "target_packets": 5946,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5946
+      },
+      "target_byte41_counts": {
+        "0": 5946
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.991411525,
+      "target_first_s": 0.0,
+      "target_last_s": 59.991411525,
+      "max_gap_ms": 20.15525,
+      "target_max_gap_ms": 20.15524999999485,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13417745123471356,
+      "source_dat_path": "historical-source:HS-e0296a7507d298a3",
+      "sha256": "26669d83dd2e0cdbb0038fb32300cd1eb79ea7050f49a485c2e5adf3a722f30b",
+      "features": {
+        "rx1": {
+          "L": 143.83671297690307,
+          "Q": 2.6276554985247396
+        },
+        "rx2": {
+          "L": 91.77145461015292,
+          "Q": 2.16376805137098
+        },
+        "joint": {
+          "L": 170.80983375068416,
+          "Q": 2.691632564720283
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.7213391149416566e-06,
+          "tolerance": 0.00027065706672146916,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 8.575459554016618e-06,
+          "tolerance": 0.0008050582837313414,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 7.527310401655996e-07,
+          "tolerance": 0.00013861124170944095,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 7.169395668249479e-07,
+          "tolerance": 0.00041307357605546713,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.1220018961921596e-05,
+          "tolerance": 0.00030241100466810167,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 3.1288322577704974e-05,
+          "tolerance": 0.0008992760558612645,
+          "passed": true
+        }
+      },
+      "all_packets": 5935,
+      "target_packets": 5935,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5935
+      },
+      "target_byte41_counts": {
+        "0": 5935
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9986806,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9986806,
+      "max_gap_ms": 20.16575,
+      "target_max_gap_ms": 20.165750000003868,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13417810628837438,
+      "source_dat_path": "historical-source:HS-cbc3c803fc9bc405",
+      "sha256": "20f9b0f35ef5c5775aea294eb540f2da0baf9b019fa21af1f490db264c455299",
+      "features": {
+        "rx1": {
+          "L": 146.20362071630237,
+          "Q": 2.0453804596920224
+        },
+        "rx2": {
+          "L": 93.00537618869137,
+          "Q": 0.8715395666077901
+        },
+        "joint": {
+          "L": 173.60155456984472,
+          "Q": 1.6302948531170005
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 7.4350523675548175e-06,
+          "tolerance": 0.0002630983362905681,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.8702413580040655e-05,
+          "tolerance": 0.0007820898317731917,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.534453159341865e-06,
+          "tolerance": 0.00013861124170944095,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 8.083298970174013e-07,
+          "tolerance": 0.00041196373058483005,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 7.328633785164129e-06,
+          "tolerance": 0.0002894240606110543,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 8.648965824198385e-06,
+          "tolerance": 0.0008597550331614912,
+          "passed": true
+        }
+      },
+      "all_packets": 5857,
+      "target_packets": 5857,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5857
+      },
+      "target_byte41_counts": {
+        "0": 5857
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.990034225,
+      "target_first_s": 0.0,
+      "target_last_s": 59.990034225,
+      "max_gap_ms": 40.3204,
+      "target_max_gap_ms": 40.32039999999881,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13417879343848885,
+      "source_dat_path": "historical-source:HS-64aa499bcda0cc9b",
+      "sha256": "752163b7d1de748b5e6a12dd6ccd4db97637c92a486389c01dd373cb78e45959",
+      "features": {
+        "rx1": {
+          "L": 143.1258187749506,
+          "Q": 4.721752282895551
+        },
+        "rx2": {
+          "L": 87.44998378985667,
+          "Q": 3.036358334498701
+        },
+        "joint": {
+          "L": 167.79376788816816,
+          "Q": 5.940205850426829
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 5.199658772880866e-06,
+          "tolerance": 0.00026806563255377114,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 8.466921343597278e-06,
+          "tolerance": 0.0007993712206371129,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.10040354886587e-06,
+          "tolerance": 0.0001345525961369276,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 9.99160319326009e-06,
+          "tolerance": 0.000401871046051383,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 9.577652150483118e-06,
+          "tolerance": 0.00029289760277606547,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.2121374928675266e-05,
+          "tolerance": 0.0008741649799048901,
+          "passed": true
+        }
+      },
+      "all_packets": 5922,
+      "target_packets": 5922,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5922
+      },
+      "target_byte41_counts": {
+        "0": 5922
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9864884,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9864884,
+      "max_gap_ms": 40.3729,
+      "target_max_gap_ms": 40.372900000001266,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13417954414021013,
+      "source_dat_path": "historical-source:HS-0923c12e3c6075dd",
+      "sha256": "eb23d7133820184408405dc5a3305d87ba1431fb66d8157264cc9ba0240f1f50",
+      "features": {
+        "rx1": {
+          "L": 144.1630988838387,
+          "Q": 5.34270516608338
+        },
+        "rx2": {
+          "L": 89.02246907382428,
+          "Q": 3.565797154238086
+        },
+        "joint": {
+          "L": 170.3459696561166,
+          "Q": 6.633233484434623
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 2.312450362751406e-06,
+          "tolerance": 0.0002698965836316347,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.994345764799732e-05,
+          "tolerance": 0.0008053925703279674,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 5.06929751509233e-07,
+          "tolerance": 0.00013392249820753932,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 1.1283852048293852e-06,
+          "tolerance": 0.00040050758980214596,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 8.127086516651616e-06,
+          "tolerance": 0.00029360470944084227,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.913626239868904e-05,
+          "tolerance": 0.0008769226260483265,
+          "passed": true
+        }
+      },
+      "all_packets": 5944,
+      "target_packets": 5944,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5944
+      },
+      "target_byte41_counts": {
+        "0": 5944
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.98706505,
+      "target_first_s": 0.0,
+      "target_last_s": 59.98706505,
+      "max_gap_ms": 20.15615,
+      "target_max_gap_ms": 20.156150000001816,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "start_relative_ns": 13418028895679510,
+      "source_dat_path": "historical-source:HS-cff8908685d3db67",
+      "sha256": "9a06e27eefdc4121f7c577234f96c8b8d8cfaed9e9bb7a0958e8e88bd8063e33",
+      "features": {
+        "rx1": {
+          "L": 143.2375642247512,
+          "Q": 3.029233297759433
+        },
+        "rx2": {
+          "L": 91.14547319576415,
+          "Q": 1.419921645642041
+        },
+        "joint": {
+          "L": 170.50806180382085,
+          "Q": 2.603835373934998
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.378371337068529e-07,
+          "tolerance": 0.0002670560497790575,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.1363571743583378e-05,
+          "tolerance": 0.0007947635021992028,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 4.099157720816038e-06,
+          "tolerance": 0.0001371866383124143,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 9.068966625891406e-06,
+          "tolerance": 0.00040813995292410254,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 5.163195851309865e-06,
+          "tolerance": 0.0002952603972516954,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.0043200745268877e-05,
+          "tolerance": 0.0008779893396422267,
+          "passed": true
+        }
+      },
+      "all_packets": 5939,
+      "target_packets": 5939,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5939
+      },
+      "target_byte41_counts": {
+        "0": 5939
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9865258,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9865258,
+      "max_gap_ms": 11.3735,
+      "target_max_gap_ms": 11.373499999999481,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13418121445707870,
+      "source_dat_path": "historical-source:HS-a467b3ff895954b1",
+      "sha256": "edc4eac490298f4ad8f499279ba44fd15f76e6de18d75a4d2e9f5ea1b96cb698",
+      "features": {
+        "rx1": {
+          "L": 143.539193158868,
+          "Q": 2.444129846045889
+        },
+        "rx2": {
+          "L": 92.01358559235524,
+          "Q": 0.9873640718698483
+        },
+        "joint": {
+          "L": 170.11613105608558,
+          "Q": 1.9391675192313986
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 8.588555488131533e-06,
+          "tolerance": 0.00026557559613138437,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.0051503999418685e-06,
+          "tolerance": 0.0007898156763985753,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 5.27008961626052e-06,
+          "tolerance": 0.00014332110004033893,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 2.7832746524181218e-06,
+          "tolerance": 0.0004259294073563069,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.1671319953165948e-05,
+          "tolerance": 0.00029591270140372217,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 3.437380234672105e-06,
+          "tolerance": 0.0008792896405793726,
+          "passed": true
+        }
+      },
+      "all_packets": 5942,
+      "target_packets": 5942,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5942
+      },
+      "target_byte41_counts": {
+        "0": 5942
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.994024525,
+      "target_first_s": 0.0,
+      "target_last_s": 59.994024525,
+      "max_gap_ms": 20.193225,
+      "target_max_gap_ms": 20.19322499999987,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13418193253498730,
+      "source_dat_path": "historical-source:HS-3cd2f3fe2fbf679e",
+      "sha256": "13273b52eb4d241c64add7a609211f699df23b41be85aefdb366b0454907b493",
+      "features": {
+        "rx1": {
+          "L": 141.32582733981567,
+          "Q": 4.000991907680062
+        },
+        "rx2": {
+          "L": 87.34128232711556,
+          "Q": 3.3102133950387826
+        },
+        "joint": {
+          "L": 166.55029173059728,
+          "Q": 6.170386408106579
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 6.416964112077039e-06,
+          "tolerance": 0.0002756267203949392,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.2484157112524485e-05,
+          "tolerance": 0.0008211039821617305,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 4.250943689498854e-06,
+          "tolerance": 0.00013828606461174786,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 4.939159215400224e-06,
+          "tolerance": 0.00041320270975120366,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 1.2381527199067932e-06,
+          "tolerance": 0.00030119807342998683,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 5.338923229736281e-06,
+          "tolerance": 0.0008989970665425062,
+          "passed": true
+        }
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.9946175,
+      "target_first_s": 0.0,
+      "target_last_s": 59.9946175,
+      "max_gap_ms": 10.208825,
+      "target_max_gap_ms": 10.208824999999422,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13418269101801579,
+      "source_dat_path": "historical-source:HS-e36e26a7775f3970",
+      "sha256": "8e72c25b8fb035bc3cb6cb1c7afa39544718d2789c58968b1c944e1b86ce841a",
+      "features": {
+        "rx1": {
+          "L": 144.21684684940985,
+          "Q": 2.5497343888271176
+        },
+        "rx2": {
+          "L": 90.79647570252934,
+          "Q": 0.9032195416710833
+        },
+        "joint": {
+          "L": 170.47873606251258,
+          "Q": 2.133169884046652
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 1.1060746402336008e-05,
+          "tolerance": 0.0002656441065482795,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.2684572967168748e-05,
+          "tolerance": 0.0007901195203885436,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.568955039805587e-06,
+          "tolerance": 0.00013717338151764125,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 9.020926759584214e-06,
+          "tolerance": 0.0004077001940459013,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 6.814465706383999e-06,
+          "tolerance": 0.00029176045791245997,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 9.531339742796519e-06,
+          "tolerance": 0.0008671624818816781,
+          "passed": true
+        }
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.99187355,
+      "target_first_s": 0.0,
+      "target_last_s": 59.99187355,
+      "max_gap_ms": 30.24605,
+      "target_max_gap_ms": 30.246050000002356,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13418343095686450,
+      "source_dat_path": "historical-source:HS-6fddd3e1f92d960c",
+      "sha256": "e0fb0a849f9c5c3d086682815247026f430bbf85df0cb635f34a25672edccadb",
+      "features": {
+        "rx1": {
+          "L": 144.72025120072752,
+          "Q": 4.104793630672122
+        },
+        "rx2": {
+          "L": 90.6476613553157,
+          "Q": 2.15577766586466
+        },
+        "joint": {
+          "L": 171.08620231105226,
+          "Q": 3.737802213420664
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 5.839399392471023e-06,
+          "tolerance": 0.00026698794681578875,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 1.348423336544613e-06,
+          "tolerance": 0.0007955873152241111,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 2.053557892622848e-06,
+          "tolerance": 0.0001387587981298566,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 5.933534337643209e-06,
+          "tolerance": 0.000413503497838974,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 5.411638198893343e-06,
+          "tolerance": 0.00029406280373223126,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 7.4446298730102e-06,
+          "tolerance": 0.0008755196467973292,
+          "passed": true
+        }
+      },
+      "all_packets": 5945,
+      "target_packets": 5945,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5945
+      },
+      "target_byte41_counts": {
+        "0": 5945
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.991695,
+      "target_first_s": 0.0,
+      "target_last_s": 59.991695,
+      "max_gap_ms": 11.4375,
+      "target_max_gap_ms": 11.43750000000665,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "start_relative_ns": 13418406593787704,
+      "source_dat_path": "historical-source:HS-e1137b7052c16d45",
+      "sha256": "f76e3bdf09f28f79f225f6499c7808d1ca46d01fe9446ff5e0c2b8c7ac1ed110",
+      "features": {
+        "rx1": {
+          "L": 144.87575852782834,
+          "Q": 2.758227799103426
+        },
+        "rx2": {
+          "L": 88.56635930193812,
+          "Q": 1.6221202517386137
+        },
+        "joint": {
+          "L": 170.04852232808466,
+          "Q": 2.8607129662682076
+        }
+      },
+      "checks": {
+        "rx1/L": {
+          "absolute_error": 4.411624786371249e-06,
+          "tolerance": 0.00026785177760757506,
+          "passed": true
+        },
+        "rx1/Q": {
+          "absolute_error": 2.834961580155948e-06,
+          "tolerance": 0.0007968645659275353,
+          "passed": true
+        },
+        "rx2/L": {
+          "absolute_error": 1.1716946914930304e-06,
+          "tolerance": 0.00013558618957176805,
+          "passed": true
+        },
+        "rx2/Q": {
+          "absolute_error": 6.189429348602005e-06,
+          "tolerance": 0.0004035871534142643,
+          "passed": true
+        },
+        "joint/L": {
+          "absolute_error": 6.211340917161579e-07,
+          "tolerance": 0.0002936635573860258,
+          "passed": true
+        },
+        "joint/Q": {
+          "absolute_error": 1.55360053519793e-05,
+          "tolerance": 0.0008734993753023446,
+          "passed": true
+        }
+      },
+      "all_packets": 5947,
+      "target_packets": 5947,
+      "other_source_packets": 0,
+      "other_source_indices_zero_based": [],
+      "source_counts": {
+        "00:16:ea:12:34:56": 5947
+      },
+      "target_byte41_counts": {
+        "0": 5947
+      },
+      "target_byte41_transitions": 0,
+      "ftm_span_s": 59.991796425,
+      "target_first_s": 0.0,
+      "target_last_s": 59.991796425,
+      "max_gap_ms": 10.199475,
+      "target_max_gap_ms": 10.199475000000291,
+      "gaps_over_100ms": 0,
+      "gaps_over_200ms": 0
+    }
+  ],
+  "all_passed": true,
+  "total_packets": 445535,
+  "other_packets": 1,
+  "cache_sha256": "835ce6ae62c68db3bbfa27d0070f6e9076a4ae426eeb0ffc76e83258ad820fc2"
+}

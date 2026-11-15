@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-11-10T11:49:10.402606+00:00",
+  "scope": "All 15 June and 60 November kitchen records in the existing fixed membership, no waveform selection.",
+  "packet_envelope": "Float64 magnitude; median over fixed980 carriers per packet for RX1/RX2 and joint sqrt(sum RX powers). Target MAC only; exact source SHA checks.",
+  "time_axis": "Unwrapped FTM time from first packet of each separate recording. Curves share elapsed-time coordinates, not synchronized physical events.",
+  "plots": "R001 examples use every packet with no time smoothing. All-five overview uses 0.1-s bin medians, no interpolation; empty bins are gaps. Level dots use full-packet L, not binned medians.",
+  "centering": "Residual plots subtract each full record own L; original raw amplitude figures are separate.",
+  "axes": "For a channel and figure, all dates and tasks share the same y limits; all time plots use the same time limits. No gain calibration or per-day amplitude rescaling.",
+  "selection_of_examples": "R001 of every task/date/available label, fixed by ID, not visual appearance. All five repetitions separately visible in overview and median dots.",
+  "june_state": "unknown; existing November recorded labels retained",
+  "fixed_excluded_carriers_zero_based": [
+    32,
+    100,
+    166,
+    234,
+    274,
+    342,
+    408,
+    476,
+    519,
+    587,
+    653,
+    721,
+    761,
+    829,
+    895,
+    963
+  ],
+  "source_membership_sha256": "1d199e8c9426a52168707f5d723c48de39a5ac26c760e32a2ac6ec6964358130",
+  "script_sha256": "c1348131e789cd918ad06b90ed783ec5c09de19abf03cbe697ee21997fa8fa55",
+  "parser_sha256": "780df4fc766f7ca33f5916ec7dd7a761f0e11d3d5094bdc8a7e4f7690fb1a5f1",
+  "python": "source-ref/P001328.exe"
+}

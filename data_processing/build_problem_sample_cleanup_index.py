@@ -6,7 +6,7 @@ Reads:
   - quality_report_deep/csi_slice_quality/csi_slice_quality.csv  (final_status / quality_flags)
   - quality_report_deep/Video_review.md                (manual review rules)
   - Person.csv                                         (person roster)
-  - Session分布.csv                                    (session -> person ground truth)
+  - the session-to-person CSV                                    (session -> person ground truth)
 
 Writes (under quality_report_deep/problem_sample_cleanup/):
   - problem_sample_operations.csv      (79 quarantine + 31 holdout rows, full move plan)
@@ -18,7 +18,7 @@ Business rules:
   - quarantine: every sample with final_status != ok in csi_slice_quality.csv (79 = 74 exclude
     + 5 warn). These are moved out of the clean dataset.
   - holdout_no_shower: S28_P09_bend_pick_cross_link_E3_clean_none_R001..R031 (31 samples).
-    Video_review.md mislabels these as S28_P10; Session分布.csv confirms S28 = P09. These are
+    Video_review.md mislabels these as S28_P10; the session-to-person CSV confirms S28 = P09. These are
     moved to a separate holdout directory for no-shower vs shower amplitude/phase comparison,
     NOT deleted. They are also removed from clean_slice_index.
   - unmatched_review_issue: Video_review.md entries that cannot be matched to any slice_index
@@ -58,7 +58,7 @@ CSI_QUALITY_REL = Path("quality_report_deep/csi_slice_quality/csi_slice_quality.
 CSI_OUTLIER_REL = Path("quality_report_deep/csi_slice_quality/csi_outlier_samples.csv")
 VIDEO_REVIEW_REL = Path("quality_report_deep/Video_review.md")
 PERSON_CSV_REL = Path("Person.csv")
-SESSION_PERSON_CSV_REL = Path("Session分布.csv")
+SESSION_PERSON_CSV_REL = Path("Session\u5206\u5e03.csv")
 
 OUTPUT_DIR_REL = Path("quality_report_deep/problem_sample_cleanup")
 OPERATIONS_CSV_REL = OUTPUT_DIR_REL / "problem_sample_operations.csv"
@@ -141,7 +141,7 @@ def write_csv(path: Path, rows: list[dict[str, object]], fields: list[str]) -> N
 
 
 def load_session_person_map(path: Path) -> dict[str, str]:
-    """Session分布.csv -> {session_id: person_id} (strips whitespace; 'None' -> '')."""
+    """the session-to-person CSV -> {session_id: person_id} (strips whitespace; 'None' -> '')."""
     _, rows = read_csv(path)
     mapping: dict[str, str] = {}
     for row in rows:
@@ -411,8 +411,8 @@ def build_cleanup_index(root: Path) -> BuildResult:
                 "sample_id": sid,
                 "operation": OPERATION_HOLDOUT_NO_SHOWER,
                 "reason": (
-                    "S28 bend_pick 未开淋浴 (Video_review.md 人员编号 P10 为误记, "
-                    "Session分布.csv 确认 S28=P09); holdout 用于未开淋浴 vs 开淋浴幅值/相位对比"
+                    "S28 bend_pick with shower off (Video_review.md incorrectly identifies P10; "
+                    "the session table confirms S28=P09); retained for shower-off/on amplitude and phase comparison"
                 ),
                 "final_status": "ok",  # not in outlier list; CSI quality is ok
                 "quality_flags": "ok",
@@ -439,7 +439,7 @@ def build_cleanup_index(root: Path) -> BuildResult:
                 ),
                 "notes": (
                     "Video_review.md placeholder S28_P10_bend_pick_*; person corrected to P09 "
-                    "via Session分布.csv; NOT deleted, moved to holdout for no-shower comparison"
+                    "via the session-to-person CSV; NOT deleted, moved to holdout for no-shower comparison"
                 ),
             }
         )
@@ -616,7 +616,7 @@ def write_report(root: Path, result: BuildResult) -> Path:
         "S06 sit_down quarantine (R008-R011); S00 has 7 matching samples verified in slice_index |"
     )
     lines.append("")
-    lines.append("> Note: S11 is P04 (not P09) per Session分布.csv and is NOT used as a "
+    lines.append("> Note: S11 is P04 (not P09) per the session-to-person CSV and is NOT used as a "
                  "replacement candidate for S28. The S28 replacement points to S00_P09.")
     lines.append("")
     lines.append("## Unmatched Review Issues")

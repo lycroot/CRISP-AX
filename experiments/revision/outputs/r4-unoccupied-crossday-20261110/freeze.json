@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-10T09:06:24.629192+00:00",
+  "purpose": "Feature definitions, cohort, contrasts and thresholds frozen before full extraction; retrospective exploratory analysis.",
+  "python": "source-ref/P001328.exe",
+  "numpy": "2.2.6",
+  "sha256": {
+    "outputs/r4-unoccupied-crossday-20261110/protocol.json": "7f515b04f0e95bf02055c8cb88328eb2d45f956ebfd9fbabab4892cc0b7d3aac",
+    "outputs/r4-unoccupied-crossday-20261110/analysis-membership.json": "07c85d7d7ef40647c50f757fc9528e87e50c9bfe9c099fcbb1b59b2dd78943af",
+    "historical-source:GH-dc35c6bf2fc9283f": "3f592d1a85480a0167bf2f7b65def919ad06fb3a7ce925271a208615cee8b041",
+    "historical-source:GH-53cfac481b83e023": "8ffb68878aa8aa3aee17fa05cc7769142a079d5a14b5e4ce40c3fb2e38239c68",
+    "outputs/r4-unoccupied-crossday-20261110/membership-audit.json": "8c2f7225c4d9d43c9888b28e7f18b9b824f53a408d23cf1e85d5cdd2ee7b1e80",
+    "tools/reviewer_audit/unoccupied_crossday_features.py": "ea599b68fdda4d023e189f540bc6f5ea6eaa26ef58901b77ffc81bdcffbe5520"
+  }
+}

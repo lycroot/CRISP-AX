@@ -1,0 +1,135 @@
+{
+  "results_root": "source-ref/P001395",
+  "matrix": "v2",
+  "expected_runs": 105,
+  "smoke": false,
+  "groups": [
+    {
+      "name": "in_domain_cnn2d",
+      "architecture": "cnn2d",
+      "modality": "csi",
+      "protocol": "in_domain",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "loso_cnn2d",
+      "architecture": "cnn2d",
+      "modality": "csi",
+      "protocol": "loso",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "in_domain_resnet18",
+      "architecture": "resnet18",
+      "modality": "csi",
+      "protocol": "in_domain",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "loso_resnet18",
+      "architecture": "resnet18",
+      "modality": "csi",
+      "protocol": "loso",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "in_domain_bilstm",
+      "architecture": "bilstm",
+      "modality": "csi",
+      "protocol": "in_domain",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "loso_bilstm",
+      "architecture": "bilstm",
+      "modality": "csi",
+      "protocol": "loso",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "in_domain_transformer",
+      "architecture": "transformer",
+      "modality": "csi",
+      "protocol": "in_domain",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "loso_transformer",
+      "architecture": "transformer",
+      "modality": "csi",
+      "protocol": "loso",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "video_in_domain_r3d_18",
+      "architecture": "r3d_18",
+      "modality": "video",
+      "protocol": "in_domain",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "video_loso_r3d_18",
+      "architecture": "r3d_18",
+      "modality": "video",
+      "protocol": "loso",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "video_in_domain_mc3_18",
+      "architecture": "mc3_18",
+      "modality": "video",
+      "protocol": "in_domain",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "video_loso_mc3_18",
+      "architecture": "mc3_18",
+      "modality": "video",
+      "protocol": "loso",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "video_in_domain_r2plus1d_18",
+      "architecture": "r2plus1d_18",
+      "modality": "video",
+      "protocol": "in_domain",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "video_loso_r2plus1d_18",
+      "architecture": "r2plus1d_18",
+      "modality": "video",
+      "protocol": "loso",
+      "ok": true,
+      "errors": []
+    }
+  ],
+  "runtime_consistency": {
+    "complete": true,
+    "signatures": [
+      {
+        "cuda_runtime": "12.8",
+        "cudnn": 91002,
+        "device_name": "NVIDIA GeForce RTX 4090",
+        "numpy": "2.5.0",
+        "python": "3.12.3",
+        "torch": "2.8.0+cu128",
+        "run_count": 105
+      }
+    ]
+  },
+  "complete": true
+}

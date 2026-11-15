@@ -1,0 +1,37 @@
+{
+  "run_id": "in_domain_transformer/seed_2028",
+  "protocol": "in_domain",
+  "modality": "csi",
+  "model": "transformer",
+  "clean_test_n": 1220,
+  "old_all_test": {
+    "accuracy": 0.9533169533169533,
+    "balanced_accuracy": 0.9613883839920715,
+    "macro_f1": 0.9590752074082397,
+    "weighted_f1": 0.9534323200271407
+  },
+  "old_clean_test": {
+    "accuracy": 0.9532786885245902,
+    "balanced_accuracy": 0.961304350378626,
+    "macro_f1": 0.9589911737947944,
+    "weighted_f1": 0.9533941497976548
+  },
+  "retrained_clean_test": {
+    "accuracy": 0.9606557377049181,
+    "balanced_accuracy": 0.9589058462216238,
+    "macro_f1": 0.9581094143020298,
+    "weighted_f1": 0.9605389857167526
+  },
+  "retraining_delta_pp": {
+    "accuracy": 0.7377049180327888,
+    "balanced_accuracy": -0.2398504157002268,
+    "macro_f1": -0.08817594927645889,
+    "weighted_f1": 0.7144835919097758
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 0.7338784387964759,
+    "balanced_accuracy": -0.24825377704477125,
+    "macro_f1": -0.09657931062099223,
+    "weighted_f1": 0.7106665689611824
+  }
+}

@@ -1,0 +1,2998 @@
+[
+  {
+    "environment_id": "E1",
+    "condition": "E1_background",
+    "variants": {
+      "primary": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              150.87908935546875,
+              147.89862060546875,
+              147.6380615234375,
+              150.40945434570312,
+              150.5473175048828
+            ],
+            "median": 150.40945434570312,
+            "q25": 147.89862060546875,
+            "q75": 150.5473175048828,
+            "iqr": 2.6486968994140625,
+            "min": 147.6380615234375,
+            "max": 150.87908935546875
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              199.77734375,
+              199.48056030273438,
+              201.67425537109375,
+              201.21630859375,
+              198.30027770996094
+            ],
+            "median": 199.77734375,
+            "q25": 199.48056030273438,
+            "q75": 201.21630859375,
+            "iqr": 1.735748291015625,
+            "min": 198.30027770996094,
+            "max": 201.67425537109375
+          },
+          "date2_minus_date1": 49.367889404296875,
+          "date2_relative_date1_pct": 32.82233129496571,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              2.277968168258667,
+              1.9209257364273071,
+              1.885985016822815,
+              1.9761816263198853,
+              2.07778000831604
+            ],
+            "median": 1.9761816263198853,
+            "q25": 1.9209257364273071,
+            "q75": 2.07778000831604,
+            "iqr": 0.1568542718887329,
+            "min": 1.885985016822815,
+            "max": 2.277968168258667
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              1.5811896324157715,
+              1.1497864723205566,
+              1.5343154668807983,
+              1.4883800745010376,
+              1.998781681060791
+            ],
+            "median": 1.5343154668807983,
+            "q25": 1.4883800745010376,
+            "q75": 1.5811896324157715,
+            "iqr": 0.09280955791473389,
+            "min": 1.1497864723205566,
+            "max": 1.998781681060791
+          },
+          "date2_minus_date1": -0.4418661594390869,
+          "date2_relative_date1_pct": -22.359592537146778,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        }
+      },
+      "all_source": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              150.87908935546875,
+              147.89862060546875,
+              147.6380615234375,
+              150.40945434570312,
+              150.5473175048828
+            ],
+            "median": 150.40945434570312,
+            "q25": 147.89862060546875,
+            "q75": 150.5473175048828,
+            "iqr": 2.6486968994140625,
+            "min": 147.6380615234375,
+            "max": 150.87908935546875
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              199.77734375,
+              199.48056030273438,
+              201.67425537109375,
+              201.21630859375,
+              198.30027770996094
+            ],
+            "median": 199.77734375,
+            "q25": 199.48056030273438,
+            "q75": 201.21630859375,
+            "iqr": 1.735748291015625,
+            "min": 198.30027770996094,
+            "max": 201.67425537109375
+          },
+          "date2_minus_date1": 49.367889404296875,
+          "date2_relative_date1_pct": 32.82233129496571,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              2.277968168258667,
+              1.9209257364273071,
+              1.885985016822815,
+              1.9761816263198853,
+              2.07778000831604
+            ],
+            "median": 1.9761816263198853,
+            "q25": 1.9209257364273071,
+            "q75": 2.07778000831604,
+            "iqr": 0.1568542718887329,
+            "min": 1.885985016822815,
+            "max": 2.277968168258667
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              1.5811896324157715,
+              1.1497864723205566,
+              1.5343154668807983,
+              1.4883800745010376,
+              1.998781681060791
+            ],
+            "median": 1.5343154668807983,
+            "q25": 1.4883800745010376,
+            "q75": 1.5811896324157715,
+            "iqr": 0.09280955791473389,
+            "min": 1.1497864723205566,
+            "max": 1.998781681060791
+          },
+          "date2_minus_date1": -0.4418661594390869,
+          "date2_relative_date1_pct": -22.359592537146778,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        }
+      },
+      "all996": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              150.12159729003906,
+              147.2344970703125,
+              146.9761962890625,
+              149.73976135253906,
+              149.8515625
+            ],
+            "median": 149.73976135253906,
+            "q25": 147.2344970703125,
+            "q75": 149.8515625,
+            "iqr": 2.6170654296875,
+            "min": 146.9761962890625,
+            "max": 150.12159729003906
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              199.20338439941406,
+              198.9019775390625,
+              201.06402587890625,
+              200.63461303710938,
+              197.719482421875
+            ],
+            "median": 199.20338439941406,
+            "q25": 198.9019775390625,
+            "q75": 200.63461303710938,
+            "iqr": 1.732635498046875,
+            "min": 197.719482421875,
+            "max": 201.06402587890625
+          },
+          "date2_minus_date1": 49.463623046875,
+          "date2_relative_date1_pct": 33.03305855444805,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              2.384634017944336,
+              2.0030460357666016,
+              1.9632188081741333,
+              2.0273540019989014,
+              2.1048593521118164
+            ],
+            "median": 2.0273540019989014,
+            "q25": 2.0030460357666016,
+            "q75": 2.1048593521118164,
+            "iqr": 0.10181331634521484,
+            "min": 1.9632188081741333,
+            "max": 2.384634017944336
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              1.5806353092193604,
+              1.1463817358016968,
+              1.534903645515442,
+              1.4899636507034302,
+              1.9767019748687744
+            ],
+            "median": 1.534903645515442,
+            "q25": 1.4899636507034302,
+            "q75": 1.5806353092193604,
+            "iqr": 0.09067165851593018,
+            "min": 1.1463817358016968,
+            "max": 1.9767019748687744
+          },
+          "date2_minus_date1": -0.4924503564834595,
+          "date2_relative_date1_pct": -24.290299375339497,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        }
+      },
+      "no_technical_warning": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              150.87908935546875,
+              147.89862060546875,
+              147.6380615234375,
+              150.40945434570312,
+              150.5473175048828
+            ],
+            "median": 150.40945434570312,
+            "q25": 147.89862060546875,
+            "q75": 150.5473175048828,
+            "iqr": 2.6486968994140625,
+            "min": 147.6380615234375,
+            "max": 150.87908935546875
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              199.77734375,
+              199.48056030273438,
+              201.67425537109375,
+              201.21630859375,
+              198.30027770996094
+            ],
+            "median": 199.77734375,
+            "q25": 199.48056030273438,
+            "q75": 201.21630859375,
+            "iqr": 1.735748291015625,
+            "min": 198.30027770996094,
+            "max": 201.67425537109375
+          },
+          "date2_minus_date1": 49.367889404296875,
+          "date2_relative_date1_pct": 32.82233129496571,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              2.277968168258667,
+              1.9209257364273071,
+              1.885985016822815,
+              1.9761816263198853,
+              2.07778000831604
+            ],
+            "median": 1.9761816263198853,
+            "q25": 1.9209257364273071,
+            "q75": 2.07778000831604,
+            "iqr": 0.1568542718887329,
+            "min": 1.885985016822815,
+            "max": 2.277968168258667
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              1.5811896324157715,
+              1.1497864723205566,
+              1.5343154668807983,
+              1.4883800745010376,
+              1.998781681060791
+            ],
+            "median": 1.5343154668807983,
+            "q25": 1.4883800745010376,
+            "q75": 1.5811896324157715,
+            "iqr": 0.09280955791473389,
+            "min": 1.1497864723205566,
+            "max": 1.998781681060791
+          },
+          "date2_minus_date1": -0.4418661594390869,
+          "date2_relative_date1_pct": -22.359592537146778,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        }
+      },
+      "no_followup": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              150.87908935546875,
+              147.89862060546875,
+              147.6380615234375,
+              150.40945434570312,
+              150.5473175048828
+            ],
+            "median": 150.40945434570312,
+            "q25": 147.89862060546875,
+            "q75": 150.5473175048828,
+            "iqr": 2.6486968994140625,
+            "min": 147.6380615234375,
+            "max": 150.87908935546875
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              199.77734375,
+              199.48056030273438,
+              201.67425537109375,
+              201.21630859375,
+              198.30027770996094
+            ],
+            "median": 199.77734375,
+            "q25": 199.48056030273438,
+            "q75": 201.21630859375,
+            "iqr": 1.735748291015625,
+            "min": 198.30027770996094,
+            "max": 201.67425537109375
+          },
+          "date2_minus_date1": 49.367889404296875,
+          "date2_relative_date1_pct": 32.82233129496571,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              2.277968168258667,
+              1.9209257364273071,
+              1.885985016822815,
+              1.9761816263198853,
+              2.07778000831604
+            ],
+            "median": 1.9761816263198853,
+            "q25": 1.9209257364273071,
+            "q75": 2.07778000831604,
+            "iqr": 0.1568542718887329,
+            "min": 1.885985016822815,
+            "max": 2.277968168258667
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              1.5811896324157715,
+              1.1497864723205566,
+              1.5343154668807983,
+              1.4883800745010376,
+              1.998781681060791
+            ],
+            "median": 1.5343154668807983,
+            "q25": 1.4883800745010376,
+            "q75": 1.5811896324157715,
+            "iqr": 0.09280955791473389,
+            "min": 1.1497864723205566,
+            "max": 1.998781681060791
+          },
+          "date2_minus_date1": -0.4418661594390869,
+          "date2_relative_date1_pct": -22.359592537146778,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        }
+      },
+      "rx1": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              148.46884155273438,
+              145.22308349609375,
+              144.92239379882812,
+              147.91551208496094,
+              148.01177978515625
+            ],
+            "median": 147.91551208496094,
+            "q25": 145.22308349609375,
+            "q75": 148.01177978515625,
+            "iqr": 2.7886962890625,
+            "min": 144.92239379882812,
+            "max": 148.46884155273438
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              131.27545166015625,
+              129.2110595703125,
+              131.55226135253906,
+              132.9285430908203,
+              128.033203125
+            ],
+            "median": 131.27545166015625,
+            "q25": 129.2110595703125,
+            "q75": 131.55226135253906,
+            "iqr": 2.3412017822265625,
+            "min": 128.033203125,
+            "max": 132.9285430908203
+          },
+          "date2_minus_date1": -16.640060424804688,
+          "date2_relative_date1_pct": -11.24970612632354,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              2.1984267234802246,
+              1.7773056030273438,
+              1.7879608869552612,
+              1.903947353363037,
+              1.9745980501174927
+            ],
+            "median": 1.903947353363037,
+            "q25": 1.7879608869552612,
+            "q75": 1.9745980501174927,
+            "iqr": 0.18663716316223145,
+            "min": 1.7773056030273438,
+            "max": 2.1984267234802246
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.89154052734375,
+              2.568777084350586,
+              2.709541082382202,
+              2.859257936477661,
+              3.2558109760284424
+            ],
+            "median": 2.859257936477661,
+            "q25": 2.709541082382202,
+            "q75": 2.89154052734375,
+            "iqr": 0.18199944496154785,
+            "min": 2.568777084350586,
+            "max": 3.2558109760284424
+          },
+          "date2_minus_date1": 0.955310583114624,
+          "date2_relative_date1_pct": 50.17526253691896,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        }
+      },
+      "rx2": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              30.805843353271484,
+              31.859050750732422,
+              31.78049659729004,
+              30.886890411376953,
+              32.0
+            ],
+            "median": 31.78049659729004,
+            "q25": 30.886890411376953,
+            "q75": 31.859050750732422,
+            "iqr": 0.9721603393554688,
+            "min": 30.805843353271484,
+            "max": 32.0
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              151.6063995361328,
+              151.7374267578125,
+              151.81320190429688,
+              151.75308227539062,
+              151.58660888671875
+            ],
+            "median": 151.7374267578125,
+            "q25": 151.6063995361328,
+            "q75": 151.75308227539062,
+            "iqr": 0.1466827392578125,
+            "min": 151.58660888671875,
+            "max": 151.81320190429688
+          },
+          "date2_minus_date1": 119.95693016052246,
+          "date2_relative_date1_pct": 377.4545491864697,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              0.5812247395515442,
+              0.6011581420898438,
+              0.6256387233734131,
+              0.5961076021194458,
+              0.5592722296714783
+            ],
+            "median": 0.5961076021194458,
+            "q25": 0.5812247395515442,
+            "q75": 0.6011581420898438,
+            "iqr": 0.01993340253829956,
+            "min": 0.5592722296714783,
+            "max": 0.6256387233734131
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              1.3388780355453491,
+              1.267865538597107,
+              1.301437497138977,
+              1.276122808456421,
+              1.280036449432373
+            ],
+            "median": 1.280036449432373,
+            "q25": 1.276122808456421,
+            "q75": 1.301437497138977,
+            "iqr": 0.025314688682556152,
+            "min": 1.267865538597107,
+            "max": 1.3388780355453491
+          },
+          "date2_minus_date1": 0.6839288473129272,
+          "date2_relative_date1_pct": 114.73244845078895,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S32_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R001",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R002",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R003",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R004",
+            "S33_NONE_background_idle_face_rx_E1_clean_none_R005"
+          ]
+        }
+      }
+    },
+    "interpretation": "Raw same-background drift; not a condition effect, calibration or equivalence test."
+  },
+  {
+    "environment_id": "E2",
+    "condition": "E2_background",
+    "variants": {
+      "primary": {
+        "L": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              169.10720825195312,
+              171.37094116210938,
+              173.6202392578125,
+              171.56114196777344,
+              171.66680908203125
+            ],
+            "median": 171.56114196777344,
+            "q25": 171.37094116210938,
+            "q75": 171.66680908203125,
+            "iqr": 0.295867919921875,
+            "min": 169.10720825195312,
+            "max": 173.6202392578125
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              169.85287475585938,
+              162.77587890625,
+              161.65780639648438,
+              163.59017944335938,
+              161.20327758789062
+            ],
+            "median": 162.77587890625,
+            "q25": 161.65780639648438,
+            "q75": 163.59017944335938,
+            "iqr": 1.932373046875,
+            "min": 161.20327758789062,
+            "max": 169.85287475585938
+          },
+          "date2_minus_date1": -8.785263061523438,
+          "date2_relative_date1_pct": -5.120776745105653,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.684182643890381,
+              2.858330488204956,
+              4.485896587371826,
+              3.813595771789551,
+              4.764427185058594
+            ],
+            "median": 3.813595771789551,
+            "q25": 3.684182643890381,
+            "q75": 4.485896587371826,
+            "iqr": 0.8017139434814453,
+            "min": 2.858330488204956,
+            "max": 4.764427185058594
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              5.504708766937256,
+              2.1514055728912354,
+              2.9533004760742188,
+              2.5143864154815674,
+              2.2199862003326416
+            ],
+            "median": 2.5143864154815674,
+            "q25": 2.2199862003326416,
+            "q75": 2.9533004760742188,
+            "iqr": 0.7333142757415771,
+            "min": 2.1514055728912354,
+            "max": 5.504708766937256
+          },
+          "date2_minus_date1": -1.2992093563079834,
+          "date2_relative_date1_pct": -34.06783083615394,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        }
+      },
+      "all_source": {
+        "L": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              169.10720825195312,
+              171.37094116210938,
+              173.6202392578125,
+              171.56114196777344,
+              171.66680908203125
+            ],
+            "median": 171.56114196777344,
+            "q25": 171.37094116210938,
+            "q75": 171.66680908203125,
+            "iqr": 0.295867919921875,
+            "min": 169.10720825195312,
+            "max": 173.6202392578125
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              169.85287475585938,
+              162.77587890625,
+              161.65780639648438,
+              163.59017944335938,
+              161.20327758789062
+            ],
+            "median": 162.77587890625,
+            "q25": 161.65780639648438,
+            "q75": 163.59017944335938,
+            "iqr": 1.932373046875,
+            "min": 161.20327758789062,
+            "max": 169.85287475585938
+          },
+          "date2_minus_date1": -8.785263061523438,
+          "date2_relative_date1_pct": -5.120776745105653,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.684182643890381,
+              2.858330488204956,
+              4.485896587371826,
+              3.813595771789551,
+              4.764427185058594
+            ],
+            "median": 3.813595771789551,
+            "q25": 3.684182643890381,
+            "q75": 4.485896587371826,
+            "iqr": 0.8017139434814453,
+            "min": 2.858330488204956,
+            "max": 4.764427185058594
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              5.504708766937256,
+              2.1514055728912354,
+              2.9533004760742188,
+              2.5143864154815674,
+              2.2199862003326416
+            ],
+            "median": 2.5143864154815674,
+            "q25": 2.2199862003326416,
+            "q75": 2.9533004760742188,
+            "iqr": 0.7333142757415771,
+            "min": 2.1514055728912354,
+            "max": 5.504708766937256
+          },
+          "date2_minus_date1": -1.2992093563079834,
+          "date2_relative_date1_pct": -34.06783083615394,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        }
+      },
+      "all996": {
+        "L": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              168.41465759277344,
+              170.6355743408203,
+              173.00289916992188,
+              170.80691528320312,
+              171.00289916992188
+            ],
+            "median": 170.80691528320312,
+            "q25": 170.6355743408203,
+            "q75": 171.00289916992188,
+            "iqr": 0.3673248291015625,
+            "min": 168.41465759277344,
+            "max": 173.00289916992188
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              169.33546447753906,
+              162.30142211914062,
+              161.18002319335938,
+              163.11575317382812,
+              160.6891326904297
+            ],
+            "median": 162.30142211914062,
+            "q25": 161.18002319335938,
+            "q75": 163.11575317382812,
+            "iqr": 1.93572998046875,
+            "min": 160.6891326904297,
+            "max": 169.33546447753906
+          },
+          "date2_minus_date1": -8.5054931640625,
+          "date2_relative_date1_pct": -4.979595322566496,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.7117371559143066,
+              2.8404810428619385,
+              4.470875263214111,
+              3.837643623352051,
+              4.796867847442627
+            ],
+            "median": 3.837643623352051,
+            "q25": 3.7117371559143066,
+            "q75": 4.470875263214111,
+            "iqr": 0.7591381072998047,
+            "min": 2.8404810428619385,
+            "max": 4.796867847442627
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              5.508011817932129,
+              2.1563713550567627,
+              2.986917734146118,
+              2.5665884017944336,
+              2.2453010082244873
+            ],
+            "median": 2.5665884017944336,
+            "q25": 2.2453010082244873,
+            "q75": 2.986917734146118,
+            "iqr": 0.7416167259216309,
+            "min": 2.1563713550567627,
+            "max": 5.508011817932129
+          },
+          "date2_minus_date1": -1.2710552215576172,
+          "date2_relative_date1_pct": -33.120720585498084,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        }
+      },
+      "no_technical_warning": {
+        "L": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              169.10720825195312,
+              171.37094116210938,
+              173.6202392578125,
+              171.56114196777344,
+              171.66680908203125
+            ],
+            "median": 171.56114196777344,
+            "q25": 171.37094116210938,
+            "q75": 171.66680908203125,
+            "iqr": 0.295867919921875,
+            "min": 169.10720825195312,
+            "max": 173.6202392578125
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              169.85287475585938,
+              162.77587890625,
+              161.65780639648438,
+              163.59017944335938,
+              161.20327758789062
+            ],
+            "median": 162.77587890625,
+            "q25": 161.65780639648438,
+            "q75": 163.59017944335938,
+            "iqr": 1.932373046875,
+            "min": 161.20327758789062,
+            "max": 169.85287475585938
+          },
+          "date2_minus_date1": -8.785263061523438,
+          "date2_relative_date1_pct": -5.120776745105653,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.684182643890381,
+              2.858330488204956,
+              4.485896587371826,
+              3.813595771789551,
+              4.764427185058594
+            ],
+            "median": 3.813595771789551,
+            "q25": 3.684182643890381,
+            "q75": 4.485896587371826,
+            "iqr": 0.8017139434814453,
+            "min": 2.858330488204956,
+            "max": 4.764427185058594
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              5.504708766937256,
+              2.1514055728912354,
+              2.9533004760742188,
+              2.5143864154815674,
+              2.2199862003326416
+            ],
+            "median": 2.5143864154815674,
+            "q25": 2.2199862003326416,
+            "q75": 2.9533004760742188,
+            "iqr": 0.7333142757415771,
+            "min": 2.1514055728912354,
+            "max": 5.504708766937256
+          },
+          "date2_minus_date1": -1.2992093563079834,
+          "date2_relative_date1_pct": -34.06783083615394,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        }
+      },
+      "no_followup": {
+        "L": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              169.10720825195312,
+              171.37094116210938,
+              173.6202392578125,
+              171.56114196777344,
+              171.66680908203125
+            ],
+            "median": 171.56114196777344,
+            "q25": 171.37094116210938,
+            "q75": 171.66680908203125,
+            "iqr": 0.295867919921875,
+            "min": 169.10720825195312,
+            "max": 173.6202392578125
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              169.85287475585938,
+              162.77587890625,
+              161.65780639648438,
+              163.59017944335938,
+              161.20327758789062
+            ],
+            "median": 162.77587890625,
+            "q25": 161.65780639648438,
+            "q75": 163.59017944335938,
+            "iqr": 1.932373046875,
+            "min": 161.20327758789062,
+            "max": 169.85287475585938
+          },
+          "date2_minus_date1": -8.785263061523438,
+          "date2_relative_date1_pct": -5.120776745105653,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.684182643890381,
+              2.858330488204956,
+              4.485896587371826,
+              3.813595771789551,
+              4.764427185058594
+            ],
+            "median": 3.813595771789551,
+            "q25": 3.684182643890381,
+            "q75": 4.485896587371826,
+            "iqr": 0.8017139434814453,
+            "min": 2.858330488204956,
+            "max": 4.764427185058594
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              5.504708766937256,
+              2.1514055728912354,
+              2.9533004760742188,
+              2.5143864154815674,
+              2.2199862003326416
+            ],
+            "median": 2.5143864154815674,
+            "q25": 2.2199862003326416,
+            "q75": 2.9533004760742188,
+            "iqr": 0.7333142757415771,
+            "min": 2.1514055728912354,
+            "max": 5.504708766937256
+          },
+          "date2_minus_date1": -1.2992093563079834,
+          "date2_relative_date1_pct": -34.06783083615394,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        }
+      },
+      "rx1": {
+        "L": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              144.9827117919922,
+              147.67193603515625,
+              148.60853576660156,
+              148.18142700195312,
+              145.69659423828125
+            ],
+            "median": 147.67193603515625,
+            "q25": 145.69659423828125,
+            "q75": 148.18142700195312,
+            "iqr": 2.484832763671875,
+            "min": 144.9827117919922,
+            "max": 148.60853576660156
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              151.43646240234375,
+              147.2650604248047,
+              146.36427307128906,
+              147.6042022705078,
+              145.4132080078125
+            ],
+            "median": 147.2650604248047,
+            "q25": 146.36427307128906,
+            "q75": 147.6042022705078,
+            "iqr": 1.23992919921875,
+            "min": 145.4132080078125,
+            "max": 151.43646240234375
+          },
+          "date2_minus_date1": -0.4068756103515625,
+          "date2_relative_date1_pct": -0.27552669875926705,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              4.013715744018555,
+              3.887300491333008,
+              4.029959201812744,
+              4.6005706787109375,
+              4.174291610717773
+            ],
+            "median": 4.029959201812744,
+            "q25": 4.013715744018555,
+            "q75": 4.174291610717773,
+            "iqr": 0.16057586669921875,
+            "min": 3.887300491333008,
+            "max": 4.6005706787109375
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              5.190117835998535,
+              2.2941434383392334,
+              3.130232334136963,
+              2.6756069660186768,
+              2.5075883865356445
+            ],
+            "median": 2.6756069660186768,
+            "q25": 2.5075883865356445,
+            "q75": 3.130232334136963,
+            "iqr": 0.6226439476013184,
+            "min": 2.2941434383392334,
+            "max": 5.190117835998535
+          },
+          "date2_minus_date1": -1.3543522357940674,
+          "date2_relative_date1_pct": -33.60709545607451,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        }
+      },
+      "rx2": {
+        "L": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              83.7645492553711,
+              83.4505844116211,
+              86.03778076171875,
+              84.11896514892578,
+              84.85281372070312
+            ],
+            "median": 84.11896514892578,
+            "q25": 83.7645492553711,
+            "q75": 84.85281372070312,
+            "iqr": 1.0882644653320312,
+            "min": 83.4505844116211,
+            "max": 86.03778076171875
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              76.22663879394531,
+              69.7782211303711,
+              69.0977554321289,
+              71.06685638427734,
+              69.9302978515625
+            ],
+            "median": 69.9302978515625,
+            "q25": 69.7782211303711,
+            "q75": 71.06685638427734,
+            "iqr": 1.28863525390625,
+            "min": 69.0977554321289,
+            "max": 76.22663879394531
+          },
+          "date2_minus_date1": -14.188667297363281,
+          "date2_relative_date1_pct": -16.867382132249727,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-08",
+          "date2": "2026-11-09",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              1.5271327495574951,
+              1.2814165353775024,
+              2.365495204925537,
+              2.1969902515411377,
+              2.461392879486084
+            ],
+            "median": 2.1969902515411377,
+            "q25": 1.5271327495574951,
+            "q75": 2.365495204925537,
+            "iqr": 0.838362455368042,
+            "min": 1.2814165353775024,
+            "max": 2.461392879486084
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              3.4436469078063965,
+              1.627600073814392,
+              1.6166280508041382,
+              1.6399972438812256,
+              1.716360092163086
+            ],
+            "median": 1.6399972438812256,
+            "q25": 1.627600073814392,
+            "q75": 1.716360092163086,
+            "iqr": 0.08876001834869385,
+            "min": 1.6166280508041382,
+            "max": 3.4436469078063965
+          },
+          "date2_minus_date1": -0.5569930076599121,
+          "date2_relative_date1_pct": -25.35254798100239,
+          "date1_sample_ids": [
+            "S33_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S33_NONE_background_idle_side_link_E2_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S34_NONE_background_idle_side_link_E2_clean_none_R001",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R002",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R003",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R004",
+            "S34_NONE_background_idle_side_link_E2_clean_none_R005"
+          ]
+        }
+      }
+    },
+    "interpretation": "Raw same-background drift; not a condition effect, calibration or equivalence test."
+  },
+  {
+    "environment_id": "E3",
+    "condition": "E3_background",
+    "variants": {
+      "primary": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              169.36941528320312,
+              173.89651489257812,
+              177.5161895751953,
+              177.33583068847656,
+              174.74407958984375
+            ],
+            "median": 174.74407958984375,
+            "q25": 173.89651489257812,
+            "q75": 177.33583068847656,
+            "iqr": 3.4393157958984375,
+            "min": 169.36941528320312,
+            "max": 177.5161895751953
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              203.0430908203125,
+              204.4027862548828,
+              202.78314208984375,
+              203.76026916503906,
+              207.80819702148438
+            ],
+            "median": 203.76026916503906,
+            "q25": 203.0430908203125,
+            "q75": 204.4027862548828,
+            "iqr": 1.3596954345703125,
+            "min": 202.78314208984375,
+            "max": 207.80819702148438
+          },
+          "date2_minus_date1": 29.016189575195312,
+          "date2_relative_date1_pct": 16.604962893908397,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              1.3825172185897827,
+              6.683418273925781,
+              3.2249763011932373,
+              1.5197011232376099,
+              1.43626868724823
+            ],
+            "median": 1.5197011232376099,
+            "q25": 1.43626868724823,
+            "q75": 3.2249763011932373,
+            "iqr": 1.7887076139450073,
+            "min": 1.3825172185897827,
+            "max": 6.683418273925781
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.446937084197998,
+              7.771885871887207,
+              1.6278150081634521,
+              1.818128228187561,
+              3.398695707321167
+            ],
+            "median": 2.446937084197998,
+            "q25": 1.818128228187561,
+            "q75": 3.398695707321167,
+            "iqr": 1.580567479133606,
+            "min": 1.6278150081634521,
+            "max": 7.771885871887207
+          },
+          "date2_minus_date1": 0.9272359609603882,
+          "date2_relative_date1_pct": 61.01436307324569,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        }
+      },
+      "all_source": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              169.36941528320312,
+              173.89651489257812,
+              177.5161895751953,
+              177.33583068847656,
+              174.74407958984375
+            ],
+            "median": 174.74407958984375,
+            "q25": 173.89651489257812,
+            "q75": 177.33583068847656,
+            "iqr": 3.4393157958984375,
+            "min": 169.36941528320312,
+            "max": 177.5161895751953
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              203.0430908203125,
+              204.4027862548828,
+              202.78314208984375,
+              203.76026916503906,
+              207.80819702148438
+            ],
+            "median": 203.76026916503906,
+            "q25": 203.0430908203125,
+            "q75": 204.4027862548828,
+            "iqr": 1.3596954345703125,
+            "min": 202.78314208984375,
+            "max": 207.80819702148438
+          },
+          "date2_minus_date1": 29.016189575195312,
+          "date2_relative_date1_pct": 16.604962893908397,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              1.3825172185897827,
+              6.683418273925781,
+              3.2249763011932373,
+              1.5197011232376099,
+              1.43626868724823
+            ],
+            "median": 1.5197011232376099,
+            "q25": 1.43626868724823,
+            "q75": 3.2249763011932373,
+            "iqr": 1.7887076139450073,
+            "min": 1.3825172185897827,
+            "max": 6.683418273925781
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.446937084197998,
+              7.771885871887207,
+              1.6278150081634521,
+              1.818128228187561,
+              3.398695707321167
+            ],
+            "median": 2.446937084197998,
+            "q25": 1.818128228187561,
+            "q75": 3.398695707321167,
+            "iqr": 1.580567479133606,
+            "min": 1.6278150081634521,
+            "max": 7.771885871887207
+          },
+          "date2_minus_date1": 0.9272359609603882,
+          "date2_relative_date1_pct": 61.01436307324569,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        }
+      },
+      "all996": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              168.702392578125,
+              173.29165649414062,
+              176.79931640625,
+              176.63238525390625,
+              174.05889892578125
+            ],
+            "median": 174.05889892578125,
+            "q25": 173.29165649414062,
+            "q75": 176.63238525390625,
+            "iqr": 3.340728759765625,
+            "min": 168.702392578125,
+            "max": 176.79931640625
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              202.48826599121094,
+              203.7811279296875,
+              202.21707153320312,
+              203.1883087158203,
+              207.2052001953125
+            ],
+            "median": 203.1883087158203,
+            "q25": 202.48826599121094,
+            "q75": 203.7811279296875,
+            "iqr": 1.2928619384765625,
+            "min": 202.21707153320312,
+            "max": 207.2052001953125
+          },
+          "date2_minus_date1": 29.129409790039062,
+          "date2_relative_date1_pct": 16.73537519185379,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              1.4145057201385498,
+              6.649303436279297,
+              3.231717824935913,
+              1.5385006666183472,
+              1.4350018501281738
+            ],
+            "median": 1.5385006666183472,
+            "q25": 1.4350018501281738,
+            "q75": 3.231717824935913,
+            "iqr": 1.7967159748077393,
+            "min": 1.4145057201385498,
+            "max": 6.649303436279297
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.450058937072754,
+              7.730396270751953,
+              1.6551318168640137,
+              1.831520915031433,
+              3.502760171890259
+            ],
+            "median": 2.450058937072754,
+            "q25": 1.831520915031433,
+            "q75": 3.502760171890259,
+            "iqr": 1.6712392568588257,
+            "min": 1.6551318168640137,
+            "max": 7.730396270751953
+          },
+          "date2_minus_date1": 0.9115582704544067,
+          "date2_relative_date1_pct": 59.249780661975834,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        }
+      },
+      "no_technical_warning": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              169.36941528320312,
+              173.89651489257812,
+              177.5161895751953,
+              177.33583068847656,
+              174.74407958984375
+            ],
+            "median": 174.74407958984375,
+            "q25": 173.89651489257812,
+            "q75": 177.33583068847656,
+            "iqr": 3.4393157958984375,
+            "min": 169.36941528320312,
+            "max": 177.5161895751953
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              203.0430908203125,
+              204.4027862548828,
+              202.78314208984375,
+              203.76026916503906,
+              207.80819702148438
+            ],
+            "median": 203.76026916503906,
+            "q25": 203.0430908203125,
+            "q75": 204.4027862548828,
+            "iqr": 1.3596954345703125,
+            "min": 202.78314208984375,
+            "max": 207.80819702148438
+          },
+          "date2_minus_date1": 29.016189575195312,
+          "date2_relative_date1_pct": 16.604962893908397,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              1.3825172185897827,
+              6.683418273925781,
+              3.2249763011932373,
+              1.5197011232376099,
+              1.43626868724823
+            ],
+            "median": 1.5197011232376099,
+            "q25": 1.43626868724823,
+            "q75": 3.2249763011932373,
+            "iqr": 1.7887076139450073,
+            "min": 1.3825172185897827,
+            "max": 6.683418273925781
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.446937084197998,
+              7.771885871887207,
+              1.6278150081634521,
+              1.818128228187561,
+              3.398695707321167
+            ],
+            "median": 2.446937084197998,
+            "q25": 1.818128228187561,
+            "q75": 3.398695707321167,
+            "iqr": 1.580567479133606,
+            "min": 1.6278150081634521,
+            "max": 7.771885871887207
+          },
+          "date2_minus_date1": 0.9272359609603882,
+          "date2_relative_date1_pct": 61.01436307324569,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        }
+      },
+      "no_followup": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              169.36941528320312,
+              173.89651489257812,
+              177.5161895751953,
+              177.33583068847656,
+              174.74407958984375
+            ],
+            "median": 174.74407958984375,
+            "q25": 173.89651489257812,
+            "q75": 177.33583068847656,
+            "iqr": 3.4393157958984375,
+            "min": 169.36941528320312,
+            "max": 177.5161895751953
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              203.0430908203125,
+              204.4027862548828,
+              202.78314208984375,
+              203.76026916503906,
+              207.80819702148438
+            ],
+            "median": 203.76026916503906,
+            "q25": 203.0430908203125,
+            "q75": 204.4027862548828,
+            "iqr": 1.3596954345703125,
+            "min": 202.78314208984375,
+            "max": 207.80819702148438
+          },
+          "date2_minus_date1": 29.016189575195312,
+          "date2_relative_date1_pct": 16.604962893908397,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              1.3825172185897827,
+              6.683418273925781,
+              3.2249763011932373,
+              1.5197011232376099,
+              1.43626868724823
+            ],
+            "median": 1.5197011232376099,
+            "q25": 1.43626868724823,
+            "q75": 3.2249763011932373,
+            "iqr": 1.7887076139450073,
+            "min": 1.3825172185897827,
+            "max": 6.683418273925781
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.446937084197998,
+              7.771885871887207,
+              1.6278150081634521,
+              1.818128228187561,
+              3.398695707321167
+            ],
+            "median": 2.446937084197998,
+            "q25": 1.818128228187561,
+            "q75": 3.398695707321167,
+            "iqr": 1.580567479133606,
+            "min": 1.6278150081634521,
+            "max": 7.771885871887207
+          },
+          "date2_minus_date1": 0.9272359609603882,
+          "date2_relative_date1_pct": 61.01436307324569,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        }
+      },
+      "rx1": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              138.1240234375,
+              142.06512451171875,
+              142.62887573242188,
+              142.85305786132812,
+              142.00352478027344
+            ],
+            "median": 142.06512451171875,
+            "q25": 142.00352478027344,
+            "q75": 142.62887573242188,
+            "iqr": 0.6253509521484375,
+            "min": 138.1240234375,
+            "max": 142.85305786132812
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              134.55850219726562,
+              140.57467651367188,
+              155.7080535888672,
+              151.23904418945312,
+              138.59022521972656
+            ],
+            "median": 140.57467651367188,
+            "q25": 138.59022521972656,
+            "q75": 151.23904418945312,
+            "iqr": 12.648818969726562,
+            "min": 134.55850219726562,
+            "max": 155.7080535888672
+          },
+          "date2_minus_date1": -1.490447998046875,
+          "date2_relative_date1_pct": -1.049130110693656,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              2.577469825744629,
+              5.260225772857666,
+              3.9796688556671143,
+              2.678887367248535,
+              2.5991196632385254
+            ],
+            "median": 2.678887367248535,
+            "q25": 2.5991196632385254,
+            "q75": 3.9796688556671143,
+            "iqr": 1.3805491924285889,
+            "min": 2.577469825744629,
+            "max": 5.260225772857666
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              4.959977626800537,
+              9.226943016052246,
+              2.179717779159546,
+              8.072089195251465,
+              9.877389907836914
+            ],
+            "median": 8.072089195251465,
+            "q25": 4.959977626800537,
+            "q75": 9.226943016052246,
+            "iqr": 4.266965389251709,
+            "min": 2.179717779159546,
+            "max": 9.877389907836914
+          },
+          "date2_minus_date1": 5.39320182800293,
+          "date2_relative_date1_pct": 201.32245550667724,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        }
+      },
+      "rx2": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              100.22723388671875,
+              104.7305908203125,
+              108.45275115966797,
+              108.50345611572266,
+              104.50357055664062
+            ],
+            "median": 104.7305908203125,
+            "q25": 104.50357055664062,
+            "q75": 108.45275115966797,
+            "iqr": 3.9491806030273438,
+            "min": 100.22723388671875,
+            "max": 108.50345611572266
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              151.64266967773438,
+              151.35055541992188,
+              130.03268432617188,
+              137.25973510742188,
+              150.9710235595703
+            ],
+            "median": 150.9710235595703,
+            "q25": 137.25973510742188,
+            "q75": 151.35055541992188,
+            "iqr": 14.0908203125,
+            "min": 130.03268432617188,
+            "max": 151.64266967773438
+          },
+          "date2_minus_date1": 46.24043273925781,
+          "date2_relative_date1_pct": 44.151792114486454,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              0.8827596306800842,
+              4.30402135848999,
+              1.4453065395355225,
+              0.9638506174087524,
+              0.9124066233634949
+            ],
+            "median": 0.9638506174087524,
+            "q25": 0.9124066233634949,
+            "q75": 1.4453065395355225,
+            "iqr": 0.5328999161720276,
+            "min": 0.8827596306800842,
+            "max": 4.30402135848999
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              3.5070130825042725,
+              9.31591796875,
+              2.1307170391082764,
+              7.799508571624756,
+              11.609846115112305
+            ],
+            "median": 7.799508571624756,
+            "q25": 3.5070130825042725,
+            "q75": 9.31591796875,
+            "iqr": 5.8089048862457275,
+            "min": 2.1307170391082764,
+            "max": 11.609846115112305
+          },
+          "date2_minus_date1": 6.835657954216003,
+          "date2_relative_date1_pct": 709.2030477288286,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E3_clean_none_R005"
+          ]
+        }
+      }
+    },
+    "interpretation": "Raw same-background drift; not a condition effect, calibration or equivalence test."
+  },
+  {
+    "environment_id": "E4",
+    "condition": "E4_background",
+    "variants": {
+      "primary": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              138.65965270996094,
+              141.5811767578125,
+              137.52362060546875,
+              140.85809326171875,
+              141.385986328125
+            ],
+            "median": 140.85809326171875,
+            "q25": 138.65965270996094,
+            "q75": 141.385986328125,
+            "iqr": 2.7263336181640625,
+            "min": 137.52362060546875,
+            "max": 141.5811767578125
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              162.7197265625,
+              162.6053466796875,
+              159.5281219482422,
+              162.37379455566406,
+              161.51315307617188
+            ],
+            "median": 162.37379455566406,
+            "q25": 161.51315307617188,
+            "q75": 162.6053466796875,
+            "iqr": 1.092193603515625,
+            "min": 159.5281219482422,
+            "max": 162.7197265625
+          },
+          "date2_minus_date1": 21.515701293945312,
+          "date2_relative_date1_pct": 15.274735583683123,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.283071279525757,
+              2.5592360496520996,
+              2.8293280601501465,
+              4.705291271209717,
+              4.643757343292236
+            ],
+            "median": 3.283071279525757,
+            "q25": 2.8293280601501465,
+            "q75": 4.643757343292236,
+            "iqr": 1.8144292831420898,
+            "min": 2.5592360496520996,
+            "max": 4.705291271209717
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.3310635089874268,
+              2.285705089569092,
+              2.475645065307617,
+              2.269428014755249,
+              2.2441585063934326
+            ],
+            "median": 2.285705089569092,
+            "q25": 2.269428014755249,
+            "q75": 2.3310635089874268,
+            "iqr": 0.061635494232177734,
+            "min": 2.2441585063934326,
+            "max": 2.475645065307617
+          },
+          "date2_minus_date1": -0.997366189956665,
+          "date2_relative_date1_pct": -30.379059881414932,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        }
+      },
+      "all_source": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              138.65965270996094,
+              141.5811767578125,
+              137.52362060546875,
+              140.85809326171875,
+              141.385986328125
+            ],
+            "median": 140.85809326171875,
+            "q25": 138.65965270996094,
+            "q75": 141.385986328125,
+            "iqr": 2.7263336181640625,
+            "min": 137.52362060546875,
+            "max": 141.5811767578125
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              162.7197265625,
+              162.6053466796875,
+              159.5281219482422,
+              162.37379455566406,
+              161.51315307617188
+            ],
+            "median": 162.37379455566406,
+            "q25": 161.51315307617188,
+            "q75": 162.6053466796875,
+            "iqr": 1.092193603515625,
+            "min": 159.5281219482422,
+            "max": 162.7197265625
+          },
+          "date2_minus_date1": 21.515701293945312,
+          "date2_relative_date1_pct": 15.274735583683123,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.283071279525757,
+              2.5592360496520996,
+              2.8293280601501465,
+              4.705291271209717,
+              4.643757343292236
+            ],
+            "median": 3.283071279525757,
+            "q25": 2.8293280601501465,
+            "q75": 4.643757343292236,
+            "iqr": 1.8144292831420898,
+            "min": 2.5592360496520996,
+            "max": 4.705291271209717
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.3310635089874268,
+              2.285705089569092,
+              2.475645065307617,
+              2.269428014755249,
+              2.2441585063934326
+            ],
+            "median": 2.285705089569092,
+            "q25": 2.269428014755249,
+            "q75": 2.3310635089874268,
+            "iqr": 0.061635494232177734,
+            "min": 2.2441585063934326,
+            "max": 2.475645065307617
+          },
+          "date2_minus_date1": -0.997366189956665,
+          "date2_relative_date1_pct": -30.379059881414932,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        }
+      },
+      "all996": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              138.03968811035156,
+              140.983154296875,
+              136.9443359375,
+              140.30322265625,
+              140.82080078125
+            ],
+            "median": 140.30322265625,
+            "q25": 138.03968811035156,
+            "q75": 140.82080078125,
+            "iqr": 2.7811126708984375,
+            "min": 136.9443359375,
+            "max": 140.983154296875
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              161.72579956054688,
+              161.57815551757812,
+              158.48342895507812,
+              161.44580078125,
+              160.516357421875
+            ],
+            "median": 161.44580078125,
+            "q25": 160.516357421875,
+            "q75": 161.57815551757812,
+            "iqr": 1.061798095703125,
+            "min": 158.48342895507812,
+            "max": 161.72579956054688
+          },
+          "date2_minus_date1": 21.142578125,
+          "date2_relative_date1_pct": 15.069203489930082,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.3541064262390137,
+              2.5938713550567627,
+              2.8634543418884277,
+              4.735651016235352,
+              4.67744255065918
+            ],
+            "median": 3.3541064262390137,
+            "q25": 2.8634543418884277,
+            "q75": 4.67744255065918,
+            "iqr": 1.813988208770752,
+            "min": 2.5938713550567627,
+            "max": 4.735651016235352
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.3972575664520264,
+              2.3057940006256104,
+              2.5597450733184814,
+              2.3554847240448,
+              2.335667371749878
+            ],
+            "median": 2.3554847240448,
+            "q25": 2.335667371749878,
+            "q75": 2.3972575664520264,
+            "iqr": 0.06159019470214844,
+            "min": 2.3057940006256104,
+            "max": 2.5597450733184814
+          },
+          "date2_minus_date1": -0.9986217021942139,
+          "date2_relative_date1_pct": -29.773107209182278,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        }
+      },
+      "no_technical_warning": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              138.65965270996094,
+              141.5811767578125,
+              137.52362060546875,
+              140.85809326171875,
+              141.385986328125
+            ],
+            "median": 140.85809326171875,
+            "q25": 138.65965270996094,
+            "q75": 141.385986328125,
+            "iqr": 2.7263336181640625,
+            "min": 137.52362060546875,
+            "max": 141.5811767578125
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              162.7197265625,
+              162.6053466796875,
+              159.5281219482422,
+              162.37379455566406,
+              161.51315307617188
+            ],
+            "median": 162.37379455566406,
+            "q25": 161.51315307617188,
+            "q75": 162.6053466796875,
+            "iqr": 1.092193603515625,
+            "min": 159.5281219482422,
+            "max": 162.7197265625
+          },
+          "date2_minus_date1": 21.515701293945312,
+          "date2_relative_date1_pct": 15.274735583683123,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.283071279525757,
+              2.5592360496520996,
+              2.8293280601501465,
+              4.705291271209717,
+              4.643757343292236
+            ],
+            "median": 3.283071279525757,
+            "q25": 2.8293280601501465,
+            "q75": 4.643757343292236,
+            "iqr": 1.8144292831420898,
+            "min": 2.5592360496520996,
+            "max": 4.705291271209717
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.3310635089874268,
+              2.285705089569092,
+              2.475645065307617,
+              2.269428014755249,
+              2.2441585063934326
+            ],
+            "median": 2.285705089569092,
+            "q25": 2.269428014755249,
+            "q75": 2.3310635089874268,
+            "iqr": 0.061635494232177734,
+            "min": 2.2441585063934326,
+            "max": 2.475645065307617
+          },
+          "date2_minus_date1": -0.997366189956665,
+          "date2_relative_date1_pct": -30.379059881414932,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        }
+      },
+      "no_followup": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              138.65965270996094,
+              141.5811767578125,
+              137.52362060546875,
+              140.85809326171875,
+              141.385986328125
+            ],
+            "median": 140.85809326171875,
+            "q25": 138.65965270996094,
+            "q75": 141.385986328125,
+            "iqr": 2.7263336181640625,
+            "min": 137.52362060546875,
+            "max": 141.5811767578125
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              162.7197265625,
+              162.6053466796875,
+              159.5281219482422,
+              162.37379455566406,
+              161.51315307617188
+            ],
+            "median": 162.37379455566406,
+            "q25": 161.51315307617188,
+            "q75": 162.6053466796875,
+            "iqr": 1.092193603515625,
+            "min": 159.5281219482422,
+            "max": 162.7197265625
+          },
+          "date2_minus_date1": 21.515701293945312,
+          "date2_relative_date1_pct": 15.274735583683123,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.283071279525757,
+              2.5592360496520996,
+              2.8293280601501465,
+              4.705291271209717,
+              4.643757343292236
+            ],
+            "median": 3.283071279525757,
+            "q25": 2.8293280601501465,
+            "q75": 4.643757343292236,
+            "iqr": 1.8144292831420898,
+            "min": 2.5592360496520996,
+            "max": 4.705291271209717
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.3310635089874268,
+              2.285705089569092,
+              2.475645065307617,
+              2.269428014755249,
+              2.2441585063934326
+            ],
+            "median": 2.285705089569092,
+            "q25": 2.269428014755249,
+            "q75": 2.3310635089874268,
+            "iqr": 0.061635494232177734,
+            "min": 2.2441585063934326,
+            "max": 2.475645065307617
+          },
+          "date2_minus_date1": -0.997366189956665,
+          "date2_relative_date1_pct": -30.379059881414932,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        }
+      },
+      "rx1": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              137.81507873535156,
+              140.76576232910156,
+              136.82379150390625,
+              140.0946044921875,
+              140.56137084960938
+            ],
+            "median": 140.0946044921875,
+            "q25": 137.81507873535156,
+            "q75": 140.56137084960938,
+            "iqr": 2.7462921142578125,
+            "min": 136.82379150390625,
+            "max": 140.76576232910156
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              140.29342651367188,
+              140.79232788085938,
+              138.15478515625,
+              140.07318115234375,
+              139.83810424804688
+            ],
+            "median": 140.07318115234375,
+            "q25": 139.83810424804688,
+            "q75": 140.29342651367188,
+            "iqr": 0.455322265625,
+            "min": 138.15478515625,
+            "max": 140.79232788085938
+          },
+          "date2_minus_date1": -0.02142333984375,
+          "date2_relative_date1_pct": -0.015292052053970924,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              3.26418137550354,
+              2.4685416221618652,
+              2.7040212154388428,
+              4.602810382843018,
+              4.612945556640625
+            ],
+            "median": 3.26418137550354,
+            "q25": 2.7040212154388428,
+            "q75": 4.602810382843018,
+            "iqr": 1.8987891674041748,
+            "min": 2.4685416221618652,
+            "max": 4.612945556640625
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              2.689293622970581,
+              2.460080623626709,
+              2.7043378353118896,
+              2.6685373783111572,
+              2.55876088142395
+            ],
+            "median": 2.6685373783111572,
+            "q25": 2.55876088142395,
+            "q75": 2.689293622970581,
+            "iqr": 0.13053274154663086,
+            "min": 2.460080623626709,
+            "max": 2.7043378353118896
+          },
+          "date2_minus_date1": -0.5956439971923828,
+          "date2_relative_date1_pct": -18.247882965771087,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        }
+      },
+      "rx2": {
+        "L": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              12.369317054748535,
+              12.165525436401367,
+              12.649110794067383,
+              13.379035949707031,
+              13.601470947265625
+            ],
+            "median": 12.649110794067383,
+            "q25": 12.369317054748535,
+            "q75": 13.379035949707031,
+            "iqr": 1.009718894958496,
+            "min": 12.165525436401367,
+            "max": 13.601470947265625
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              82.37110900878906,
+              82.09750366210938,
+              80.61479187011719,
+              82.52877807617188,
+              81.9603500366211
+            ],
+            "median": 82.09750366210938,
+            "q25": 81.9603500366211,
+            "q75": 82.37110900878906,
+            "iqr": 0.41075897216796875,
+            "min": 80.61479187011719,
+            "max": 82.52877807617188
+          },
+          "date2_minus_date1": 69.44839286804199,
+          "date2_relative_date1_pct": 549.0377465949172,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        },
+        "Q": {
+          "date1": "2026-11-07",
+          "date2": "2026-11-08",
+          "date1_distribution": {
+            "n_records": 5,
+            "values": [
+              0.9853619337081909,
+              0.6832205057144165,
+              0.6561326384544373,
+              1.0821870565414429,
+              0.8538761138916016
+            ],
+            "median": 0.8538761138916016,
+            "q25": 0.6832205057144165,
+            "q75": 0.9853619337081909,
+            "iqr": 0.3021414279937744,
+            "min": 0.6561326384544373,
+            "max": 1.0821870565414429
+          },
+          "date2_distribution": {
+            "n_records": 5,
+            "values": [
+              0.9547223448753357,
+              1.0793054103851318,
+              0.8909942507743835,
+              0.8102200031280518,
+              0.7939882278442383
+            ],
+            "median": 0.8909942507743835,
+            "q25": 0.8102200031280518,
+            "q75": 0.9547223448753357,
+            "iqr": 0.14450234174728394,
+            "min": 0.7939882278442383,
+            "max": 1.0793054103851318
+          },
+          "date2_minus_date1": 0.03711813688278198,
+          "date2_relative_date1_pct": 4.347016654865003,
+          "date1_sample_ids": [
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ],
+          "date2_sample_ids": [
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+            "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+          ]
+        }
+      }
+    },
+    "interpretation": "Raw same-background drift; not a condition effect, calibration or equivalence test."
+  }
+]

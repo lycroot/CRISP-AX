@@ -1,0 +1,27 @@
+
+START 2026-11-11 12:49:06
+epoch=001 train_loss=1.8287 train_macro_f1=0.3072 val_loss=2.3192 val_macro_f1=0.1427
+epoch=002 train_loss=1.1029 train_macro_f1=0.5555 val_loss=2.3722 val_macro_f1=0.2135
+epoch=003 train_loss=0.7297 train_macro_f1=0.7038 val_loss=2.1035 val_macro_f1=0.2103
+epoch=004 train_loss=0.5083 train_macro_f1=0.7952 val_loss=2.7956 val_macro_f1=0.2444
+epoch=005 train_loss=0.3781 train_macro_f1=0.8466 val_loss=3.2421 val_macro_f1=0.1911
+epoch=006 train_loss=0.3163 train_macro_f1=0.8722 val_loss=3.8204 val_macro_f1=0.1735
+epoch=007 train_loss=0.2426 train_macro_f1=0.8998 val_loss=4.1206 val_macro_f1=0.1384
+epoch=008 train_loss=0.2044 train_macro_f1=0.9185 val_loss=4.4356 val_macro_f1=0.1396
+epoch=009 train_loss=0.1842 train_macro_f1=0.9277 val_loss=4.1338 val_macro_f1=0.1250
+epoch=010 train_loss=0.1735 train_macro_f1=0.9350 val_loss=4.8028 val_macro_f1=0.1433
+epoch=011 train_loss=0.1477 train_macro_f1=0.9375 val_loss=4.5253 val_macro_f1=0.1827
+epoch=012 train_loss=0.1222 train_macro_f1=0.9523 val_loss=4.5837 val_macro_f1=0.2006
+epoch=013 train_loss=0.1253 train_macro_f1=0.9527 val_loss=3.8075 val_macro_f1=0.2502
+epoch=014 train_loss=0.1012 train_macro_f1=0.9584 val_loss=5.1276 val_macro_f1=0.1738
+epoch=015 train_loss=0.0911 train_macro_f1=0.9664 val_loss=4.7622 val_macro_f1=0.1673
+epoch=016 train_loss=0.1161 train_macro_f1=0.9543 val_loss=5.4184 val_macro_f1=0.1780
+epoch=017 train_loss=0.0525 train_macro_f1=0.9796 val_loss=5.4618 val_macro_f1=0.1918
+epoch=018 train_loss=0.0614 train_macro_f1=0.9745 val_loss=5.3562 val_macro_f1=0.1948
+epoch=019 train_loss=0.0614 train_macro_f1=0.9782 val_loss=4.5350 val_macro_f1=0.2077
+epoch=020 train_loss=0.0844 train_macro_f1=0.9680 val_loss=5.4101 val_macro_f1=0.1702
+epoch=021 train_loss=0.0654 train_macro_f1=0.9718 val_loss=5.4774 val_macro_f1=0.1842
+epoch=022 train_loss=0.0425 train_macro_f1=0.9852 val_loss=5.4719 val_macro_f1=0.1728
+epoch=023 train_loss=0.0410 train_macro_f1=0.9831 val_loss=5.5307 val_macro_f1=0.2223
+early_stop epoch=23
+COMPLETE loso_transformer/test_P06_val_P07: {'accuracy': -4.341534008683068, 'balanced_accuracy': -0.36482334869432087, 'macro_f1': 2.9680546062901962, 'weighted_f1': -0.7172956881352749}

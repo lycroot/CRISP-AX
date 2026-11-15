@@ -1,0 +1,6 @@
+{
+  "bundle_id": "675c90687e05e292fa7604dd1dca12f9c623c7a5180014974be1a1e6061c417c",
+  "dataset_root": "/autodl-fs/data/crisp-m5/inputs/CRISP-AX",
+  "csi_cache_root": "/autodl-fs/data/crisp-m5/csi-cache",
+  "video_cache_root": "/autodl-fs/data/crisp-m5/video-cache"
+}

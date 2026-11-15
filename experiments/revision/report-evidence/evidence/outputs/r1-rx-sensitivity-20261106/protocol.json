@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-11-06T15:00:51.957495+00:00",
+  "python": "source-ref/report-0001",
+  "selection": "All released P01-P05 sit_down, stand_up, fall_like records across three environments and all available layouts; no waveform selection.",
+  "sample_count": 1360,
+  "actions": [
+    "sit_down",
+    "stand_up",
+    "fall_like"
+  ],
+  "common_carriers": 980,
+  "excluded_carrier_indices": [
+    32,
+    100,
+    166,
+    234,
+    274,
+    342,
+    408,
+    476,
+    519,
+    587,
+    653,
+    721,
+    761,
+    829,
+    895,
+    963
+  ],
+  "source_inputs": [
+    {
+      "path": "source-ref/report-0002",
+      "config_sha256": "d0b4aefdac59ee7317715182f18bdd1491b141a78179993d87e0beb020c23b59",
+      "sample_checks_sha256": "7bf0e4e6b2fdb39dcef8b72267f2378d492d979cfa48891d7998a77940a3107f",
+      "curves_sha256": "a2db2b7c777faa9c0173796705775e3b6aac90c4e0d87381560963febb2dade3"
+    },
+    {
+      "path": "source-ref/report-0003",
+      "config_sha256": "fad440a869e9e4507cc146cfd4f16471c041810cfccaca239f829388d75ef59d",
+      "sample_checks_sha256": "00fbfe3af16f36ca4921ea10668aecaef5338130ba15724de304089c0c7f133e",
+      "curves_sha256": "0ffda017510eab2184b4927b07e56e3a8aa4e67ff0af306d1d4b8b555da464ca"
+    }
+  ],
+  "channels": [
+    "RX1",
+    "RX2",
+    "Joint"
+  ],
+  "npz_schema": "<prefix>_time, <prefix>_curve (time x 3: RX1/RX2/Joint), <prefix>_statechange_times",
+  "method": "Per native packet and carrier Joint=sqrt(mean(abs(CSI)^2 over RX)); append as third channel; each channel/carrier normalized by own full-window native median; actual FTM to 100Hz with max gap 0.1s; fourth-order 8Hz zero-phase Butterworth padlen15; 51-point local population SD with nearest boundaries; median over same 980 carriers.",
+  "early_window_seconds": [
+    0.5,
+    2.5
+  ],
+  "late_window_seconds": [
+    3.25,
+    4.5
+  ],
+  "window_interpretation": "Exploratory early/late contrast chosen after inspecting earlier plots; not independently annotated action/still intervals and not a confirmatory accuracy test. All intervals half-open.",
+  "state_candidate_method": "Normalize each native 2RX x 980 carrier packet by shared RMS; compare adjacent patterns directly and with rows exchanged, excluding pairs across FTM gaps >0.1s. Candidate if direct>0.1 and exchanged<0.4*direct. Diagnostic only; no RX correction.",
+  "state_timestamp": "FTM time of later packet in a byte41-change adjacent pair",
+  "near_state_seconds": 0.3,
+  "interior_window_seconds": [
+    0.5,
+    4.5
+  ],
+  "state_interpretation": "Byte41 semantics unknown. Temporal association is not causal attribution. No-state-change is not proof of absent instrument artifacts.",
+  "unit": "One record per metric; group summaries are descriptive, not independent-participant inference. No pooled-pair significance.",
+  "limitations": "Joint pooling discards RX-specific information and uses a different per-carrier median baseline. Joint-to-RX differences are not an artifact percentage. Near/far bins may follow action stage, and near coverage must accompany peak-near counts. The +/-0.30s bin is an operational proximity definition, not the full support of the zero-phase filter.",
+  "code_sha256": "d8f5d5fedbd547f35de9e6944ee17be2522f1c1bf85d917adfcfef288c401ae7",
+  "base_processing_sha256": "b933503ed8e6ca0f9b6877b62c751c65b1f2f1500e36f2b54f096610a947d5ff",
+  "workers": 4
+}

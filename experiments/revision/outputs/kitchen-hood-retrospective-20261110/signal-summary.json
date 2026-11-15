@@ -1,0 +1,1630 @@
+{
+  "created_utc": "2026-11-10T11:33:47.187259+00:00",
+  "python": "source-ref/P001328.exe",
+  "june_records": 15,
+  "november_task_records": 40,
+  "november_context_records": 20,
+  "june_date": "2026-06-07",
+  "november_reference_dates": [
+    "2026-11-07",
+    "2026-11-08"
+  ],
+  "november_validation_blocks": 12,
+  "june_comparison_blocks": 12,
+  "june_total_packets": 89148,
+  "june_target_packets": 89148,
+  "june_other_source_packets": 0,
+  "validation_overview": [
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-07",
+      "test_date": "2026-11-08",
+      "channel": "rx1",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.2312822161282586,
+            "on": 0.24592314192990194
+          },
+          "margin_cliff_delta_on_vs_off": 0.52
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.50385982806241,
+            "on": 0.5928528271491995
+          },
+          "margin_cliff_delta_on_vs_off": 0.52
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.33280381209680376,
+            "on": 0.40984581057261726
+          },
+          "margin_cliff_delta_on_vs_off": 0.76
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.5292359025873781,
+            "on": 0.6755791712726158
+          },
+          "margin_cliff_delta_on_vs_off": 0.76
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-07",
+      "test_date": "2026-11-08",
+      "channel": "rx2",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -2.19588192627333,
+            "on": -2.201770955006708
+          },
+          "margin_cliff_delta_on_vs_off": 0.2
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.183034762208095,
+            "on": -0.16385518578498193
+          },
+          "margin_cliff_delta_on_vs_off": 0.44
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.73162794620211,
+            "on": 0.7816077508154606
+          },
+          "margin_cliff_delta_on_vs_off": 0.28
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 6,
+          "preferred_label_counts": {
+            "on": 9,
+            "off": 1
+          },
+          "matching_by_recorded_label": {
+            "off": 1,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.05107907145268942,
+            "on": 0.07811443797501647
+          },
+          "margin_cliff_delta_on_vs_off": 0.28
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-07",
+      "test_date": "2026-11-08",
+      "channel": "joint",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.1980812278741766,
+            "on": 0.21120131206568615
+          },
+          "margin_cliff_delta_on_vs_off": 0.52
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 1.1278682355284637,
+            "on": 1.1731439221838613
+          },
+          "margin_cliff_delta_on_vs_off": 0.6
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.3873777382608212,
+            "on": 0.43624928436274657
+          },
+          "margin_cliff_delta_on_vs_off": 0.84
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.6693615811706801,
+            "on": 0.7621303591828825
+          },
+          "margin_cliff_delta_on_vs_off": 0.76
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-08",
+      "test_date": "2026-11-07",
+      "channel": "rx1",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.28932041319514035,
+            "on": 0.31245198799208573
+          },
+          "margin_cliff_delta_on_vs_off": 0.6
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.3373670301705385,
+            "on": 0.41356244732811476
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.11784664875712947,
+            "on": 0.19886088114079237
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 10,
+          "preferred_label_counts": {
+            "off": 5,
+            "on": 5
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.06527566620862624,
+            "on": 0.0886693853895712
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-08",
+      "test_date": "2026-11-07",
+      "channel": "rx2",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.5376543467035617,
+            "on": 0.5319791951372679
+          },
+          "margin_cliff_delta_on_vs_off": -0.36
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.2602014090826401,
+            "on": -0.20244790652004951
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 6,
+          "preferred_label_counts": {
+            "off": 9,
+            "on": 1
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 1
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.12991458970991498,
+            "on": -0.055617400774796266
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 10,
+          "preferred_label_counts": {
+            "off": 5,
+            "on": 5
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.020803169269484723,
+            "on": 0.03655973927736378
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-08",
+      "test_date": "2026-11-07",
+      "channel": "joint",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.399181486117719,
+            "on": 0.4106557515727225
+          },
+          "margin_cliff_delta_on_vs_off": 0.92
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.20446800860002412,
+            "on": -0.15032321719329111
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 10,
+          "preferred_label_counts": {
+            "off": 5,
+            "on": 5
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.0220609782789154,
+            "on": 0.015034166246971292
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 10,
+          "preferred_label_counts": {
+            "off": 5,
+            "on": 5
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.049929255468772804,
+            "on": 0.02180689888659365
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-07",
+      "test_date": "2026-11-08",
+      "channel": "rx1",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.06879197953087512,
+            "on": -0.05764571197454593
+          },
+          "margin_cliff_delta_on_vs_off": 0.04
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.14945733758515978,
+            "on": 0.18609855852931112
+          },
+          "margin_cliff_delta_on_vs_off": 0.44
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.16001685512754915,
+            "on": 0.17977889872151698
+          },
+          "margin_cliff_delta_on_vs_off": 0.52
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.25119539486851933,
+            "on": 0.2921030848502181
+          },
+          "margin_cliff_delta_on_vs_off": 0.6
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-07",
+      "test_date": "2026-11-08",
+      "channel": "rx2",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -2.904639749857722,
+            "on": -2.9488931942940724
+          },
+          "margin_cliff_delta_on_vs_off": -0.52
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -2.053579942834169,
+            "on": -2.142136515162626
+          },
+          "margin_cliff_delta_on_vs_off": -0.92
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 1.3102888063373523,
+            "on": 1.290655952244781
+          },
+          "margin_cliff_delta_on_vs_off": -0.44
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.1062039748344138,
+            "on": -0.21128998474097882
+          },
+          "margin_cliff_delta_on_vs_off": -0.92
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-07",
+      "test_date": "2026-11-08",
+      "channel": "joint",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.4001445815040654,
+            "on": 0.40332963037464786
+          },
+          "margin_cliff_delta_on_vs_off": 0.04
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.22910329458337664,
+            "on": 0.2494314439799794
+          },
+          "margin_cliff_delta_on_vs_off": 0.2
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.10243682894457073,
+            "on": 0.12467018080824177
+          },
+          "margin_cliff_delta_on_vs_off": 0.6
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.15064155287104408,
+            "on": 0.18108089210317024
+          },
+          "margin_cliff_delta_on_vs_off": 0.52
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-08",
+      "test_date": "2026-11-07",
+      "channel": "rx1",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.26437122760152754,
+            "on": 0.31525005755319135
+          },
+          "margin_cliff_delta_on_vs_off": 0.52
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.08429660702566899,
+            "on": 0.11809880217459678
+          },
+          "margin_cliff_delta_on_vs_off": 0.84
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.09404258417826328,
+            "on": -0.07497451843333125
+          },
+          "margin_cliff_delta_on_vs_off": 0.6
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.06179622872019663,
+            "on": -0.039989305920133056
+          },
+          "margin_cliff_delta_on_vs_off": 0.6
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-08",
+      "test_date": "2026-11-07",
+      "channel": "rx2",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.6961329748216087,
+            "on": 0.6611167376146341
+          },
+          "margin_cliff_delta_on_vs_off": -1.0
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.3730725182478736,
+            "on": 0.2819105263067172
+          },
+          "margin_cliff_delta_on_vs_off": -1.0
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 4,
+          "preferred_label_counts": {
+            "on": 9,
+            "off": 1
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 4
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.20052629140611256,
+            "on": 0.14382958561111803
+          },
+          "margin_cliff_delta_on_vs_off": -0.92
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 0,
+          "preferred_label_counts": {
+            "on": 5,
+            "off": 5
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.079965654331498,
+            "on": -0.036698474090503114
+          },
+          "margin_cliff_delta_on_vs_off": -1.0
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-08",
+      "test_date": "2026-11-07",
+      "channel": "joint",
+      "summaries": {
+        "raw_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "on": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 0,
+            "on": 5
+          },
+          "median_margin_by_recorded_label": {
+            "off": 0.14025626993992546,
+            "on": 0.14656357012164278
+          },
+          "margin_cliff_delta_on_vs_off": 0.68
+        },
+        "normalized_distance_pct": {
+          "records": 10,
+          "matching_recorded_label": 5,
+          "preferred_label_counts": {
+            "off": 10
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 0
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.2627514489709917,
+            "on": -0.24577400322776732
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        },
+        "signed_delta_l2": {
+          "records": 10,
+          "matching_recorded_label": 6,
+          "preferred_label_counts": {
+            "off": 9,
+            "on": 1
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 1
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.03651689185940232,
+            "on": -0.016556252170598862
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        },
+        "signed_delta_cosine": {
+          "records": 10,
+          "matching_recorded_label": 7,
+          "preferred_label_counts": {
+            "off": 8,
+            "on": 2
+          },
+          "matching_by_recorded_label": {
+            "off": 5,
+            "on": 2
+          },
+          "median_margin_by_recorded_label": {
+            "off": -0.02753095175835385,
+            "on": -0.0036338720909334654
+          },
+          "margin_cliff_delta_on_vs_off": 1.0
+        }
+      }
+    }
+  ],
+  "june_group_overview": [
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-07",
+      "channel": "rx1",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 11.89590874069167,
+            "normalized_distance_pct": 12.198469295985957,
+            "signed_delta_l2": 1.2047307467390755,
+            "signed_delta_cosine": -0.01402808913616426
+          },
+          "on": {
+            "raw_distance_pct": 11.634712640151163,
+            "normalized_distance_pct": 11.670619498997329,
+            "signed_delta_l2": 1.1955064415636176,
+            "signed_delta_cosine": -0.2417469239548119
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.26119610054050746,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.5278497969886278,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.009224305175457914,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.22771883481864763,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "on": 5
+        },
+        "signed_delta_l2": {
+          "on": 3,
+          "off": 2
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-07",
+      "channel": "rx2",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 123.71816921063358,
+            "normalized_distance_pct": 74.23483443479563,
+            "signed_delta_l2": 3.5582875412051886,
+            "signed_delta_cosine": 0.6717324211536397
+          },
+          "on": {
+            "raw_distance_pct": 126.21462279193688,
+            "normalized_distance_pct": 74.33288114877035,
+            "signed_delta_l2": 2.8346954520244156,
+            "signed_delta_cosine": 0.6353569479610612
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -2.4964535813032995,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.09804671397472475,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.723592089180773,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.0363754731925785,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "on": 5
+        },
+        "signed_delta_cosine": {
+          "off": 3,
+          "on": 2
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-07",
+      "channel": "joint",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 15.354851177235348,
+            "normalized_distance_pct": 14.417515167371805,
+            "signed_delta_l2": 0.9737099316260988,
+            "signed_delta_cosine": 0.1634590400852908
+          },
+          "on": {
+            "raw_distance_pct": 14.962922353983359,
+            "normalized_distance_pct": 13.42850743840547,
+            "signed_delta_l2": 1.0130255515970568,
+            "signed_delta_cosine": -0.1431223670679866
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.3919288232519893,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.9890077289663353,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.039315619970958005,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.3065814071532774,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "on": 5
+        },
+        "signed_delta_l2": {
+          "off": 4,
+          "on": 1
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-08",
+      "channel": "rx1",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 9.969085990053804,
+            "normalized_distance_pct": 10.019743766354555,
+            "signed_delta_l2": 1.6544433174702808,
+            "signed_delta_cosine": 0.32862895474753673
+          },
+          "on": {
+            "raw_distance_pct": 10.436939903012819,
+            "normalized_distance_pct": 10.536986716146558,
+            "signed_delta_l2": 1.7378719881215448,
+            "signed_delta_cosine": 0.10553192229456464
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.4678539129590149,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.5172429497920028,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.08342867065126391,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.22309703245297208,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 4,
+          "on": 1
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-08",
+      "channel": "rx2",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 38.23460199365211,
+            "normalized_distance_pct": 17.380746912339877,
+            "signed_delta_l2": 2.093652190365137,
+            "signed_delta_cosine": -0.07387116715785182
+          },
+          "on": {
+            "raw_distance_pct": 37.12689278082265,
+            "normalized_distance_pct": 16.729697603713117,
+            "signed_delta_l2": 2.2491269258224467,
+            "signed_delta_cosine": -0.1046424255304679
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 1.1077092128294623,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.6510493086267601,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.1554747354573096,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.030771258372616087,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "on": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 3,
+          "on": 2
+        }
+      }
+    },
+    {
+      "task": "kettle",
+      "reference_date": "2026-11-08",
+      "channel": "joint",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 11.28163847402672,
+            "normalized_distance_pct": 8.281701890314176,
+            "signed_delta_l2": 2.277731292298321,
+            "signed_delta_cosine": 0.04240917421931766
+          },
+          "on": {
+            "raw_distance_pct": 11.287033250526001,
+            "normalized_distance_pct": 8.666009706433721,
+            "signed_delta_l2": 2.352170435867718,
+            "signed_delta_cosine": -0.05743644782875834
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.005394776499281662,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.384307816119545,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.07443914356939718,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.09984562204807601,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 2,
+          "off": 3
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-07",
+      "channel": "rx1",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 12.971245809034079,
+            "normalized_distance_pct": 12.878516011105514,
+            "signed_delta_l2": 2.101911769979439,
+            "signed_delta_cosine": 0.297339321216698
+          },
+          "on": {
+            "raw_distance_pct": 13.403820934430778,
+            "normalized_distance_pct": 13.276328770571489,
+            "signed_delta_l2": 2.3023603478860832,
+            "signed_delta_cosine": -0.06493505093177503
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.4325751253966992,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.3978127594659746,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.20044857790664405,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.362274372148473,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-07",
+      "channel": "rx2",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 124.40738783254682,
+            "normalized_distance_pct": 70.1475179932335,
+            "signed_delta_l2": 3.5255501897972112,
+            "signed_delta_cosine": 0.42344357364323065
+          },
+          "on": {
+            "raw_distance_pct": 127.84985579032545,
+            "normalized_distance_pct": 72.64395308568996,
+            "signed_delta_l2": 2.669198621261613,
+            "signed_delta_cosine": 0.03684880353653711
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -3.442467957778632,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -2.4964350924564513,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.8563515685355982,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.3865947701066935,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "on": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-07",
+      "channel": "joint",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 17.075096098163854,
+            "normalized_distance_pct": 14.664319420245812,
+            "signed_delta_l2": 1.5346398531943868,
+            "signed_delta_cosine": 0.31697671801783545
+          },
+          "on": {
+            "raw_distance_pct": 17.02856729625279,
+            "normalized_distance_pct": 14.744477447521291,
+            "signed_delta_l2": 1.6733271909430054,
+            "signed_delta_cosine": 0.0823671761207361
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.0465288019110659,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.08015802727547872,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.13868733774861863,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.23460954189709934,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-08",
+      "channel": "rx1",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 13.137389963207193,
+            "normalized_distance_pct": 13.636923864321258,
+            "signed_delta_l2": 2.8172375590828604,
+            "signed_delta_cosine": -0.12829082535884853
+          },
+          "on": {
+            "raw_distance_pct": 13.295529922988665,
+            "normalized_distance_pct": 13.837989244679477,
+            "signed_delta_l2": 2.93381504999355,
+            "signed_delta_cosine": -0.19853873081255594
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.15813995978147233,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.20106538035821941,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.11657749091068936,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.0702479054537074,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "off": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-08",
+      "channel": "rx2",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 33.18683674111065,
+            "normalized_distance_pct": 20.919360032127063,
+            "signed_delta_l2": 2.5126665277800457,
+            "signed_delta_cosine": -0.37436239872986343
+          },
+          "on": {
+            "raw_distance_pct": 32.84677413459598,
+            "normalized_distance_pct": 21.42891949961062,
+            "signed_delta_l2": 2.2489776848448795,
+            "signed_delta_cosine": -0.3542713812644092
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.340062606514671,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.5095594674835553,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.26368884293516626,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.02009101746545422,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "on": 5
+        },
+        "signed_delta_cosine": {
+          "off": 2,
+          "on": 3
+        }
+      }
+    },
+    {
+      "task": "dry_pot",
+      "reference_date": "2026-11-08",
+      "channel": "joint",
+      "group_comparison": {
+        "scores": {
+          "off": {
+            "raw_distance_pct": 12.84395201453657,
+            "normalized_distance_pct": 11.672233049025117,
+            "signed_delta_l2": 2.261519969703682,
+            "signed_delta_cosine": 0.05427190709721611
+          },
+          "on": {
+            "raw_distance_pct": 12.759365772709005,
+            "normalized_distance_pct": 11.915978026525597,
+            "signed_delta_l2": 2.323083278945419,
+            "signed_delta_cosine": 0.011233070067390952
+          }
+        },
+        "decisions": {
+          "raw_distance_pct": {
+            "preferred_recorded_label": "on",
+            "margin_favoring_on": 0.0845862418275658,
+            "matches_recorded_label": null
+          },
+          "normalized_distance_pct": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.24374497750048008,
+            "matches_recorded_label": null
+          },
+          "signed_delta_l2": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.06156330924173714,
+            "matches_recorded_label": null
+          },
+          "signed_delta_cosine": {
+            "preferred_recorded_label": "off",
+            "margin_favoring_on": -0.04303883702982516,
+            "matches_recorded_label": null
+          }
+        }
+      },
+      "individual_preferred_label_counts": {
+        "raw_distance_pct": {
+          "on": 5
+        },
+        "normalized_distance_pct": {
+          "off": 5
+        },
+        "signed_delta_l2": {
+          "off": 5
+        },
+        "signed_delta_cosine": {
+          "off": 5
+        }
+      }
+    }
+  ],
+  "all_frozen_input_hashes_unchanged": true,
+  "frozen_input_checks": {
+    "tools/reviewer_audit/compare_kitchen_hood_history.py": true,
+    "tools/reviewer_audit/verify_unoccupied_crossday.py": true,
+    "outputs/kitchen-hood-retrospective-20261110/signal-protocol.json": true,
+    "outputs/kitchen-hood-retrospective-20261110/signal-membership.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/manifests/archive_index.csv": true,
+    "outputs/r4-unoccupied-crossday-20261110/records.json": true,
+    "outputs/r4-unoccupied-crossday-20261110/profiles.npz": true,
+    "outputs/r4-unoccupied-crossday-20261110/protocol.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R001.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R001.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R002.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R002.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R003.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R003.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R004.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R004.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R005.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_clean_none_R005.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004.json": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/csi/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005.dat": true,
+    "dataset-release/CRISP-AX-zenodo-20260917-171534/CRISP-AX/data/S01/metadata/background_idle/S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005.json": true
+  },
+  "historical_running_state_assigned": null,
+  "no_original_data_or_labels_modified": true,
+  "elapsed_seconds": 15.405620100005763
+}

@@ -1,0 +1,369 @@
+{
+  "records": [
+    {
+      "sample_id": "S02_P01_fall_like_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 1.598560335962107,
+      "joint_peak_from_first_packet_s": 1.76,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        3.2
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S02_P01_fall_like_face_rx_E1_clean_none_R011",
+      "joint_early_over_late": 1.7368201723013363,
+      "joint_peak_from_first_packet_s": 1.66,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S06_P02_fall_like_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 1.1859793750533638,
+      "joint_peak_from_first_packet_s": 0.95,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S06_P02_fall_like_face_rx_E1_clean_none_R011",
+      "joint_early_over_late": 1.9440891666230173,
+      "joint_peak_from_first_packet_s": 0.78,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S08_P03_fall_like_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 3.5336479972162045,
+      "joint_peak_from_first_packet_s": 1.49,
+      "video_coarse_motion_span_from_first_frame_s": [
+        1.2,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S08_P03_fall_like_face_rx_E1_clean_none_R011",
+      "joint_early_over_late": 3.3869688693092495,
+      "joint_peak_from_first_packet_s": 1.62,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S13_P04_fall_like_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 1.5305473244647056,
+      "joint_peak_from_first_packet_s": 1.2,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S13_P04_fall_like_face_rx_E1_clean_none_R011",
+      "joint_early_over_late": 1.436258333884579,
+      "joint_peak_from_first_packet_s": 0.91,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.4,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S14_P05_fall_like_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 6.916452344443897,
+      "joint_peak_from_first_packet_s": 1.17,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        3.2
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S14_P05_fall_like_face_rx_E1_clean_none_R011",
+      "joint_early_over_late": 5.742934854526296,
+      "joint_peak_from_first_packet_s": 0.9,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S02_P01_sit_down_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 2.313995596492482,
+      "joint_peak_from_first_packet_s": 1.56,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S02_P01_sit_down_face_rx_E1_clean_none_R011",
+      "joint_early_over_late": 2.879774780277798,
+      "joint_peak_from_first_packet_s": 1.3,
+      "video_coarse_motion_span_from_first_frame_s": [
+        1.2,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S00_P02_sit_down_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 1.4737641423610621,
+      "joint_peak_from_first_packet_s": 1.89,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.4,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S06_P02_sit_down_face_rx_E1_clean_none_R006",
+      "joint_early_over_late": 1.647491777355791,
+      "joint_peak_from_first_packet_s": 1.34,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.4,
+        2.0
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S08_P03_sit_down_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 2.2814127429671287,
+      "joint_peak_from_first_packet_s": 1.4,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S08_P03_sit_down_face_rx_E1_clean_none_R011",
+      "joint_early_over_late": 2.8763964992225985,
+      "joint_peak_from_first_packet_s": 1.53,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S13_P04_sit_down_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 1.9131145837992685,
+      "joint_peak_from_first_packet_s": 1.25,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S13_P04_sit_down_face_rx_E1_clean_none_R011",
+      "joint_early_over_late": 2.6013404325989566,
+      "joint_peak_from_first_packet_s": 1.29,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S14_P05_sit_down_face_rx_E1_clean_none_R001",
+      "joint_early_over_late": 3.474937829214893,
+      "joint_peak_from_first_packet_s": 1.25,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S14_P05_sit_down_face_rx_E1_clean_none_R011",
+      "joint_early_over_late": 2.3503110321162084,
+      "joint_peak_from_first_packet_s": 1.65,
+      "video_coarse_motion_span_from_first_frame_s": [
+        1.2,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S04_P01_stand_up_cross_link_E3_clean_none_R002",
+      "joint_early_over_late": 1.7769961855909309,
+      "joint_peak_from_first_packet_s": 1.15,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.0
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S04_P01_stand_up_cross_link_E3_clean_none_R017",
+      "joint_early_over_late": 1.9949682490469085,
+      "joint_peak_from_first_packet_s": 1.25,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.0
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S05_P02_stand_up_cross_link_E3_clean_none_R001",
+      "joint_early_over_late": 1.896335372448561,
+      "joint_peak_from_first_packet_s": 0.5,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.4,
+        2.0
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S05_P02_stand_up_cross_link_E3_clean_none_R016",
+      "joint_early_over_late": 2.8376155969721695,
+      "joint_peak_from_first_packet_s": 0.93,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.0
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S10_P03_stand_up_cross_link_E3_clean_none_R001",
+      "joint_early_over_late": 3.111737421363857,
+      "joint_peak_from_first_packet_s": 0.9,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.0
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S10_P03_stand_up_cross_link_E3_clean_none_R016",
+      "joint_early_over_late": 3.6412242638189896,
+      "joint_peak_from_first_packet_s": 0.84,
+      "video_coarse_motion_span_from_first_frame_s": [
+        0.8,
+        2.0
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S11_P04_stand_up_cross_link_E3_clean_none_R001",
+      "joint_early_over_late": 2.149820337754355,
+      "joint_peak_from_first_packet_s": 2.04,
+      "video_coarse_motion_span_from_first_frame_s": [
+        1.2,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S11_P04_stand_up_cross_link_E3_clean_none_R016",
+      "joint_early_over_late": 3.41350186783071,
+      "joint_peak_from_first_packet_s": 1.62,
+      "video_coarse_motion_span_from_first_frame_s": [
+        1.2,
+        2.4
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S16_P05_stand_up_cross_link_E3_clean_none_R001",
+      "joint_early_over_late": 2.3861293591827932,
+      "joint_peak_from_first_packet_s": 2.4,
+      "video_coarse_motion_span_from_first_frame_s": [
+        1.6,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    },
+    {
+      "sample_id": "S16_P05_stand_up_cross_link_E3_clean_none_R016",
+      "joint_early_over_late": 5.329624260773588,
+      "joint_peak_from_first_packet_s": 1.52,
+      "video_coarse_motion_span_from_first_frame_s": [
+        1.2,
+        2.8
+      ],
+      "nominal_relative_axis_peak_within_span": true,
+      "video_late_gross_movement_seen": false,
+      "absolute_csi_video_offset_determined": false
+    }
+  ],
+  "n": 30,
+  "joint_early_greater_count": 30,
+  "nominal_peak_within_span_count": 30,
+  "interpretation": "Exploratory coarse-stage comparison only. CSI-first-packet and video-first-frame zeros are not calibrated. Peak-in-span counts use each relative axis without alignment, are not temporal accuracy, and do not measure a true cross-modal offset. Video brackets are assistant contact-sheet observations, not independent human annotations.",
+  "source_video_review": "source-ref/report-0004"
+}

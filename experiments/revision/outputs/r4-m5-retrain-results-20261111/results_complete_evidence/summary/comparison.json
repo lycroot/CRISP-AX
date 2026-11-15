@@ -1,0 +1,4460 @@
+{
+  "status": {
+    "complete": true,
+    "completed": 105,
+    "expected": 105,
+    "missing": []
+  },
+  "runs": [
+    {
+      "run_id": "in_domain_cnn2d/seed_2026",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 1216,
+      "old_all_test": {
+        "accuracy": 0.7755937755937756,
+        "balanced_accuracy": 0.8309146116721087,
+        "macro_f1": 0.8084918782117471,
+        "weighted_f1": 0.771754412744817
+      },
+      "old_clean_test": {
+        "accuracy": 0.7771381578947368,
+        "balanced_accuracy": 0.831923193372868,
+        "macro_f1": 0.8101342674491451,
+        "weighted_f1": 0.773256576589115
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.803453947368421,
+        "balanced_accuracy": 0.8647288557527002,
+        "macro_f1": 0.8433998683868762,
+        "weighted_f1": 0.7969059730005557
+      },
+      "retraining_delta_pp": {
+        "accuracy": 2.631578947368418,
+        "balanced_accuracy": 3.280566237983218,
+        "macro_f1": 3.326560093773112,
+        "weighted_f1": 2.3649396411440704
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 2.7860171774645393,
+        "balanced_accuracy": 3.3814244080591527,
+        "macro_f1": 3.4907990175129133,
+        "weighted_f1": 2.5151560255738614
+      }
+    },
+    {
+      "run_id": "in_domain_cnn2d/seed_2027",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 1219,
+      "old_all_test": {
+        "accuracy": 0.7755937755937756,
+        "balanced_accuracy": 0.8358884003808047,
+        "macro_f1": 0.8194610541129735,
+        "weighted_f1": 0.7762205316905759
+      },
+      "old_clean_test": {
+        "accuracy": 0.7760459392945037,
+        "balanced_accuracy": 0.8369439282497574,
+        "macro_f1": 0.8203195358517765,
+        "weighted_f1": 0.7766944351508159
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.7579983593109105,
+        "balanced_accuracy": 0.8328442282546854,
+        "macro_f1": 0.7990091495021275,
+        "weighted_f1": 0.7551318999027047
+      },
+      "retraining_delta_pp": {
+        "accuracy": -1.8047579983593187,
+        "balanced_accuracy": -0.40996999950719815,
+        "macro_f1": -2.131038634964899,
+        "weighted_f1": -2.1562535248111248
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -1.7595416282865095,
+        "balanced_accuracy": -0.30441721261192933,
+        "macro_f1": -2.0451904610846006,
+        "weighted_f1": -2.1088631787871237
+      }
+    },
+    {
+      "run_id": "in_domain_cnn2d/seed_2028",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 1220,
+      "old_all_test": {
+        "accuracy": 0.7592137592137592,
+        "balanced_accuracy": 0.832162466815719,
+        "macro_f1": 0.8180342265189603,
+        "weighted_f1": 0.7634430570362771
+      },
+      "old_clean_test": {
+        "accuracy": 0.759016393442623,
+        "balanced_accuracy": 0.8320784332022736,
+        "macro_f1": 0.8178658763506101,
+        "weighted_f1": 0.7632568854514113
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.8114754098360656,
+        "balanced_accuracy": 0.8719843816441343,
+        "macro_f1": 0.8531341171837049,
+        "weighted_f1": 0.8117504060264836
+      },
+      "retraining_delta_pp": {
+        "accuracy": 5.245901639344264,
+        "balanced_accuracy": 3.9905948441860684,
+        "macro_f1": 3.5268240833094766,
+        "weighted_f1": 4.849352057507228
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 5.226165062230637,
+        "balanced_accuracy": 3.982191482841524,
+        "macro_f1": 3.5099890664744615,
+        "weighted_f1": 4.83073489902065
+      }
+    },
+    {
+      "run_id": "in_domain_cnn2d/seed_2029",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 1217,
+      "old_all_test": {
+        "accuracy": 0.7772317772317773,
+        "balanced_accuracy": 0.8469835964677346,
+        "macro_f1": 0.8226420219625362,
+        "weighted_f1": 0.7752337869303336
+      },
+      "old_clean_test": {
+        "accuracy": 0.7781429745275267,
+        "balanced_accuracy": 0.8475566557794826,
+        "macro_f1": 0.8236363129749227,
+        "weighted_f1": 0.7760942927674801
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.7173377156943304,
+        "balanced_accuracy": 0.8066018463353953,
+        "macro_f1": 0.7780285994071504,
+        "weighted_f1": 0.7156622063825266
+      },
+      "retraining_delta_pp": {
+        "accuracy": -6.080525883319632,
+        "balanced_accuracy": -4.095480944408725,
+        "macro_f1": -4.560771356777227,
+        "weighted_f1": -6.043208638495345
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -5.989406153744692,
+        "balanced_accuracy": -4.038175013233925,
+        "macro_f1": -4.461342255538581,
+        "weighted_f1": -5.957158054780698
+      }
+    },
+    {
+      "run_id": "in_domain_cnn2d/seed_2030",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 1218,
+      "old_all_test": {
+        "accuracy": 0.7911547911547911,
+        "balanced_accuracy": 0.8508609943086061,
+        "macro_f1": 0.8226350434110202,
+        "weighted_f1": 0.7872985378482242
+      },
+      "old_clean_test": {
+        "accuracy": 0.7906403940886699,
+        "balanced_accuracy": 0.850751328676549,
+        "macro_f1": 0.8223246058662704,
+        "weighted_f1": 0.7868049727261963
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.7832512315270936,
+        "balanced_accuracy": 0.849448474870092,
+        "macro_f1": 0.8249855765615343,
+        "weighted_f1": 0.7869183336261315
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.738916256157629,
+        "balanced_accuracy": -0.1302853806457005,
+        "macro_f1": 0.2660970695263831,
+        "weighted_f1": 0.011336089993518872
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.790355962769751,
+        "balanced_accuracy": -0.14125194385140594,
+        "macro_f1": 0.23505331505140337,
+        "weighted_f1": -0.03802042220927282
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P01_val_P02",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 701,
+      "old_all_test": {
+        "accuracy": 0.3561253561253561,
+        "balanced_accuracy": 0.4149907967736309,
+        "macro_f1": 0.3331551382261718,
+        "weighted_f1": 0.3122772427926409
+      },
+      "old_clean_test": {
+        "accuracy": 0.35520684736091296,
+        "balanced_accuracy": 0.41472327403419795,
+        "macro_f1": 0.3328558584555264,
+        "weighted_f1": 0.311436644058454
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.340941512125535,
+        "balanced_accuracy": 0.38093335970785747,
+        "macro_f1": 0.3622575143417691,
+        "weighted_f1": 0.33782621990909134
+      },
+      "retraining_delta_pp": {
+        "accuracy": -1.4265335235377985,
+        "balanced_accuracy": -3.3789914326340487,
+        "macro_f1": 2.9401655886242715,
+        "weighted_f1": 2.638957585063734
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -1.5183843999821145,
+        "balanced_accuracy": -3.405743706577341,
+        "macro_f1": 2.9102376115597295,
+        "weighted_f1": 2.5548977116450433
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P02_val_P03",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 695,
+      "old_all_test": {
+        "accuracy": 0.30071942446043165,
+        "balanced_accuracy": 0.3604636591478697,
+        "macro_f1": 0.317789328347695,
+        "weighted_f1": 0.28989663733059223
+      },
+      "old_clean_test": {
+        "accuracy": 0.30071942446043165,
+        "balanced_accuracy": 0.3604636591478697,
+        "macro_f1": 0.317789328347695,
+        "weighted_f1": 0.28989663733059223
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.3064748201438849,
+        "balanced_accuracy": 0.36570593149540515,
+        "macro_f1": 0.28567041120315084,
+        "weighted_f1": 0.2559630406731063
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.5755395683453235,
+        "balanced_accuracy": 0.5242272347535437,
+        "macro_f1": -3.211891714454418,
+        "weighted_f1": -3.3933596657485907
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.5755395683453235,
+        "balanced_accuracy": 0.5242272347535437,
+        "macro_f1": -3.211891714454418,
+        "weighted_f1": -3.3933596657485907
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P03_val_P04",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 688,
+      "old_all_test": {
+        "accuracy": 0.3753623188405797,
+        "balanced_accuracy": 0.33055555555555555,
+        "macro_f1": 0.3137147481212241,
+        "weighted_f1": 0.34975711529762016
+      },
+      "old_clean_test": {
+        "accuracy": 0.375,
+        "balanced_accuracy": 0.33053537799300514,
+        "macro_f1": 0.31351077654198595,
+        "weighted_f1": 0.34965505168315686
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.32703488372093026,
+        "balanced_accuracy": 0.332560555880252,
+        "macro_f1": 0.29622917867620446,
+        "weighted_f1": 0.29040536189188554
+      },
+      "retraining_delta_pp": {
+        "accuracy": -4.796511627906974,
+        "balanced_accuracy": 0.20251778872468762,
+        "macro_f1": -1.7281597865781484,
+        "weighted_f1": -5.924968979127132
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -4.832743511964943,
+        "balanced_accuracy": 0.2005000324696471,
+        "macro_f1": -1.748556944501961,
+        "weighted_f1": -5.935175340573462
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P04_val_P05",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.3904208998548621,
+        "balanced_accuracy": 0.3967483538473777,
+        "macro_f1": 0.3768292040506923,
+        "weighted_f1": 0.3900579525258885
+      },
+      "old_clean_test": {
+        "accuracy": 0.3904208998548621,
+        "balanced_accuracy": 0.3967483538473777,
+        "macro_f1": 0.3768292040506923,
+        "weighted_f1": 0.3900579525258885
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.5312046444121916,
+        "balanced_accuracy": 0.5684104546735934,
+        "macro_f1": 0.5089922715979402,
+        "weighted_f1": 0.5064076164290379
+      },
+      "retraining_delta_pp": {
+        "accuracy": 14.07837445573295,
+        "balanced_accuracy": 17.166210082621568,
+        "macro_f1": 13.216306754724794,
+        "weighted_f1": 11.634966390314938
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 14.07837445573295,
+        "balanced_accuracy": 17.166210082621568,
+        "macro_f1": 13.216306754724794,
+        "weighted_f1": 11.634966390314938
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P05_val_P06",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.4005805515239477,
+        "balanced_accuracy": 0.40793650793650793,
+        "macro_f1": 0.3536999830878134,
+        "weighted_f1": 0.37380230088344374
+      },
+      "old_clean_test": {
+        "accuracy": 0.4005805515239477,
+        "balanced_accuracy": 0.40793650793650793,
+        "macro_f1": 0.3536999830878134,
+        "weighted_f1": 0.37380230088344374
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.432510885341074,
+        "balanced_accuracy": 0.4503968253968254,
+        "macro_f1": 0.39723884975026336,
+        "weighted_f1": 0.41301446760506266
+      },
+      "retraining_delta_pp": {
+        "accuracy": 3.193033381712629,
+        "balanced_accuracy": 4.246031746031748,
+        "macro_f1": 4.3538866662449935,
+        "weighted_f1": 3.9212166721618926
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 3.193033381712629,
+        "balanced_accuracy": 4.246031746031748,
+        "macro_f1": 4.3538866662449935,
+        "weighted_f1": 3.9212166721618926
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P06_val_P07",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 691,
+      "old_all_test": {
+        "accuracy": 0.4329004329004329,
+        "balanced_accuracy": 0.4517409114183307,
+        "macro_f1": 0.4048125673049726,
+        "weighted_f1": 0.3913426022935506
+      },
+      "old_clean_test": {
+        "accuracy": 0.4341534008683068,
+        "balanced_accuracy": 0.4540450588837685,
+        "macro_f1": 0.40623353443688204,
+        "weighted_f1": 0.3922217061991972
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.3342981186685962,
+        "balanced_accuracy": 0.3749103942652329,
+        "macro_f1": 0.2889663929372941,
+        "weighted_f1": 0.27479431356616957
+      },
+      "retraining_delta_pp": {
+        "accuracy": -9.985528219971057,
+        "balanced_accuracy": -7.913466461853558,
+        "macro_f1": -11.726714149958795,
+        "weighted_f1": -11.742739263302765
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -9.860231423183668,
+        "balanced_accuracy": -7.68305171530978,
+        "macro_f1": -11.584617436767852,
+        "weighted_f1": -11.654828872738104
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P07_val_P08",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 692,
+      "old_all_test": {
+        "accuracy": 0.29624277456647397,
+        "balanced_accuracy": 0.26272104099477633,
+        "macro_f1": 0.22069115099803444,
+        "weighted_f1": 0.26201214645410725
+      },
+      "old_clean_test": {
+        "accuracy": 0.29624277456647397,
+        "balanced_accuracy": 0.26272104099477633,
+        "macro_f1": 0.22069115099803444,
+        "weighted_f1": 0.26201214645410725
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.26878612716763006,
+        "balanced_accuracy": 0.24966951167945867,
+        "macro_f1": 0.19966080835753014,
+        "weighted_f1": 0.2453316153447468
+      },
+      "retraining_delta_pp": {
+        "accuracy": -2.7456647398843903,
+        "balanced_accuracy": -1.3051529315317667,
+        "macro_f1": -2.1030342640504296,
+        "weighted_f1": -1.6680531109360464
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -2.7456647398843903,
+        "balanced_accuracy": -1.3051529315317667,
+        "macro_f1": -2.1030342640504296,
+        "weighted_f1": -1.6680531109360464
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P08_val_P09",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 705,
+      "old_all_test": {
+        "accuracy": 0.5238095238095238,
+        "balanced_accuracy": 0.5840000939472372,
+        "macro_f1": 0.5508870031046821,
+        "weighted_f1": 0.5191140896620917
+      },
+      "old_clean_test": {
+        "accuracy": 0.526241134751773,
+        "balanced_accuracy": 0.5851184497799755,
+        "macro_f1": 0.5528218583761924,
+        "weighted_f1": 0.5216176895877962
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.48936170212765956,
+        "balanced_accuracy": 0.5374010619354496,
+        "macro_f1": 0.5150998194103366,
+        "weighted_f1": 0.4896028614700472
+      },
+      "retraining_delta_pp": {
+        "accuracy": -3.6879432624113475,
+        "balanced_accuracy": -4.7717387844525945,
+        "macro_f1": -3.7722038965855798,
+        "weighted_f1": -3.2014828117748975
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -3.4447821681864275,
+        "balanced_accuracy": -4.659903201178761,
+        "macro_f1": -3.5787183694345526,
+        "weighted_f1": -2.951122819204449
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P09_val_P10",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 700,
+      "old_all_test": {
+        "accuracy": 0.37464387464387466,
+        "balanced_accuracy": 0.4009177018242516,
+        "macro_f1": 0.32311169326428585,
+        "weighted_f1": 0.32734550023733383
+      },
+      "old_clean_test": {
+        "accuracy": 0.3757142857142857,
+        "balanced_accuracy": 0.40125783787867336,
+        "macro_f1": 0.3237636488851856,
+        "weighted_f1": 0.32852175839825193
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.35285714285714287,
+        "balanced_accuracy": 0.3917449405286528,
+        "macro_f1": 0.33398294207044216,
+        "weighted_f1": 0.32470314703829073
+      },
+      "retraining_delta_pp": {
+        "accuracy": -2.2857142857142856,
+        "balanced_accuracy": -0.9512897350020588,
+        "macro_f1": 1.021929318525655,
+        "weighted_f1": -0.3818611359961199
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -2.1786731786731792,
+        "balanced_accuracy": -0.9172761295598852,
+        "macro_f1": 1.0871248806156308,
+        "weighted_f1": -0.26423531990431015
+      }
+    },
+    {
+      "run_id": "loso_cnn2d/test_P10_val_P01",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "clean_test_n": 693,
+      "old_all_test": {
+        "accuracy": 0.41354466858789624,
+        "balanced_accuracy": 0.3706995684374327,
+        "macro_f1": 0.31660907187770293,
+        "weighted_f1": 0.36916549781049074
+      },
+      "old_clean_test": {
+        "accuracy": 0.41414141414141414,
+        "balanced_accuracy": 0.3707875346584038,
+        "macro_f1": 0.31676268170873206,
+        "weighted_f1": 0.3696919976987183
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.4054834054834055,
+        "balanced_accuracy": 0.35471534293865314,
+        "macro_f1": 0.30563739781204674,
+        "weighted_f1": 0.34003461648970496
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.8658008658008642,
+        "balanced_accuracy": -1.6072191719750661,
+        "macro_f1": -1.1125283896685323,
+        "weighted_f1": -2.9657381209013343
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.8061263104490735,
+        "balanced_accuracy": -1.5984225498779536,
+        "macro_f1": -1.097167406565619,
+        "weighted_f1": -2.9130881320785784
+      }
+    },
+    {
+      "run_id": "in_domain_resnet18/seed_2026",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 1216,
+      "old_all_test": {
+        "accuracy": 0.9524979524979525,
+        "balanced_accuracy": 0.9592364875520449,
+        "macro_f1": 0.9538130885606294,
+        "weighted_f1": 0.9525149781524802
+      },
+      "old_clean_test": {
+        "accuracy": 0.953125,
+        "balanced_accuracy": 0.9595664595400654,
+        "macro_f1": 0.9541494778356316,
+        "weighted_f1": 0.9531446454863022
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9514802631578947,
+        "balanced_accuracy": 0.9615504073833803,
+        "macro_f1": 0.9567545170022481,
+        "weighted_f1": 0.9514027369533162
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.164473684210531,
+        "balanced_accuracy": 0.19839478433149038,
+        "macro_f1": 0.2605039166616474,
+        "weighted_f1": -0.17419085329859474
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.1017689340057859,
+        "balanced_accuracy": 0.23139198313353315,
+        "macro_f1": 0.294142844161871,
+        "weighted_f1": -0.11122411991639769
+      }
+    },
+    {
+      "run_id": "in_domain_resnet18/seed_2027",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 1219,
+      "old_all_test": {
+        "accuracy": 0.9574119574119574,
+        "balanced_accuracy": 0.9606649111221971,
+        "macro_f1": 0.9593280291967139,
+        "weighted_f1": 0.9569852186810702
+      },
+      "old_clean_test": {
+        "accuracy": 0.9573420836751435,
+        "balanced_accuracy": 0.9605754674828918,
+        "macro_f1": 0.9592728417389617,
+        "weighted_f1": 0.9569141184920293
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9762100082034455,
+        "balanced_accuracy": 0.9783180499871863,
+        "macro_f1": 0.9786910441821952,
+        "weighted_f1": 0.9761711531761129
+      },
+      "retraining_delta_pp": {
+        "accuracy": 1.8867924528301994,
+        "balanced_accuracy": 1.7742582504294502,
+        "macro_f1": 1.9418202443233556,
+        "weighted_f1": 1.9257034684083574
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 1.8798050791488108,
+        "balanced_accuracy": 1.7653138864989204,
+        "macro_f1": 1.936301498548132,
+        "weighted_f1": 1.918593449504269
+      }
+    },
+    {
+      "run_id": "in_domain_resnet18/seed_2028",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 1220,
+      "old_all_test": {
+        "accuracy": 0.9721539721539721,
+        "balanced_accuracy": 0.9746816416242005,
+        "macro_f1": 0.9738665783390078,
+        "weighted_f1": 0.972099313359154
+      },
+      "old_clean_test": {
+        "accuracy": 0.9729508196721312,
+        "balanced_accuracy": 0.9759981682348446,
+        "macro_f1": 0.9748485401413569,
+        "weighted_f1": 0.9729150605543062
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9762295081967213,
+        "balanced_accuracy": 0.9792056171289722,
+        "macro_f1": 0.9790965196787821,
+        "weighted_f1": 0.9761491043078968
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.3278688524590123,
+        "balanced_accuracy": 0.3207448894127607,
+        "macro_f1": 0.4247979537425173,
+        "weighted_f1": 0.32340437535905986
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.40755360427491283,
+        "balanced_accuracy": 0.45239755047717933,
+        "macro_f1": 0.522994133977428,
+        "weighted_f1": 0.4049790948742804
+      }
+    },
+    {
+      "run_id": "in_domain_resnet18/seed_2029",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 1217,
+      "old_all_test": {
+        "accuracy": 0.972972972972973,
+        "balanced_accuracy": 0.9748705998671161,
+        "macro_f1": 0.972908539383417,
+        "weighted_f1": 0.9729392156054861
+      },
+      "old_clean_test": {
+        "accuracy": 0.9728841413311422,
+        "balanced_accuracy": 0.9748597126101061,
+        "macro_f1": 0.9728374632147799,
+        "weighted_f1": 0.9728510906496792
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9728841413311422,
+        "balanced_accuracy": 0.9733029538441388,
+        "macro_f1": 0.9734530214688674,
+        "weighted_f1": 0.9728393671598803
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": -0.1556758765967281,
+        "macro_f1": 0.06155582540874338,
+        "weighted_f1": -0.0011723489798942666
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.008883164183082215,
+        "balanced_accuracy": -0.15676460229773204,
+        "macro_f1": 0.05444820854503263,
+        "weighted_f1": -0.00998484456058435
+      }
+    },
+    {
+      "run_id": "in_domain_resnet18/seed_2030",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 1218,
+      "old_all_test": {
+        "accuracy": 0.9705159705159705,
+        "balanced_accuracy": 0.9703418483449944,
+        "macro_f1": 0.9701562818935362,
+        "weighted_f1": 0.9705240749274429
+      },
+      "old_clean_test": {
+        "accuracy": 0.9704433497536946,
+        "balanced_accuracy": 0.9702694950505156,
+        "macro_f1": 0.9700671615551366,
+        "weighted_f1": 0.9704522594528734
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9638752052545156,
+        "balanced_accuracy": 0.9658294613683313,
+        "macro_f1": 0.9629492935669877,
+        "weighted_f1": 0.9639448609011274
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.6568144499178974,
+        "balanced_accuracy": -0.44400336821843744,
+        "macro_f1": -0.7117867988148951,
+        "weighted_f1": -0.650739855174598
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.6640765261454851,
+        "balanced_accuracy": -0.45123869766631186,
+        "macro_f1": -0.7206988326548536,
+        "weighted_f1": -0.657921402631545
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P01_val_P02",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 701,
+      "old_all_test": {
+        "accuracy": 0.4586894586894587,
+        "balanced_accuracy": 0.43590302746408743,
+        "macro_f1": 0.4362760584784939,
+        "weighted_f1": 0.42275235214439605
+      },
+      "old_clean_test": {
+        "accuracy": 0.4593437945791726,
+        "balanced_accuracy": 0.4364202380936576,
+        "macro_f1": 0.4366440797027316,
+        "weighted_f1": 0.42307772376925934
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.38944365192582026,
+        "balanced_accuracy": 0.46073227229572694,
+        "macro_f1": 0.43874409713696927,
+        "weighted_f1": 0.38905091262228064
+      },
+      "retraining_delta_pp": {
+        "accuracy": -6.990014265335237,
+        "balanced_accuracy": 2.431203420206934,
+        "macro_f1": 0.21000174342376554,
+        "weighted_f1": -3.4026811146978697
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -6.9245806763638456,
+        "balanced_accuracy": 2.4829244831639508,
+        "macro_f1": 0.2468038658475391,
+        "weighted_f1": -3.3701439522115404
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P02_val_P03",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 695,
+      "old_all_test": {
+        "accuracy": 0.33525179856115106,
+        "balanced_accuracy": 0.39062238930659987,
+        "macro_f1": 0.33189673938594594,
+        "weighted_f1": 0.3244928956993544
+      },
+      "old_clean_test": {
+        "accuracy": 0.33525179856115106,
+        "balanced_accuracy": 0.39062238930659987,
+        "macro_f1": 0.33189673938594594,
+        "weighted_f1": 0.3244928956993544
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.27482014388489207,
+        "balanced_accuracy": 0.3260442773600668,
+        "macro_f1": 0.26728972678011415,
+        "weighted_f1": 0.2564441475057214
+      },
+      "retraining_delta_pp": {
+        "accuracy": -6.043165467625899,
+        "balanced_accuracy": -6.457811194653306,
+        "macro_f1": -6.460701260583179,
+        "weighted_f1": -6.804874819363299
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -6.043165467625899,
+        "balanced_accuracy": -6.457811194653306,
+        "macro_f1": -6.460701260583179,
+        "weighted_f1": -6.804874819363299
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P03_val_P04",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 688,
+      "old_all_test": {
+        "accuracy": 0.47246376811594204,
+        "balanced_accuracy": 0.5035714285714287,
+        "macro_f1": 0.4375162431602755,
+        "weighted_f1": 0.4268007735891069
+      },
+      "old_clean_test": {
+        "accuracy": 0.47238372093023256,
+        "balanced_accuracy": 0.5034301856335756,
+        "macro_f1": 0.43742051632994805,
+        "weighted_f1": 0.42721306952503785
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.5334302325581395,
+        "balanced_accuracy": 0.5391041162227602,
+        "macro_f1": 0.5030030153066788,
+        "weighted_f1": 0.5122522984720335
+      },
+      "retraining_delta_pp": {
+        "accuracy": 6.104651162790692,
+        "balanced_accuracy": 3.5673930589184666,
+        "macro_f1": 6.558249897673074,
+        "weighted_f1": 8.503922894699562
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 6.096646444219744,
+        "balanced_accuracy": 3.553268765133155,
+        "macro_f1": 6.54867721464033,
+        "weighted_f1": 8.545152488292656
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P04_val_P05",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.43686502177068215,
+        "balanced_accuracy": 0.45817505648528883,
+        "macro_f1": 0.4239277252009258,
+        "weighted_f1": 0.4223734860984133
+      },
+      "old_clean_test": {
+        "accuracy": 0.43686502177068215,
+        "balanced_accuracy": 0.45817505648528883,
+        "macro_f1": 0.4239277252009258,
+        "weighted_f1": 0.4223734860984133
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.5312046444121916,
+        "balanced_accuracy": 0.47725758144763036,
+        "macro_f1": 0.4445746136321302,
+        "weighted_f1": 0.4893535284712392
+      },
+      "retraining_delta_pp": {
+        "accuracy": 9.433962264150948,
+        "balanced_accuracy": 1.908252496234153,
+        "macro_f1": 2.0646888431204378,
+        "weighted_f1": 6.69800423728259
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 9.433962264150948,
+        "balanced_accuracy": 1.908252496234153,
+        "macro_f1": 2.0646888431204378,
+        "weighted_f1": 6.69800423728259
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P05_val_P06",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.49782293178519593,
+        "balanced_accuracy": 0.47110016420361245,
+        "macro_f1": 0.4519410366823397,
+        "weighted_f1": 0.5009543677148707
+      },
+      "old_clean_test": {
+        "accuracy": 0.49782293178519593,
+        "balanced_accuracy": 0.47110016420361245,
+        "macro_f1": 0.4519410366823397,
+        "weighted_f1": 0.5009543677148707
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.5616835994194485,
+        "balanced_accuracy": 0.5080870279146142,
+        "macro_f1": 0.5060685362916283,
+        "weighted_f1": 0.5719773709493552
+      },
+      "retraining_delta_pp": {
+        "accuracy": 6.386066763425252,
+        "balanced_accuracy": 3.6986863711001794,
+        "macro_f1": 5.412749960928859,
+        "weighted_f1": 7.102300323448452
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 6.386066763425252,
+        "balanced_accuracy": 3.6986863711001794,
+        "macro_f1": 5.412749960928859,
+        "weighted_f1": 7.102300323448452
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P06_val_P07",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 691,
+      "old_all_test": {
+        "accuracy": 0.33766233766233766,
+        "balanced_accuracy": 0.3618663594470046,
+        "macro_f1": 0.36337853730657166,
+        "weighted_f1": 0.35283673481901423
+      },
+      "old_clean_test": {
+        "accuracy": 0.3357452966714906,
+        "balanced_accuracy": 0.3618663594470046,
+        "macro_f1": 0.3628603033363847,
+        "weighted_f1": 0.35106000146207106
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.3878437047756874,
+        "balanced_accuracy": 0.41150793650793654,
+        "macro_f1": 0.36754174325444716,
+        "weighted_f1": 0.3683198660392526
+      },
+      "retraining_delta_pp": {
+        "accuracy": 5.2098408104196805,
+        "balanced_accuracy": 4.964157706093192,
+        "macro_f1": 0.4681439918062469,
+        "weighted_f1": 1.7259864577181538
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 5.018136711334975,
+        "balanced_accuracy": 4.964157706093192,
+        "macro_f1": 0.41632059478755035,
+        "weighted_f1": 1.5483131220238366
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P07_val_P08",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 692,
+      "old_all_test": {
+        "accuracy": 0.5043352601156069,
+        "balanced_accuracy": 0.4373134657099403,
+        "macro_f1": 0.38751701160345636,
+        "weighted_f1": 0.4480304454020085
+      },
+      "old_clean_test": {
+        "accuracy": 0.5043352601156069,
+        "balanced_accuracy": 0.4373134657099403,
+        "macro_f1": 0.38751701160345636,
+        "weighted_f1": 0.4480304454020085
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.3786127167630058,
+        "balanced_accuracy": 0.36382210886023986,
+        "macro_f1": 0.2947961820367429,
+        "weighted_f1": 0.30455195340741226
+      },
+      "retraining_delta_pp": {
+        "accuracy": -12.572254335260114,
+        "balanced_accuracy": -7.349135684970043,
+        "macro_f1": -9.272082956671346,
+        "weighted_f1": -14.347849199459622
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -12.572254335260114,
+        "balanced_accuracy": -7.349135684970043,
+        "macro_f1": -9.272082956671346,
+        "weighted_f1": -14.347849199459622
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P08_val_P09",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 705,
+      "old_all_test": {
+        "accuracy": 0.22128851540616246,
+        "balanced_accuracy": 0.18856772953006282,
+        "macro_f1": 0.17212668711468912,
+        "weighted_f1": 0.22189444557541715
+      },
+      "old_clean_test": {
+        "accuracy": 0.2198581560283688,
+        "balanced_accuracy": 0.18684751833596705,
+        "macro_f1": 0.1707194023835768,
+        "weighted_f1": 0.21995531595658166
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.4723404255319149,
+        "balanced_accuracy": 0.46064420081180196,
+        "macro_f1": 0.41110578183657415,
+        "weighted_f1": 0.43058331155131263
+      },
+      "retraining_delta_pp": {
+        "accuracy": 25.248226950354614,
+        "balanced_accuracy": 27.37966824758349,
+        "macro_f1": 24.038637945299733,
+        "weighted_f1": 21.062799559473095
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 25.105191012575247,
+        "balanced_accuracy": 27.207647128173917,
+        "macro_f1": 23.897909472188502,
+        "weighted_f1": 20.868886597589547
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P09_val_P10",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 700,
+      "old_all_test": {
+        "accuracy": 0.4928774928774929,
+        "balanced_accuracy": 0.43377299800583025,
+        "macro_f1": 0.4113332429650554,
+        "weighted_f1": 0.45728184885873313
+      },
+      "old_clean_test": {
+        "accuracy": 0.4942857142857143,
+        "balanced_accuracy": 0.4342832020874629,
+        "macro_f1": 0.41221230609845366,
+        "weighted_f1": 0.458965092611057
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.37857142857142856,
+        "balanced_accuracy": 0.34544485694859645,
+        "macro_f1": 0.31230396361957585,
+        "weighted_f1": 0.35052162714061336
+      },
+      "retraining_delta_pp": {
+        "accuracy": -11.571428571428571,
+        "balanced_accuracy": -8.883834513886645,
+        "macro_f1": -9.990834247887781,
+        "weighted_f1": -10.844346547044365
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -11.430606430606433,
+        "balanced_accuracy": -8.83281410572338,
+        "macro_f1": -9.902927934547956,
+        "weighted_f1": -10.676022171811978
+      }
+    },
+    {
+      "run_id": "loso_resnet18/test_P10_val_P01",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "clean_test_n": 693,
+      "old_all_test": {
+        "accuracy": 0.41930835734870314,
+        "balanced_accuracy": 0.3664741978687069,
+        "macro_f1": 0.29648489340615863,
+        "weighted_f1": 0.3493706021240492
+      },
+      "old_clean_test": {
+        "accuracy": 0.4184704184704185,
+        "balanced_accuracy": 0.3647148734492839,
+        "macro_f1": 0.2944300376927663,
+        "weighted_f1": 0.3480788889526645
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.49206349206349204,
+        "balanced_accuracy": 0.5200667459558874,
+        "macro_f1": 0.4781321499960893,
+        "weighted_f1": 0.4570953715717405
+      },
+      "retraining_delta_pp": {
+        "accuracy": 7.359307359307355,
+        "balanced_accuracy": 15.535187250660353,
+        "macro_f1": 18.370211230332295,
+        "weighted_f1": 10.901648261907603
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 7.27551347147889,
+        "balanced_accuracy": 15.359254808718054,
+        "macro_f1": 18.164725658993063,
+        "weighted_f1": 10.772476944769133
+      }
+    },
+    {
+      "run_id": "in_domain_bilstm/seed_2026",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 1216,
+      "old_all_test": {
+        "accuracy": 0.918918918918919,
+        "balanced_accuracy": 0.9397067007143229,
+        "macro_f1": 0.9290069735395113,
+        "weighted_f1": 0.9194034182811466
+      },
+      "old_clean_test": {
+        "accuracy": 0.9185855263157895,
+        "balanced_accuracy": 0.9396148803871294,
+        "macro_f1": 0.9288528388407727,
+        "weighted_f1": 0.919081155030695
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9555921052631579,
+        "balanced_accuracy": 0.9636909129503272,
+        "macro_f1": 0.9566515031202696,
+        "weighted_f1": 0.9557012151636253
+      },
+      "retraining_delta_pp": {
+        "accuracy": 3.7006578947368363,
+        "balanced_accuracy": 2.407603256319779,
+        "macro_f1": 2.7798664279496843,
+        "weighted_f1": 3.6620060132930288
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 3.6673186344238884,
+        "balanced_accuracy": 2.398421223600422,
+        "macro_f1": 2.764452958075825,
+        "weighted_f1": 3.6297796882478695
+      }
+    },
+    {
+      "run_id": "in_domain_bilstm/seed_2027",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 1219,
+      "old_all_test": {
+        "accuracy": 0.9508599508599509,
+        "balanced_accuracy": 0.9579230502211742,
+        "macro_f1": 0.9530347574724857,
+        "weighted_f1": 0.9512620310654224
+      },
+      "old_clean_test": {
+        "accuracy": 0.9507793273174734,
+        "balanced_accuracy": 0.9577694691341154,
+        "macro_f1": 0.9529288631639609,
+        "weighted_f1": 0.9511800594056853
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9655455291222313,
+        "balanced_accuracy": 0.9676087468058695,
+        "macro_f1": 0.9658217152107353,
+        "weighted_f1": 0.9657455723618152
+      },
+      "retraining_delta_pp": {
+        "accuracy": 1.4766201804757961,
+        "balanced_accuracy": 0.9839277671754076,
+        "macro_f1": 1.2892852046774483,
+        "weighted_f1": 1.4565512956129956
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 1.4685578262280452,
+        "balanced_accuracy": 0.9685696584695314,
+        "macro_f1": 1.2786957738249671,
+        "weighted_f1": 1.4483541296392843
+      }
+    },
+    {
+      "run_id": "in_domain_bilstm/seed_2028",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 1220,
+      "old_all_test": {
+        "accuracy": 0.954954954954955,
+        "balanced_accuracy": 0.9619893500136155,
+        "macro_f1": 0.9565504622290523,
+        "weighted_f1": 0.9553274436524267
+      },
+      "old_clean_test": {
+        "accuracy": 0.9557377049180328,
+        "balanced_accuracy": 0.963277865419778,
+        "macro_f1": 0.9578809823251999,
+        "weighted_f1": 0.9561428839497683
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.95,
+        "balanced_accuracy": 0.9550411789408679,
+        "macro_f1": 0.9485195182741031,
+        "weighted_f1": 0.9504441126243517
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.5737704918032827,
+        "balanced_accuracy": -0.8236686478910071,
+        "macro_f1": -0.9361464051096835,
+        "weighted_f1": -0.569877132541663
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.49549549549550154,
+        "balanced_accuracy": -0.6948171072747589,
+        "macro_f1": -0.8030943954949188,
+        "weighted_f1": -0.4883331028075033
+      }
+    },
+    {
+      "run_id": "in_domain_bilstm/seed_2029",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 1217,
+      "old_all_test": {
+        "accuracy": 0.9271089271089271,
+        "balanced_accuracy": 0.9429915457757987,
+        "macro_f1": 0.9328856457308756,
+        "weighted_f1": 0.9281626302136224
+      },
+      "old_clean_test": {
+        "accuracy": 0.9276910435497124,
+        "balanced_accuracy": 0.9433084119194286,
+        "macro_f1": 0.9332734243198944,
+        "weighted_f1": 0.9287500634883546
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9383730484798686,
+        "balanced_accuracy": 0.9479796779752208,
+        "macro_f1": 0.9436546177978514,
+        "weighted_f1": 0.9386771378624185
+      },
+      "retraining_delta_pp": {
+        "accuracy": 1.0682004930156141,
+        "balanced_accuracy": 0.4671266055792156,
+        "macro_f1": 1.0381193477957074,
+        "weighted_f1": 0.9927074374063816
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 1.126412137094146,
+        "balanced_accuracy": 0.49881321994220684,
+        "macro_f1": 1.0768972066975802,
+        "weighted_f1": 1.0514507648796023
+      }
+    },
+    {
+      "run_id": "in_domain_bilstm/seed_2030",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 1218,
+      "old_all_test": {
+        "accuracy": 0.9385749385749386,
+        "balanced_accuracy": 0.9434635838859119,
+        "macro_f1": 0.9415806100274826,
+        "weighted_f1": 0.9386926504289667
+      },
+      "old_clean_test": {
+        "accuracy": 0.9384236453201971,
+        "balanced_accuracy": 0.9433803433344232,
+        "macro_f1": 0.9414700524887147,
+        "weighted_f1": 0.9385427468697861
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9293924466338259,
+        "balanced_accuracy": 0.9409962153134549,
+        "macro_f1": 0.9377645455620962,
+        "weighted_f1": 0.9301397710661502
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.9031198686371145,
+        "balanced_accuracy": -0.23841280209683235,
+        "macro_f1": -0.3705506926618529,
+        "weighted_f1": -0.8402975803635915
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.9182491941112647,
+        "balanced_accuracy": -0.2467368572456996,
+        "macro_f1": -0.3816064465386404,
+        "weighted_f1": -0.8552879362816457
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P01_val_P02",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 701,
+      "old_all_test": {
+        "accuracy": 0.25925925925925924,
+        "balanced_accuracy": 0.25895725018708887,
+        "macro_f1": 0.22369248952356338,
+        "weighted_f1": 0.21765317563118888
+      },
+      "old_clean_test": {
+        "accuracy": 0.25962910128388017,
+        "balanced_accuracy": 0.25896616761173663,
+        "macro_f1": 0.22371101697770587,
+        "weighted_f1": 0.21797378952895852
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.18687589158345222,
+        "balanced_accuracy": 0.19148793034792752,
+        "macro_f1": 0.18911690554229804,
+        "weighted_f1": 0.17694253775001462
+      },
+      "retraining_delta_pp": {
+        "accuracy": -7.275320970042795,
+        "balanced_accuracy": -6.747823726380911,
+        "macro_f1": -3.459411143540783,
+        "weighted_f1": -4.10312517789439
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -7.238336767580702,
+        "balanced_accuracy": -6.746931983916135,
+        "macro_f1": -3.457558398126534,
+        "weighted_f1": -4.071063788117427
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P02_val_P03",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 695,
+      "old_all_test": {
+        "accuracy": 0.13956834532374102,
+        "balanced_accuracy": 0.12804928989139516,
+        "macro_f1": 0.12003301421919835,
+        "weighted_f1": 0.1426203049063151
+      },
+      "old_clean_test": {
+        "accuracy": 0.13956834532374102,
+        "balanced_accuracy": 0.12804928989139516,
+        "macro_f1": 0.12003301421919835,
+        "weighted_f1": 0.1426203049063151
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.18273381294964028,
+        "balanced_accuracy": 0.18230994152046784,
+        "macro_f1": 0.17678267813505735,
+        "weighted_f1": 0.19339788948306835
+      },
+      "retraining_delta_pp": {
+        "accuracy": 4.316546762589926,
+        "balanced_accuracy": 5.426065162907268,
+        "macro_f1": 5.674966391585901,
+        "weighted_f1": 5.0777584576753245
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 4.316546762589926,
+        "balanced_accuracy": 5.426065162907268,
+        "macro_f1": 5.674966391585901,
+        "weighted_f1": 5.0777584576753245
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P03_val_P04",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 688,
+      "old_all_test": {
+        "accuracy": 0.23043478260869565,
+        "balanced_accuracy": 0.22142857142857145,
+        "macro_f1": 0.14682493008833078,
+        "weighted_f1": 0.1682995270190505
+      },
+      "old_clean_test": {
+        "accuracy": 0.22965116279069767,
+        "balanced_accuracy": 0.22126715092816787,
+        "macro_f1": 0.14665695538622045,
+        "weighted_f1": 0.16763352146373237
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.12063953488372094,
+        "balanced_accuracy": 0.10320150659133709,
+        "macro_f1": 0.10083783614245267,
+        "weighted_f1": 0.11942974104525675
+      },
+      "retraining_delta_pp": {
+        "accuracy": -10.901162790697674,
+        "balanced_accuracy": -11.806564433683079,
+        "macro_f1": -4.581911924376778,
+        "weighted_f1": -4.820378041847562
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -10.979524772497472,
+        "balanced_accuracy": -11.822706483723437,
+        "macro_f1": -4.598709394587811,
+        "weighted_f1": -4.886978597379374
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P04_val_P05",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.19448476052249636,
+        "balanced_accuracy": 0.17191011235955056,
+        "macro_f1": 0.12619078879003795,
+        "weighted_f1": 0.15469950874445634
+      },
+      "old_clean_test": {
+        "accuracy": 0.19448476052249636,
+        "balanced_accuracy": 0.17191011235955056,
+        "macro_f1": 0.12619078879003795,
+        "weighted_f1": 0.15469950874445634
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.2656023222060958,
+        "balanced_accuracy": 0.19839040485107898,
+        "macro_f1": 0.1899116806121241,
+        "weighted_f1": 0.24816788591190095
+      },
+      "retraining_delta_pp": {
+        "accuracy": 7.111756168359945,
+        "balanced_accuracy": 2.6480292491528417,
+        "macro_f1": 6.372089182208615,
+        "weighted_f1": 9.34683771674446
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 7.111756168359945,
+        "balanced_accuracy": 2.6480292491528417,
+        "macro_f1": 6.372089182208615,
+        "weighted_f1": 9.34683771674446
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P05_val_P06",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.2539912917271408,
+        "balanced_accuracy": 0.21436781609195402,
+        "macro_f1": 0.18212454692833988,
+        "weighted_f1": 0.22023831722090007
+      },
+      "old_clean_test": {
+        "accuracy": 0.2539912917271408,
+        "balanced_accuracy": 0.21436781609195402,
+        "macro_f1": 0.18212454692833988,
+        "weighted_f1": 0.22023831722090007
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.26705370101596515,
+        "balanced_accuracy": 0.21171319102353586,
+        "macro_f1": 0.20864444629604137,
+        "weighted_f1": 0.24928596571669748
+      },
+      "retraining_delta_pp": {
+        "accuracy": 1.306240928882435,
+        "balanced_accuracy": -0.2654625068418154,
+        "macro_f1": 2.6519899367701494,
+        "weighted_f1": 2.9047648495797413
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 1.306240928882435,
+        "balanced_accuracy": -0.2654625068418154,
+        "macro_f1": 2.6519899367701494,
+        "weighted_f1": 2.9047648495797413
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P06_val_P07",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 691,
+      "old_all_test": {
+        "accuracy": 0.2582972582972583,
+        "balanced_accuracy": 0.24079621095750128,
+        "macro_f1": 0.21660982173534155,
+        "weighted_f1": 0.23237226027395283
+      },
+      "old_clean_test": {
+        "accuracy": 0.2590448625180897,
+        "balanced_accuracy": 0.24325396825396828,
+        "macro_f1": 0.21786159768089922,
+        "weighted_f1": 0.23271335158751463
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.2735166425470333,
+        "balanced_accuracy": 0.24365079365079365,
+        "macro_f1": 0.21399882302368076,
+        "weighted_f1": 0.23998146405974818
+      },
+      "retraining_delta_pp": {
+        "accuracy": 1.447178002894356,
+        "balanced_accuracy": 0.039682539682536766,
+        "macro_f1": -0.38627746572184596,
+        "weighted_f1": 0.7268112472233551
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 1.521938424977498,
+        "balanced_accuracy": 0.28545826932923624,
+        "macro_f1": -0.2610998711660789,
+        "weighted_f1": 0.7609203785795354
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P07_val_P08",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 692,
+      "old_all_test": {
+        "accuracy": 0.1994219653179191,
+        "balanced_accuracy": 0.21799782454450636,
+        "macro_f1": 0.15886865640439343,
+        "weighted_f1": 0.18162554532898717
+      },
+      "old_clean_test": {
+        "accuracy": 0.1994219653179191,
+        "balanced_accuracy": 0.21799782454450636,
+        "macro_f1": 0.15886865640439343,
+        "weighted_f1": 0.18162554532898717
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.24277456647398843,
+        "balanced_accuracy": 0.23488452194445694,
+        "macro_f1": 0.1937165003726474,
+        "weighted_f1": 0.23177469196127604
+      },
+      "retraining_delta_pp": {
+        "accuracy": 4.335260115606935,
+        "balanced_accuracy": 1.6886697399950579,
+        "macro_f1": 3.484784396825397,
+        "weighted_f1": 5.014914663228886
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 4.335260115606935,
+        "balanced_accuracy": 1.6886697399950579,
+        "macro_f1": 3.484784396825397,
+        "weighted_f1": 5.014914663228886
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P08_val_P09",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 705,
+      "old_all_test": {
+        "accuracy": 0.2647058823529412,
+        "balanced_accuracy": 0.21411756442387955,
+        "macro_f1": 0.2225429067136275,
+        "weighted_f1": 0.2729466348575485
+      },
+      "old_clean_test": {
+        "accuracy": 0.26666666666666666,
+        "balanced_accuracy": 0.21363132882888633,
+        "macro_f1": 0.22347160202972538,
+        "weighted_f1": 0.2753324353996121
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.2907801418439716,
+        "balanced_accuracy": 0.2553230732060827,
+        "macro_f1": 0.2114115865615098,
+        "weighted_f1": 0.26667430585375107
+      },
+      "retraining_delta_pp": {
+        "accuracy": 2.411347517730494,
+        "balanced_accuracy": 4.169174437719639,
+        "macro_f1": -1.2060015468215584,
+        "weighted_f1": -0.8658129545861037
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 2.6074259491030425,
+        "balanced_accuracy": 4.120550878220317,
+        "macro_f1": -1.1131320152117707,
+        "weighted_f1": -0.6272329003797428
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P09_val_P10",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 700,
+      "old_all_test": {
+        "accuracy": 0.10683760683760683,
+        "balanced_accuracy": 0.09251131088783127,
+        "macro_f1": 0.08648679110519761,
+        "weighted_f1": 0.09724397253157506
+      },
+      "old_clean_test": {
+        "accuracy": 0.10714285714285714,
+        "balanced_accuracy": 0.09268137891504215,
+        "macro_f1": 0.08660836115193753,
+        "weighted_f1": 0.0975511531922441
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.20285714285714285,
+        "balanced_accuracy": 0.1689128956712246,
+        "macro_f1": 0.1803096068673167,
+        "weighted_f1": 0.2066321597249574
+      },
+      "retraining_delta_pp": {
+        "accuracy": 9.571428571428571,
+        "balanced_accuracy": 7.623151675618247,
+        "macro_f1": 9.370124571537918,
+        "weighted_f1": 10.908100653271331
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 9.601953601953602,
+        "balanced_accuracy": 7.640158478339335,
+        "macro_f1": 9.38228157621191,
+        "weighted_f1": 10.938818719338235
+      }
+    },
+    {
+      "run_id": "loso_bilstm/test_P10_val_P01",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "clean_test_n": 693,
+      "old_all_test": {
+        "accuracy": 0.18876080691642652,
+        "balanced_accuracy": 0.18742586162032177,
+        "macro_f1": 0.12918365398724235,
+        "weighted_f1": 0.13373812801122065
+      },
+      "old_clean_test": {
+        "accuracy": 0.18759018759018758,
+        "balanced_accuracy": 0.18531467231701423,
+        "macro_f1": 0.12676444922326988,
+        "weighted_f1": 0.13226818317410804
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.24675324675324675,
+        "balanced_accuracy": 0.2267959688876355,
+        "macro_f1": 0.21532781896516692,
+        "weighted_f1": 0.24534726248962668
+      },
+      "retraining_delta_pp": {
+        "accuracy": 5.916305916305917,
+        "balanced_accuracy": 4.148129657062127,
+        "macro_f1": 8.856336974189706,
+        "weighted_f1": 11.307907931551863
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 5.7992439836820235,
+        "balanced_accuracy": 3.937010726731374,
+        "macro_f1": 8.614416497792456,
+        "weighted_f1": 11.160913447840603
+      }
+    },
+    {
+      "run_id": "in_domain_transformer/seed_2026",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 1216,
+      "old_all_test": {
+        "accuracy": 0.9467649467649467,
+        "balanced_accuracy": 0.9529607334836407,
+        "macro_f1": 0.9479665446868593,
+        "weighted_f1": 0.9468370383564697
+      },
+      "old_clean_test": {
+        "accuracy": 0.946546052631579,
+        "balanced_accuracy": 0.9528615167283692,
+        "macro_f1": 0.9478471361919697,
+        "weighted_f1": 0.9466186443188436
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9605263157894737,
+        "balanced_accuracy": 0.9625184421745885,
+        "macro_f1": 0.9602152557920615,
+        "weighted_f1": 0.9604193569845357
+      },
+      "retraining_delta_pp": {
+        "accuracy": 1.398026315789469,
+        "balanced_accuracy": 0.9656925446219322,
+        "macro_f1": 1.2368119600091765,
+        "weighted_f1": 1.380071266569216
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 1.376136902452696,
+        "balanced_accuracy": 0.9557708690947742,
+        "macro_f1": 1.2248711105202204,
+        "weighted_f1": 1.3582318628066026
+      }
+    },
+    {
+      "run_id": "in_domain_transformer/seed_2027",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 1219,
+      "old_all_test": {
+        "accuracy": 0.9598689598689598,
+        "balanced_accuracy": 0.9630179662137158,
+        "macro_f1": 0.9599882845381894,
+        "weighted_f1": 0.9601644758220731
+      },
+      "old_clean_test": {
+        "accuracy": 0.9598031173092699,
+        "balanced_accuracy": 0.9628923963311388,
+        "macro_f1": 0.9599179011743878,
+        "weighted_f1": 0.9600975568154583
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9589827727645611,
+        "balanced_accuracy": 0.9558132590541913,
+        "macro_f1": 0.9554347463364824,
+        "weighted_f1": 0.9588256993167015
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.08203445447088065,
+        "balanced_accuracy": -0.7079137276947423,
+        "macro_f1": -0.4483154837905401,
+        "weighted_f1": -0.1271857498756801
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.08861871043986946,
+        "balanced_accuracy": -0.7204707159524482,
+        "macro_f1": -0.4553538201707008,
+        "weighted_f1": -0.13387765053716194
+      }
+    },
+    {
+      "run_id": "in_domain_transformer/seed_2028",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 1220,
+      "old_all_test": {
+        "accuracy": 0.9533169533169533,
+        "balanced_accuracy": 0.9613883839920715,
+        "macro_f1": 0.9590752074082397,
+        "weighted_f1": 0.9534323200271407
+      },
+      "old_clean_test": {
+        "accuracy": 0.9532786885245902,
+        "balanced_accuracy": 0.961304350378626,
+        "macro_f1": 0.9589911737947944,
+        "weighted_f1": 0.9533941497976548
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9606557377049181,
+        "balanced_accuracy": 0.9589058462216238,
+        "macro_f1": 0.9581094143020298,
+        "weighted_f1": 0.9605389857167526
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.7377049180327888,
+        "balanced_accuracy": -0.2398504157002268,
+        "macro_f1": -0.08817594927645889,
+        "weighted_f1": 0.7144835919097758
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.7338784387964759,
+        "balanced_accuracy": -0.24825377704477125,
+        "macro_f1": -0.09657931062099223,
+        "weighted_f1": 0.7106665689611824
+      }
+    },
+    {
+      "run_id": "in_domain_transformer/seed_2029",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 1217,
+      "old_all_test": {
+        "accuracy": 0.923013923013923,
+        "balanced_accuracy": 0.9267920494110371,
+        "macro_f1": 0.9241106580611153,
+        "weighted_f1": 0.9228531299010212
+      },
+      "old_clean_test": {
+        "accuracy": 0.923582580115037,
+        "balanced_accuracy": 0.9281101621455948,
+        "macro_f1": 0.9249390903692019,
+        "weighted_f1": 0.9234133770530223
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9490550534100246,
+        "balanced_accuracy": 0.9492932331127955,
+        "macro_f1": 0.94979370353001,
+        "weighted_f1": 0.9484723544524531
+      },
+      "retraining_delta_pp": {
+        "accuracy": 2.5472473294987585,
+        "balanced_accuracy": 2.1183070967200623,
+        "macro_f1": 2.485461316080817,
+        "weighted_f1": 2.505897739943086
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 2.6041130396101564,
+        "balanced_accuracy": 2.2501183701758354,
+        "macro_f1": 2.568304546889477,
+        "weighted_f1": 2.561922455143195
+      }
+    },
+    {
+      "run_id": "in_domain_transformer/seed_2030",
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 1218,
+      "old_all_test": {
+        "accuracy": 0.9385749385749386,
+        "balanced_accuracy": 0.9362546297663178,
+        "macro_f1": 0.9392650959879019,
+        "weighted_f1": 0.9385593361808934
+      },
+      "old_clean_test": {
+        "accuracy": 0.9384236453201971,
+        "balanced_accuracy": 0.9360982428583938,
+        "macro_f1": 0.9391270590936843,
+        "weighted_f1": 0.9384075729851844
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9458128078817734,
+        "balanced_accuracy": 0.9440288535836885,
+        "macro_f1": 0.9437026723307321,
+        "weighted_f1": 0.945725287819877
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.738916256157629,
+        "balanced_accuracy": 0.7930610725294662,
+        "macro_f1": 0.4575613237047804,
+        "weighted_f1": 0.7317714834692568
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.7237869306834788,
+        "balanced_accuracy": 0.7774223817370696,
+        "macro_f1": 0.4437576342830263,
+        "weighted_f1": 0.7165951638983592
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P01_val_P02",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 701,
+      "old_all_test": {
+        "accuracy": 0.19373219373219372,
+        "balanced_accuracy": 0.19437018914265458,
+        "macro_f1": 0.17687707106345668,
+        "weighted_f1": 0.1865395511511948
+      },
+      "old_clean_test": {
+        "accuracy": 0.19400855920114124,
+        "balanced_accuracy": 0.1944861156630755,
+        "macro_f1": 0.1773481522815953,
+        "weighted_f1": 0.18695015222766395
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.25106990014265335,
+        "balanced_accuracy": 0.21172998998346565,
+        "macro_f1": 0.19308833703384234,
+        "weighted_f1": 0.23250751090197666
+      },
+      "retraining_delta_pp": {
+        "accuracy": 5.706134094151211,
+        "balanced_accuracy": 1.7243874320390151,
+        "macro_f1": 1.5740184752247033,
+        "weighted_f1": 4.555735867431271
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 5.733770641045963,
+        "balanced_accuracy": 1.7359800840811068,
+        "macro_f1": 1.6211265970385664,
+        "weighted_f1": 4.5967959750781855
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P02_val_P03",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 695,
+      "old_all_test": {
+        "accuracy": 0.1697841726618705,
+        "balanced_accuracy": 0.1738095238095238,
+        "macro_f1": 0.14166510707418453,
+        "weighted_f1": 0.14736756873447282
+      },
+      "old_clean_test": {
+        "accuracy": 0.1697841726618705,
+        "balanced_accuracy": 0.1738095238095238,
+        "macro_f1": 0.14166510707418453,
+        "weighted_f1": 0.14736756873447282
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.12949640287769784,
+        "balanced_accuracy": 0.20793650793650792,
+        "macro_f1": 0.1284930000594589,
+        "weighted_f1": 0.08132759736657565
+      },
+      "retraining_delta_pp": {
+        "accuracy": -4.028776978417267,
+        "balanced_accuracy": 3.4126984126984117,
+        "macro_f1": -1.3172107014725625,
+        "weighted_f1": -6.603997136789717
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -4.028776978417267,
+        "balanced_accuracy": 3.4126984126984117,
+        "macro_f1": -1.3172107014725625,
+        "weighted_f1": -6.603997136789717
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P03_val_P04",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 688,
+      "old_all_test": {
+        "accuracy": 0.1608695652173913,
+        "balanced_accuracy": 0.15396825396825395,
+        "macro_f1": 0.11361162204300672,
+        "weighted_f1": 0.13370397944203594
+      },
+      "old_clean_test": {
+        "accuracy": 0.15988372093023256,
+        "balanced_accuracy": 0.15304008609093356,
+        "macro_f1": 0.11256205936079097,
+        "weighted_f1": 0.13242559162717238
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.2441860465116279,
+        "balanced_accuracy": 0.20540758676351897,
+        "macro_f1": 0.15942444777458756,
+        "weighted_f1": 0.20772941157862457
+      },
+      "retraining_delta_pp": {
+        "accuracy": 8.430232558139533,
+        "balanced_accuracy": 5.236750067258542,
+        "macro_f1": 4.686238841379659,
+        "weighted_f1": 7.530381995145219
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 8.33164812942366,
+        "balanced_accuracy": 5.143933279526502,
+        "macro_f1": 4.5812825731580835,
+        "weighted_f1": 7.402543213658863
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P04_val_P05",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.24528301886792453,
+        "balanced_accuracy": 0.18533975387907972,
+        "macro_f1": 0.17437434434347512,
+        "weighted_f1": 0.23244516663805798
+      },
+      "old_clean_test": {
+        "accuracy": 0.24528301886792453,
+        "balanced_accuracy": 0.18533975387907972,
+        "macro_f1": 0.17437434434347512,
+        "weighted_f1": 0.23244516663805798
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.3134978229317852,
+        "balanced_accuracy": 0.30643146190414694,
+        "macro_f1": 0.24065516932170275,
+        "weighted_f1": 0.2679814311456492
+      },
+      "retraining_delta_pp": {
+        "accuracy": 6.8214804063860655,
+        "balanced_accuracy": 12.109170802506721,
+        "macro_f1": 6.628082497822763,
+        "weighted_f1": 3.553626450759123
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 6.8214804063860655,
+        "balanced_accuracy": 12.109170802506721,
+        "macro_f1": 6.628082497822763,
+        "weighted_f1": 3.553626450759123
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P05_val_P06",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.12336719883889695,
+        "balanced_accuracy": 0.09087301587301588,
+        "macro_f1": 0.07290698737064852,
+        "weighted_f1": 0.0877468479872085
+      },
+      "old_clean_test": {
+        "accuracy": 0.12336719883889695,
+        "balanced_accuracy": 0.09087301587301588,
+        "macro_f1": 0.07290698737064852,
+        "weighted_f1": 0.0877468479872085
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.25689404934687954,
+        "balanced_accuracy": 0.28839627805145046,
+        "macro_f1": 0.2579940315920486,
+        "weighted_f1": 0.23259370799163206
+      },
+      "retraining_delta_pp": {
+        "accuracy": 13.352685050798257,
+        "balanced_accuracy": 19.752326217843457,
+        "macro_f1": 18.508704422140006,
+        "weighted_f1": 14.484686000442357
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 13.352685050798257,
+        "balanced_accuracy": 19.752326217843457,
+        "macro_f1": 18.508704422140006,
+        "weighted_f1": 14.484686000442357
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P06_val_P07",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 691,
+      "old_all_test": {
+        "accuracy": 0.2828282828282828,
+        "balanced_accuracy": 0.25657962109575017,
+        "macro_f1": 0.21242462351527522,
+        "weighted_f1": 0.23532542744699336
+      },
+      "old_clean_test": {
+        "accuracy": 0.2821997105643994,
+        "balanced_accuracy": 0.2563492063492064,
+        "macro_f1": 0.212073598449463,
+        "weighted_f1": 0.23507887610311415
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.23878437047756873,
+        "balanced_accuracy": 0.2527009728622632,
+        "macro_f1": 0.24175414451236496,
+        "weighted_f1": 0.2279059192217614
+      },
+      "retraining_delta_pp": {
+        "accuracy": -4.341534008683068,
+        "balanced_accuracy": -0.36482334869432087,
+        "macro_f1": 2.9680546062901962,
+        "weighted_f1": -0.7172956881352749
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -4.404391235071409,
+        "balanced_accuracy": -0.3878648233486992,
+        "macro_f1": 2.932952099708974,
+        "weighted_f1": -0.7419508225231963
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P07_val_P08",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 692,
+      "old_all_test": {
+        "accuracy": 0.1777456647398844,
+        "balanced_accuracy": 0.19545266045304668,
+        "macro_f1": 0.1098615875587873,
+        "weighted_f1": 0.14438671829782873
+      },
+      "old_clean_test": {
+        "accuracy": 0.1777456647398844,
+        "balanced_accuracy": 0.19545266045304668,
+        "macro_f1": 0.1098615875587873,
+        "weighted_f1": 0.14438671829782873
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.2543352601156069,
+        "balanced_accuracy": 0.21594194553778387,
+        "macro_f1": 0.15201753803393322,
+        "weighted_f1": 0.1986546184030607
+      },
+      "retraining_delta_pp": {
+        "accuracy": 7.658959537572252,
+        "balanced_accuracy": 2.0489285084737183,
+        "macro_f1": 4.215595047514592,
+        "weighted_f1": 5.426790010523197
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 7.658959537572252,
+        "balanced_accuracy": 2.0489285084737183,
+        "macro_f1": 4.215595047514592,
+        "weighted_f1": 5.426790010523197
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P08_val_P09",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 705,
+      "old_all_test": {
+        "accuracy": 0.38935574229691877,
+        "balanced_accuracy": 0.331367424793615,
+        "macro_f1": 0.3019251452468062,
+        "weighted_f1": 0.353415578911805
+      },
+      "old_clean_test": {
+        "accuracy": 0.39148936170212767,
+        "balanced_accuracy": 0.3324420608155355,
+        "macro_f1": 0.3030078354908499,
+        "weighted_f1": 0.35404389949211035
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.3191489361702128,
+        "balanced_accuracy": 0.2521006312689101,
+        "macro_f1": 0.21507273307942892,
+        "weighted_f1": 0.2758078019797664
+      },
+      "retraining_delta_pp": {
+        "accuracy": -7.234042553191489,
+        "balanced_accuracy": -8.034142954662544,
+        "macro_f1": -8.7935102411421,
+        "weighted_f1": -7.823609751234395
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -7.020680612670599,
+        "balanced_accuracy": -7.926679352470489,
+        "macro_f1": -8.685241216737726,
+        "weighted_f1": -7.760777693203858
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P09_val_P10",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 700,
+      "old_all_test": {
+        "accuracy": 0.15954415954415954,
+        "balanced_accuracy": 0.15976135915321535,
+        "macro_f1": 0.13062890522722787,
+        "weighted_f1": 0.13827688295189755
+      },
+      "old_clean_test": {
+        "accuracy": 0.16,
+        "balanced_accuracy": 0.15976135915321535,
+        "macro_f1": 0.13082632685322093,
+        "weighted_f1": 0.1389222808677955
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.22142857142857142,
+        "balanced_accuracy": 0.2413898751815198,
+        "macro_f1": 0.18744074345993447,
+        "weighted_f1": 0.19191365098602636
+      },
+      "retraining_delta_pp": {
+        "accuracy": 6.1428571428571415,
+        "balanced_accuracy": 8.162851602830445,
+        "macro_f1": 5.661441660671354,
+        "weighted_f1": 5.299137011823085
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 6.188441188441188,
+        "balanced_accuracy": 8.162851602830445,
+        "macro_f1": 5.68118382327066,
+        "weighted_f1": 5.363676803412881
+      }
+    },
+    {
+      "run_id": "loso_transformer/test_P10_val_P01",
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "clean_test_n": 693,
+      "old_all_test": {
+        "accuracy": 0.2420749279538905,
+        "balanced_accuracy": 0.25269326411811094,
+        "macro_f1": 0.17835736924886422,
+        "weighted_f1": 0.1715240403893286
+      },
+      "old_clean_test": {
+        "accuracy": 0.24242424242424243,
+        "balanced_accuracy": 0.2528691965600532,
+        "macro_f1": 0.17840884930034426,
+        "weighted_f1": 0.1717237097792798
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.2597402597402597,
+        "balanced_accuracy": 0.29596948068845025,
+        "macro_f1": 0.18216515326763097,
+        "weighted_f1": 0.18402410254757925
+      },
+      "retraining_delta_pp": {
+        "accuracy": 1.7316017316017285,
+        "balanced_accuracy": 4.310028412839706,
+        "macro_f1": 0.37563039672867116,
+        "weighted_f1": 1.2300392768299444
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 1.7665331786369225,
+        "balanced_accuracy": 4.327621657033931,
+        "macro_f1": 0.38077840187667467,
+        "weighted_f1": 1.250006215825064
+      }
+    },
+    {
+      "run_id": "video_in_domain_r3d_18/seed_2026",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 1216,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_r3d_18/seed_2027",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 1219,
+      "old_all_test": {
+        "accuracy": 0.9991809991809992,
+        "balanced_accuracy": 0.9985994397759104,
+        "macro_f1": 0.9985855728429985,
+        "weighted_f1": 0.9991809991809992
+      },
+      "old_clean_test": {
+        "accuracy": 0.9991796554552912,
+        "balanced_accuracy": 0.9985994397759104,
+        "macro_f1": 0.9985855728429985,
+        "weighted_f1": 0.9991796554552912
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.08203445447088065,
+        "balanced_accuracy": 0.1400560224089631,
+        "macro_f1": 0.14144271570014633,
+        "weighted_f1": 0.08203445447088065
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.08190008190007703,
+        "balanced_accuracy": 0.1400560224089631,
+        "macro_f1": 0.14144271570014633,
+        "weighted_f1": 0.08190008190007703
+      }
+    },
+    {
+      "run_id": "video_in_domain_r3d_18/seed_2028",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 1220,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_r3d_18/seed_2029",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 1217,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_r3d_18/seed_2030",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 1218,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P01_val_P02",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 701,
+      "old_all_test": {
+        "accuracy": 0.9985754985754985,
+        "balanced_accuracy": 0.9992150706436421,
+        "macro_f1": 0.9984344068213282,
+        "weighted_f1": 0.998583239729875
+      },
+      "old_clean_test": {
+        "accuracy": 0.9985734664764622,
+        "balanced_accuracy": 0.9992150706436421,
+        "macro_f1": 0.9984344068213282,
+        "weighted_f1": 0.9985812186738549
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.14265335235378318,
+        "balanced_accuracy": 0.07849293563578774,
+        "macro_f1": 0.15655931786717758,
+        "weighted_f1": 0.14187813261451465
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.14245014245014564,
+        "balanced_accuracy": 0.07849293563578774,
+        "macro_f1": 0.15655931786717758,
+        "weighted_f1": 0.14167602701250503
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P02_val_P03",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 695,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P03_val_P04",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 688,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P04_val_P05",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.9970972423802612,
+        "balanced_accuracy": 0.9952380952380953,
+        "macro_f1": 0.9952327983473701,
+        "weighted_f1": 0.9970940135063794
+      },
+      "old_clean_test": {
+        "accuracy": 0.9970972423802612,
+        "balanced_accuracy": 0.9952380952380953,
+        "macro_f1": 0.9952327983473701,
+        "weighted_f1": 0.9970940135063794
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9985486211901307,
+        "balanced_accuracy": 0.9976190476190476,
+        "macro_f1": 0.9976183860596197,
+        "weighted_f1": 0.99854821791733
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.14513788098694524,
+        "balanced_accuracy": 0.23809523809523725,
+        "macro_f1": 0.2385587712249615,
+        "weighted_f1": 0.14542044109505659
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.14513788098694524,
+        "balanced_accuracy": 0.23809523809523725,
+        "macro_f1": 0.2385587712249615,
+        "weighted_f1": 0.14542044109505659
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P05_val_P06",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9970972423802612,
+        "balanced_accuracy": 0.9952380952380953,
+        "macro_f1": 0.9952327983473701,
+        "weighted_f1": 0.9970940135063794
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.2902757619738794,
+        "balanced_accuracy": -0.4761904761904745,
+        "macro_f1": -0.4767201652629893,
+        "weighted_f1": -0.2905986493620616
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.2902757619738794,
+        "balanced_accuracy": -0.4761904761904745,
+        "macro_f1": -0.4767201652629893,
+        "weighted_f1": -0.2905986493620616
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P06_val_P07",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 691,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P07_val_P08",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 692,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P08_val_P09",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 705,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P09_val_P10",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 700,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r3d_18/test_P10_val_P01",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "clean_test_n": 693,
+      "old_all_test": {
+        "accuracy": 0.9927953890489913,
+        "balanced_accuracy": 0.9941451990632318,
+        "macro_f1": 0.9916170065423797,
+        "weighted_f1": 0.9929102731373797
+      },
+      "old_clean_test": {
+        "accuracy": 0.9927849927849928,
+        "balanced_accuracy": 0.9941451990632318,
+        "macro_f1": 0.9916170065423797,
+        "weighted_f1": 0.9929000426512864
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9942279942279942,
+        "balanced_accuracy": 0.9953161592505856,
+        "macro_f1": 0.9932496881649424,
+        "weighted_f1": 0.9943050728875075
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.14430014430014682,
+        "balanced_accuracy": 0.11709601873537423,
+        "macro_f1": 0.16326816225626928,
+        "weighted_f1": 0.1405030236221072
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.14326051790028993,
+        "balanced_accuracy": 0.11709601873537423,
+        "macro_f1": 0.16326816225626928,
+        "weighted_f1": 0.13947997501277953
+      }
+    },
+    {
+      "run_id": "video_in_domain_mc3_18/seed_2026",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 1216,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_mc3_18/seed_2027",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 1219,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_mc3_18/seed_2028",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 1220,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_mc3_18/seed_2029",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 1217,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_mc3_18/seed_2030",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 1218,
+      "old_all_test": {
+        "accuracy": 0.9991809991809992,
+        "balanced_accuracy": 0.9995617879053462,
+        "macro_f1": 0.9995617837819673,
+        "weighted_f1": 0.9991809914745694
+      },
+      "old_clean_test": {
+        "accuracy": 0.9991789819376026,
+        "balanced_accuracy": 0.9995617879053462,
+        "macro_f1": 0.9995590786922056,
+        "weighted_f1": 0.9991789897586844
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9991789819376026,
+        "balanced_accuracy": 0.9995617879053462,
+        "macro_f1": 0.9995590786922056,
+        "weighted_f1": 0.9991789897586844
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.0002017243396656987,
+        "balanced_accuracy": 0.0,
+        "macro_f1": -0.0002705089761634305,
+        "weighted_f1": -0.00020017158850471617
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P01_val_P02",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 701,
+      "old_all_test": {
+        "accuracy": 0.9572649572649573,
+        "balanced_accuracy": 0.9764521193092621,
+        "macro_f1": 0.9620927318295739,
+        "weighted_f1": 0.9601701904333483
+      },
+      "old_clean_test": {
+        "accuracy": 0.9572039942938659,
+        "balanced_accuracy": 0.9764521193092621,
+        "macro_f1": 0.9620927318295739,
+        "weighted_f1": 0.9601133718747653
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9500713266761769,
+        "balanced_accuracy": 0.9649313819820733,
+        "macro_f1": 0.9503325621746674,
+        "weighted_f1": 0.9529422013279661
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.7132667617689048,
+        "balanced_accuracy": -1.1520737327188835,
+        "macro_f1": -1.176016965490645,
+        "weighted_f1": -0.7171170546799166
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.719363058878042,
+        "balanced_accuracy": -1.1520737327188835,
+        "macro_f1": -1.176016965490645,
+        "weighted_f1": -0.7227989105382138
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P02_val_P03",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 695,
+      "old_all_test": {
+        "accuracy": 0.9827338129496402,
+        "balanced_accuracy": 0.975,
+        "macro_f1": 0.9753336874971995,
+        "weighted_f1": 0.9825716711111022
+      },
+      "old_clean_test": {
+        "accuracy": 0.9827338129496402,
+        "balanced_accuracy": 0.975,
+        "macro_f1": 0.9753336874971995,
+        "weighted_f1": 0.9825716711111022
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 1.726618705035976,
+        "balanced_accuracy": 2.500000000000002,
+        "macro_f1": 2.466631250280049,
+        "weighted_f1": 1.7428328888897782
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 1.726618705035976,
+        "balanced_accuracy": 2.500000000000002,
+        "macro_f1": 2.466631250280049,
+        "weighted_f1": 1.7428328888897782
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P03_val_P04",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 688,
+      "old_all_test": {
+        "accuracy": 0.9565217391304348,
+        "balanced_accuracy": 0.9285714285714286,
+        "macro_f1": 0.9047619047619048,
+        "weighted_f1": 0.9420289855072463
+      },
+      "old_clean_test": {
+        "accuracy": 0.9563953488372093,
+        "balanced_accuracy": 0.9285714285714286,
+        "macro_f1": 0.9047619047619048,
+        "weighted_f1": 0.9418604651162791
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9476744186046512,
+        "balanced_accuracy": 0.9142857142857144,
+        "macro_f1": 0.89336917562724,
+        "weighted_f1": 0.9328660290072517
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.8720930232558155,
+        "balanced_accuracy": -1.4285714285714235,
+        "macro_f1": -1.1392729134664714,
+        "weighted_f1": -0.8994436109027393
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.8847320525783631,
+        "balanced_accuracy": -1.4285714285714235,
+        "macro_f1": -1.1392729134664714,
+        "weighted_f1": -0.9162956499994657
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P04_val_P05",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.9956458635703919,
+        "balanced_accuracy": 0.9930107526881721,
+        "macro_f1": 0.9940664734913138,
+        "weighted_f1": 0.9956208740991725
+      },
+      "old_clean_test": {
+        "accuracy": 0.9956458635703919,
+        "balanced_accuracy": 0.9930107526881721,
+        "macro_f1": 0.9940664734913138,
+        "weighted_f1": 0.9956208740991725
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.988388969521045,
+        "balanced_accuracy": 0.980952380952381,
+        "macro_f1": 0.9807217372283047,
+        "weighted_f1": 0.9882483739272686
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.7256894049346818,
+        "balanced_accuracy": -1.2058371735791051,
+        "macro_f1": -1.3344736263009138,
+        "weighted_f1": -0.737250017190394
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.7256894049346818,
+        "balanced_accuracy": -1.2058371735791051,
+        "macro_f1": -1.3344736263009138,
+        "weighted_f1": -0.737250017190394
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P05_val_P06",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P06_val_P07",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 691,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P07_val_P08",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 692,
+      "old_all_test": {
+        "accuracy": 0.9971098265895953,
+        "balanced_accuracy": 0.9984126984126984,
+        "macro_f1": 0.9984037809880507,
+        "weighted_f1": 0.9971096461792701
+      },
+      "old_clean_test": {
+        "accuracy": 0.9971098265895953,
+        "balanced_accuracy": 0.9984126984126984,
+        "macro_f1": 0.9984037809880507,
+        "weighted_f1": 0.9971096461792701
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.28901734104046506,
+        "balanced_accuracy": 0.15873015873015817,
+        "macro_f1": 0.15962190119492847,
+        "weighted_f1": 0.2890353820729885
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.28901734104046506,
+        "balanced_accuracy": 0.15873015873015817,
+        "macro_f1": 0.15962190119492847,
+        "weighted_f1": 0.2890353820729885
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P08_val_P09",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 705,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P09_val_P10",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 700,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9542857142857143,
+        "balanced_accuracy": 0.9261904761904763,
+        "macro_f1": 0.9161983634033325,
+        "weighted_f1": 0.9489253672483486
+      },
+      "retraining_delta_pp": {
+        "accuracy": -4.571428571428571,
+        "balanced_accuracy": -7.380952380952365,
+        "macro_f1": -8.380163659666751,
+        "weighted_f1": -5.107463275165136
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -4.571428571428571,
+        "balanced_accuracy": -7.380952380952365,
+        "macro_f1": -8.380163659666751,
+        "weighted_f1": -5.107463275165136
+      }
+    },
+    {
+      "run_id": "video_loso_mc3_18/test_P10_val_P01",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "clean_test_n": 693,
+      "old_all_test": {
+        "accuracy": 0.9855907780979827,
+        "balanced_accuracy": 0.9882903981264637,
+        "macro_f1": 0.9837018140589568,
+        "weighted_f1": 0.9859481496729335
+      },
+      "old_clean_test": {
+        "accuracy": 0.9855699855699855,
+        "balanced_accuracy": 0.9882903981264637,
+        "macro_f1": 0.9837018140589568,
+        "weighted_f1": 0.9859278728326348
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9855699855699855,
+        "balanced_accuracy": 0.9882903981264637,
+        "macro_f1": 0.9837018140589568,
+        "weighted_f1": 0.9859278728326348
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.002079252799713771,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": -0.0020276840298705245
+      }
+    },
+    {
+      "run_id": "video_in_domain_r2plus1d_18/seed_2026",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 1216,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_r2plus1d_18/seed_2027",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 1219,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_r2plus1d_18/seed_2028",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 1220,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_in_domain_r2plus1d_18/seed_2029",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 1217,
+      "old_all_test": {
+        "accuracy": 0.9991809991809992,
+        "balanced_accuracy": 0.9985994397759104,
+        "macro_f1": 0.9985993051454937,
+        "weighted_f1": 0.9991809204536302
+      },
+      "old_clean_test": {
+        "accuracy": 0.9991783073130649,
+        "balanced_accuracy": 0.9985994397759104,
+        "macro_f1": 0.9985993051454937,
+        "weighted_f1": 0.999178228326937
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.08216926869351049,
+        "balanced_accuracy": 0.1400560224089631,
+        "macro_f1": 0.14006948545063347,
+        "weighted_f1": 0.08217716730629654
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.08190008190007703,
+        "balanced_accuracy": 0.1400560224089631,
+        "macro_f1": 0.14006948545063347,
+        "weighted_f1": 0.08190795463698386
+      }
+    },
+    {
+      "run_id": "video_in_domain_r2plus1d_18/seed_2030",
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 1218,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9991789819376026,
+        "balanced_accuracy": 0.9995617879053462,
+        "macro_f1": 0.9990999476713762,
+        "weighted_f1": 0.9991816284427121
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.08210180623974273,
+        "balanced_accuracy": -0.04382120946537782,
+        "macro_f1": -0.09000523286237794,
+        "weighted_f1": -0.08183715572879224
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.08210180623974273,
+        "balanced_accuracy": -0.04382120946537782,
+        "macro_f1": -0.09000523286237794,
+        "weighted_f1": -0.08183715572879224
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P01_val_P02",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 701,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9572039942938659,
+        "balanced_accuracy": 0.9764521193092621,
+        "macro_f1": 0.9620927318295739,
+        "weighted_f1": 0.9601133718747653
+      },
+      "retraining_delta_pp": {
+        "accuracy": -4.279600570613407,
+        "balanced_accuracy": -2.3547880690737877,
+        "macro_f1": -3.790726817042611,
+        "weighted_f1": -3.988662812523469
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -4.279600570613407,
+        "balanced_accuracy": -2.3547880690737877,
+        "macro_f1": -3.790726817042611,
+        "weighted_f1": -3.988662812523469
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P02_val_P03",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 695,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P03_val_P04",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 688,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P04_val_P05",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P05_val_P06",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 689,
+      "old_all_test": {
+        "accuracy": 0.988388969521045,
+        "balanced_accuracy": 0.980952380952381,
+        "macro_f1": 0.9806076276664513,
+        "weighted_f1": 0.9881788151232358
+      },
+      "old_clean_test": {
+        "accuracy": 0.988388969521045,
+        "balanced_accuracy": 0.980952380952381,
+        "macro_f1": 0.9806076276664513,
+        "weighted_f1": 0.9881788151232358
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9956458635703919,
+        "balanced_accuracy": 0.9976190476190476,
+        "macro_f1": 0.9970471859682277,
+        "weighted_f1": 0.9956620633338752
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.7256894049346818,
+        "balanced_accuracy": 1.6666666666666607,
+        "macro_f1": 1.6439558301776458,
+        "weighted_f1": 0.7483248210639393
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.7256894049346818,
+        "balanced_accuracy": 1.6666666666666607,
+        "macro_f1": 1.6439558301776458,
+        "weighted_f1": 0.7483248210639393
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P06_val_P07",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 691,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P07_val_P08",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 692,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 0.9913294797687862,
+        "balanced_accuracy": 0.9905542544886808,
+        "macro_f1": 0.9911648272130863,
+        "weighted_f1": 0.991293367064305
+      },
+      "retraining_delta_pp": {
+        "accuracy": -0.8670520231213841,
+        "balanced_accuracy": -0.9445745511319159,
+        "macro_f1": -0.8835172786913703,
+        "weighted_f1": -0.8706632935694958
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": -0.8670520231213841,
+        "balanced_accuracy": -0.9445745511319159,
+        "macro_f1": -0.8835172786913703,
+        "weighted_f1": -0.8706632935694958
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P08_val_P09",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 705,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P09_val_P10",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 700,
+      "old_all_test": {
+        "accuracy": 0.99002849002849,
+        "balanced_accuracy": 0.9920781215712091,
+        "macro_f1": 0.988127341747332,
+        "weighted_f1": 0.9902081099980587
+      },
+      "old_clean_test": {
+        "accuracy": 0.99,
+        "balanced_accuracy": 0.9920781215712091,
+        "macro_f1": 0.988127341747332,
+        "weighted_f1": 0.9901801331694818
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 1.0000000000000009,
+        "balanced_accuracy": 0.7921878428790885,
+        "macro_f1": 1.1872658252668034,
+        "weighted_f1": 0.9819866830518165
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.9971509971509973,
+        "balanced_accuracy": 0.7921878428790885,
+        "macro_f1": 1.1872658252668034,
+        "weighted_f1": 0.979189000194125
+      }
+    },
+    {
+      "run_id": "video_loso_r2plus1d_18/test_P10_val_P01",
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "clean_test_n": 693,
+      "old_all_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "old_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retrained_clean_test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      "retraining_delta_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      },
+      "combined_delta_vs_original_pp": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "weighted_f1": 0.0
+      }
+    }
+  ],
+  "aggregates": [
+    {
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "bilstm",
+      "runs": 5,
+      "expected_runs": 5,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.9380835380835381,
+      "old_all_test_accuracy_sd_ddof0": 0.01368099133026771,
+      "old_all_test_balanced_accuracy_mean": 0.9492148461221647,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.008958036413306066,
+      "old_all_test_macro_f1_mean": 0.9426116897998815,
+      "old_all_test_macro_f1_sd_ddof0": 0.010804416502471312,
+      "old_all_test_weighted_f1_mean": 0.938569634728317,
+      "old_all_test_weighted_f1_sd_ddof0": 0.01354685065575319,
+      "old_clean_test_accuracy_mean": 0.938243449484241,
+      "old_clean_test_accuracy_sd_ddof0": 0.013863743297360873,
+      "old_clean_test_balanced_accuracy_mean": 0.9494701940389749,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.009292048253574782,
+      "old_clean_test_macro_f1_mean": 0.9428812322277085,
+      "old_clean_test_macro_f1_sd_ddof0": 0.011108956859094868,
+      "old_clean_test_weighted_f1_mean": 0.9387393817488578,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.013739893534566878,
+      "retrained_clean_test_accuracy_mean": 0.9477806258998167,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.012713491002653506,
+      "retrained_clean_test_balanced_accuracy_mean": 0.9550633463971481,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.009796785214328394,
+      "retrained_clean_test_macro_f1_mean": 0.9504823799930111,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.009854620849270268,
+      "retrained_clean_test_weighted_f1_mean": 0.9481415618156722,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.012537871248605028,
+      "retraining_delta_pp_accuracy": 0.9537176415575721,
+      "combined_delta_vs_original_pp_accuracy": 0.9697087816278649,
+      "retraining_delta_pp_balanced_accuracy": 0.5593152358173148,
+      "combined_delta_vs_original_pp_balanced_accuracy": 0.5848500274983404,
+      "retraining_delta_pp_macro_f1": 0.7601147765302629,
+      "combined_delta_vs_original_pp_macro_f1": 0.7870690193129581,
+      "retraining_delta_pp_weighted_f1": 0.940218006681437,
+      "combined_delta_vs_original_pp_weighted_f1": 0.9571927087355214
+    },
+    {
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "cnn2d",
+      "runs": 5,
+      "expected_runs": 5,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.7757575757575758,
+      "old_all_test_accuracy_sd_ddof0": 0.010129156320222966,
+      "old_all_test_balanced_accuracy_mean": 0.8393620139289946,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.00806936360283263,
+      "old_all_test_macro_f1_mean": 0.8182528448434475,
+      "old_all_test_macro_f1_sd_ddof0": 0.005201010926047129,
+      "old_all_test_weighted_f1_mean": 0.7747900652500456,
+      "old_all_test_weighted_f1_sd_ddof0": 0.0077029188161664595,
+      "old_clean_test_accuracy_mean": 0.776196771849612,
+      "old_clean_test_accuracy_sd_ddof0": 0.010084446326904644,
+      "old_clean_test_balanced_accuracy_mean": 0.8398507078561861,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.00787284287313427,
+      "old_clean_test_macro_f1_mean": 0.818856119698545,
+      "old_clean_test_macro_f1_sd_ddof0": 0.004776474001630487,
+      "old_clean_test_weighted_f1_mean": 0.7752214325370037,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.007538183744857851,
+      "retrained_clean_test_accuracy_mean": 0.7747033327473642,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.034122485916012545,
+      "retrained_clean_test_balanced_accuracy_mean": 0.8451215573714015,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.023491618255450406,
+      "retrained_clean_test_macro_f1_mean": 0.8197114622082786,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.027828322039895857,
+      "retrained_clean_test_weighted_f1_mean": 0.7732737637876804,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.03427339016846348,
+      "retraining_delta_pp_accuracy": -0.1493439102247751,
+      "combined_delta_vs_original_pp_accuracy": -0.10542430102115086,
+      "retraining_delta_pp_balanced_accuracy": 0.5270849515215392,
+      "combined_delta_vs_original_pp_balanced_accuracy": 0.5759543442406923,
+      "retraining_delta_pp_macro_f1": 0.08553425097336254,
+      "combined_delta_vs_original_pp_macro_f1": 0.14586173648311052,
+      "retraining_delta_pp_weighted_f1": -0.19476687493232836,
+      "combined_delta_vs_original_pp_weighted_f1": -0.15163014623651438
+    },
+    {
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "resnet18",
+      "runs": 5,
+      "expected_runs": 5,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.9651105651105651,
+      "old_all_test_accuracy_sd_ddof0": 0.008473393714252287,
+      "old_all_test_balanced_accuracy_mean": 0.9679590977021106,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.006751711564930553,
+      "old_all_test_macro_f1_mean": 0.9660145034746609,
+      "old_all_test_macro_f1_sd_ddof0": 0.00799900748132649,
+      "old_all_test_weighted_f1_mean": 0.9650125601451267,
+      "old_all_test_weighted_f1_sd_ddof0": 0.008532977203097921,
+      "old_clean_test_accuracy_mean": 0.9653490788864223,
+      "old_clean_test_accuracy_sd_ddof0": 0.008414930797374322,
+      "old_clean_test_balanced_accuracy_mean": 0.9682538605836847,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.006958491529026228,
+      "old_clean_test_macro_f1_mean": 0.9662350968971734,
+      "old_clean_test_macro_f1_sd_ddof0": 0.008087058180131931,
+      "old_clean_test_weighted_f1_mean": 0.965255434927038,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.008480797326972322,
+      "retrained_clean_test_accuracy_mean": 0.9681358252287439,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.009474252170636866,
+      "retrained_clean_test_balanced_accuracy_mean": 0.9716412979424017,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.006930549178780613,
+      "retrained_clean_test_macro_f1_mean": 0.9701888791798161,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.008890232627251254,
+      "retrained_clean_test_weighted_f1_mean": 0.9681014444996667,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.009470553928636561,
+      "retraining_delta_pp_accuracy": 0.27867463423215666,
+      "combined_delta_vs_original_pp_accuracy": 0.30252601181787186,
+      "retraining_delta_pp_balanced_accuracy": 0.3387437358717049,
+      "combined_delta_vs_original_pp_balanced_accuracy": 0.3682200240291089,
+      "retraining_delta_pp_macro_f1": 0.39537822826427593,
+      "combined_delta_vs_original_pp_macro_f1": 0.417437570515522,
+      "retraining_delta_pp_weighted_f1": 0.2846009572628705,
+      "combined_delta_vs_original_pp_weighted_f1": 0.30888843545400224
+    },
+    {
+      "protocol": "in_domain",
+      "modality": "csi",
+      "model": "transformer",
+      "runs": 5,
+      "expected_runs": 5,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.9443079443079443,
+      "old_all_test_accuracy_sd_ddof0": 0.012772212081649723,
+      "old_all_test_balanced_accuracy_mean": 0.9480827525733566,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.014262493905200135,
+      "old_all_test_macro_f1_mean": 0.9460811581364611,
+      "old_all_test_macro_f1_sd_ddof0": 0.013378861987846909,
+      "old_all_test_weighted_f1_mean": 0.9443692600575196,
+      "old_all_test_weighted_f1_sd_ddof0": 0.012918335025521584,
+      "old_clean_test_accuracy_mean": 0.9443268167801346,
+      "old_clean_test_accuracy_sd_ddof0": 0.012567797592773624,
+      "old_clean_test_balanced_accuracy_mean": 0.9482533336884246,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.013851787866734203,
+      "old_clean_test_macro_f1_mean": 0.9461644721248076,
+      "old_clean_test_macro_f1_sd_ddof0": 0.013088578666588831,
+      "old_clean_test_weighted_f1_mean": 0.9443862601940327,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.012716736873159674,
+      "retrained_clean_test_accuracy_mean": 0.9550065375101502,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.0062950248508742025,
+      "retrained_clean_test_balanced_accuracy_mean": 0.9541119268293775,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.006654830875987301,
+      "retrained_clean_test_macro_f1_mean": 0.9534511584582631,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.005996614702456205,
+      "retrained_clean_test_weighted_f1_mean": 0.954796336858064,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.006373520490273012,
+      "retraining_delta_pp_accuracy": 1.0679720730015552,
+      "combined_delta_vs_original_pp_accuracy": 1.0698593202205897,
+      "retraining_delta_pp_balanced_accuracy": 0.5858593140952939,
+      "combined_delta_vs_original_pp_balanced_accuracy": 0.6029174256020897,
+      "retraining_delta_pp_macro_f1": 0.7286686333455528,
+      "combined_delta_vs_original_pp_macro_f1": 0.7370000321802017,
+      "retraining_delta_pp_weighted_f1": 1.0410076664031265,
+      "combined_delta_vs_original_pp_weighted_f1": 1.0427076800544333
+    },
+    {
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "mc3_18",
+      "runs": 5,
+      "expected_runs": 5,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.9998361998361999,
+      "old_all_test_accuracy_sd_ddof0": 0.0003276003276003081,
+      "old_all_test_balanced_accuracy_mean": 0.9999123575810692,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.0001752848378615113,
+      "old_all_test_macro_f1_mean": 0.9999123567563935,
+      "old_all_test_macro_f1_sd_ddof0": 0.00017528648721309992,
+      "old_all_test_weighted_f1_mean": 0.9998361982949139,
+      "old_all_test_weighted_f1_sd_ddof0": 0.00032760341017223915,
+      "old_clean_test_accuracy_mean": 0.9998357963875205,
+      "old_clean_test_accuracy_sd_ddof0": 0.0003284072249589709,
+      "old_clean_test_balanced_accuracy_mean": 0.9999123575810692,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.0001752848378615113,
+      "old_clean_test_macro_f1_mean": 0.9999118157384411,
+      "old_clean_test_macro_f1_sd_ddof0": 0.00017636852311775364,
+      "old_clean_test_weighted_f1_mean": 0.9998357979517368,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.00032840409652625804,
+      "retrained_clean_test_accuracy_mean": 0.9998357963875205,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.0003284072249589709,
+      "retrained_clean_test_balanced_accuracy_mean": 0.9999123575810692,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.0001752848378615113,
+      "retrained_clean_test_macro_f1_mean": 0.9999118157384411,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.00017636852311775364,
+      "retrained_clean_test_weighted_f1_mean": 0.9998357979517368,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.00032840409652625804,
+      "retraining_delta_pp_accuracy": 0.0,
+      "combined_delta_vs_original_pp_accuracy": -4.0344867935360185e-05,
+      "retraining_delta_pp_balanced_accuracy": 0.0,
+      "combined_delta_vs_original_pp_balanced_accuracy": 0.0,
+      "retraining_delta_pp_macro_f1": 0.0,
+      "combined_delta_vs_original_pp_macro_f1": -5.41017952326861e-05,
+      "retraining_delta_pp_weighted_f1": 0.0,
+      "combined_delta_vs_original_pp_weighted_f1": -4.0034317705384126e-05
+    },
+    {
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "runs": 5,
+      "expected_runs": 5,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.9998361998361999,
+      "old_all_test_accuracy_sd_ddof0": 0.0003276003276003081,
+      "old_all_test_balanced_accuracy_mean": 0.9997198879551821,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.0005602240896358524,
+      "old_all_test_macro_f1_mean": 0.9997198610290987,
+      "old_all_test_macro_f1_sd_ddof0": 0.0005602779418025338,
+      "old_all_test_weighted_f1_mean": 0.999836184090726,
+      "old_all_test_weighted_f1_sd_ddof0": 0.00032763181854793543,
+      "old_clean_test_accuracy_mean": 0.9998356614626129,
+      "old_clean_test_accuracy_sd_ddof0": 0.000328677074774042,
+      "old_clean_test_balanced_accuracy_mean": 0.9997198879551821,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.0005602240896358524,
+      "old_clean_test_macro_f1_mean": 0.9997198610290987,
+      "old_clean_test_macro_f1_sd_ddof0": 0.0005602779418025338,
+      "old_clean_test_weighted_f1_mean": 0.9998356456653874,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.00032870866922518616,
+      "retrained_clean_test_accuracy_mean": 0.9998357963875205,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.0003284072249589709,
+      "retrained_clean_test_balanced_accuracy_mean": 0.9999123575810692,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.0001752848378615113,
+      "retrained_clean_test_macro_f1_mean": 0.9998199895342752,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.00036002093144951177,
+      "retrained_clean_test_weighted_f1_mean": 0.9998363256885424,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.000327348622915169,
+      "retraining_delta_pp_accuracy": 1.3492490757993636e-05,
+      "combined_delta_vs_original_pp_accuracy": -4.0344867935360185e-05,
+      "retraining_delta_pp_balanced_accuracy": 0.019246962588714833,
+      "combined_delta_vs_original_pp_balanced_accuracy": 0.019246962588714833,
+      "retraining_delta_pp_macro_f1": 0.010012850517648886,
+      "combined_delta_vs_original_pp_macro_f1": 0.010012850517648886,
+      "retraining_delta_pp_weighted_f1": 6.800231550085911e-05,
+      "combined_delta_vs_original_pp_weighted_f1": 1.4159781636102764e-05
+    },
+    {
+      "protocol": "in_domain",
+      "modality": "video",
+      "model": "r3d_18",
+      "runs": 5,
+      "expected_runs": 5,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.9998361998361999,
+      "old_all_test_accuracy_sd_ddof0": 0.0003276003276003081,
+      "old_all_test_balanced_accuracy_mean": 0.9997198879551821,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.0005602240896358524,
+      "old_all_test_macro_f1_mean": 0.9997171145685997,
+      "old_all_test_macro_f1_sd_ddof0": 0.0005657708628005853,
+      "old_all_test_weighted_f1_mean": 0.9998361998361999,
+      "old_all_test_weighted_f1_sd_ddof0": 0.0003276003276003081,
+      "old_clean_test_accuracy_mean": 0.9998359310910583,
+      "old_clean_test_accuracy_sd_ddof0": 0.00032813781788352257,
+      "old_clean_test_balanced_accuracy_mean": 0.9997198879551821,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.0005602240896358524,
+      "old_clean_test_macro_f1_mean": 0.9997171145685997,
+      "old_clean_test_macro_f1_sd_ddof0": 0.0005657708628005853,
+      "old_clean_test_weighted_f1_mean": 0.9998359310910583,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.00032813781788352257,
+      "retrained_clean_test_accuracy_mean": 1.0,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.0,
+      "retrained_clean_test_balanced_accuracy_mean": 1.0,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.0,
+      "retrained_clean_test_macro_f1_mean": 1.0,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.0,
+      "retrained_clean_test_weighted_f1_mean": 1.0,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.0,
+      "retraining_delta_pp_accuracy": 0.01640689089417169,
+      "combined_delta_vs_original_pp_accuracy": 0.016380016380013185,
+      "retraining_delta_pp_balanced_accuracy": 0.028011204481792618,
+      "combined_delta_vs_original_pp_balanced_accuracy": 0.028011204481792618,
+      "retraining_delta_pp_macro_f1": 0.028288543140031486,
+      "combined_delta_vs_original_pp_macro_f1": 0.028288543140031486,
+      "retraining_delta_pp_weighted_f1": 0.01640689089417169,
+      "combined_delta_vs_original_pp_weighted_f1": 0.016380016380013185
+    },
+    {
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "bilstm",
+      "runs": 10,
+      "expected_runs": 10,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.2095761959163485,
+      "old_all_test_accuracy_sd_ddof0": 0.05148754167266058,
+      "old_all_test_balanced_accuracy_mean": 0.19475618123926003,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.048715532090191936,
+      "old_all_test_macro_f1_mean": 0.1612557599495273,
+      "old_all_test_macro_f1_sd_ddof0": 0.04573387229310679,
+      "old_all_test_weighted_f1_mean": 0.18214373745251952,
+      "old_all_test_weighted_f1_sd_ddof0": 0.050535610309660674,
+      "old_clean_test_accuracy_mean": 0.20971912008836763,
+      "old_clean_test_accuracy_sd_ddof0": 0.05176407764035737,
+      "old_clean_test_balanced_accuracy_mean": 0.19474397097422216,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.04892750626864327,
+      "old_clean_test_macro_f1_mean": 0.1612290988791728,
+      "old_clean_test_macro_f1_sd_ddof0": 0.04617441407549464,
+      "old_clean_test_weighted_f1_mean": 0.18226561105468284,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.05113300199847561,
+      "retrained_clean_test_accuracy_mean": 0.22795870031142573,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.05041908854501712,
+      "retrained_clean_test_balanced_accuracy_mean": 0.20166702276945409,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.04211263219877712,
+      "retrained_clean_test_macro_f1_mean": 0.1880057882518295,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.031963787859261544,
+      "retrained_clean_test_weighted_f1_mean": 0.21776339039962975,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.04220739705107314,
+      "retraining_delta_pp_accuracy": 1.8239580223058105,
+      "combined_delta_vs_original_pp_accuracy": 1.8382504395077244,
+      "retraining_delta_pp_balanced_accuracy": 0.6923051795231921,
+      "combined_delta_vs_original_pp_balanced_accuracy": 0.6910841530194056,
+      "retraining_delta_pp_macro_f1": 2.67766893726567,
+      "combined_delta_vs_original_pp_macro_f1": 2.675002830230222,
+      "retraining_delta_pp_weighted_f1": 3.549777934494691,
+      "combined_delta_vs_original_pp_weighted_f1": 3.5619652947110225
+    },
+    {
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "cnn2d",
+      "runs": 10,
+      "expected_runs": 10,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.3864349825313379,
+      "old_all_test_accuracy_sd_ddof0": 0.06216415465426313,
+      "old_all_test_balanced_accuracy_mean": 0.398077418988297,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.07930006420078399,
+      "old_all_test_macro_f1_mean": 0.35112998883832747,
+      "old_all_test_macro_f1_sd_ddof0": 0.08079439501513247,
+      "old_all_test_weighted_f1_mean": 0.35847710852877596,
+      "old_all_test_weighted_f1_sd_ddof0": 0.06739380248240558,
+      "old_clean_test_accuracy_mean": 0.3868420733242408,
+      "old_clean_test_accuracy_sd_ddof0": 0.0628549610569197,
+      "old_clean_test_balanced_accuracy_mean": 0.3984337095154556,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.0797147609735218,
+      "old_clean_test_macro_f1_mean": 0.35149580248887397,
+      "old_clean_test_macro_f1_sd_ddof0": 0.08135526701314995,
+      "old_clean_test_weighted_f1_mean": 0.3588913884819606,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.06804891084553395,
+      "retrained_clean_test_accuracy_mean": 0.378895324204805,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.07946581880540679,
+      "retrained_clean_test_balanced_accuracy_mean": 0.40064483785013805,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.09011775832341273,
+      "retrained_clean_test_macro_f1_mean": 0.34937355861569774,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.09512911313877294,
+      "retrained_clean_test_weighted_f1_mean": 0.3478083260417143,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.08818637501155012,
+      "retraining_delta_pp_accuracy": -0.7946749119435825,
+      "combined_delta_vs_original_pp_accuracy": -0.7539658326532916,
+      "retraining_delta_pp_balanced_accuracy": 0.2211128334682455,
+      "combined_delta_vs_original_pp_balanced_accuracy": 0.2567418861841031,
+      "retraining_delta_pp_macro_f1": -0.21222438731762217,
+      "combined_delta_vs_original_pp_macro_f1": -0.17564302226297235,
+      "retraining_delta_pp_weighted_f1": -1.1083062440246316,
+      "combined_delta_vs_original_pp_weighted_f1": -1.0668782487061657
+    },
+    {
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "resnet18",
+      "runs": 10,
+      "expected_runs": 10,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.4176564942332733,
+      "old_all_test_accuracy_sd_ddof0": 0.08741126042396337,
+      "old_all_test_balanced_accuracy_mean": 0.4047366816592562,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.08374597653571152,
+      "old_all_test_macro_f1_mean": 0.3712398175303912,
+      "old_all_test_macro_f1_sd_ddof0": 0.08162562363474937,
+      "old_all_test_weighted_f1_mean": 0.39267879520253635,
+      "old_all_test_weighted_f1_sd_ddof0": 0.07693572808512203,
+      "old_clean_test_accuracy_mean": 0.41743621131980335,
+      "old_clean_test_accuracy_sd_ddof0": 0.08805572632782466,
+      "old_clean_test_balanced_accuracy_mean": 0.4044773452752393,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.08429241292710715,
+      "old_clean_test_macro_f1_mean": 0.3709569158416529,
+      "old_clean_test_macro_f1_sd_ddof0": 0.08222862612817723,
+      "old_clean_test_weighted_f1_mean": 0.39242012871913184,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.07770655529329279,
+      "retrained_clean_test_accuracy_mean": 0.44000140399060206,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.08701343600554971,
+      "retrained_clean_test_balanced_accuracy_mean": 0.4412711124325261,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.07185929575202493,
+      "retrained_clean_test_macro_f1_mean": 0.402355980989095,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.08303289393106322,
+      "retrained_clean_test_weighted_f1_mean": 0.41301503877309614,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.09271051229799303,
+      "retraining_delta_pp_accuracy": 2.2565192670798706,
+      "combined_delta_vs_original_pp_accuracy": 2.2344909757328777,
+      "retraining_delta_pp_balanced_accuracy": 3.679376715728677,
+      "combined_delta_vs_original_pp_balanced_accuracy": 3.65344307732699,
+      "retraining_delta_pp_macro_f1": 3.1399065147442062,
+      "combined_delta_vs_original_pp_macro_f1": 3.1116163458703774,
+      "retraining_delta_pp_weighted_f1": 2.05949100539643,
+      "combined_delta_vs_original_pp_weighted_f1": 2.03362435705598
+    },
+    {
+      "protocol": "loso",
+      "modality": "csi",
+      "model": "transformer",
+      "runs": 10,
+      "expected_runs": 10,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.2144584926681413,
+      "old_all_test_accuracy_sd_ddof0": 0.07411779952004757,
+      "old_all_test_balanced_accuracy_mean": 0.1994215066286266,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.06311251287113505,
+      "old_all_test_macro_f1_mean": 0.16126327626917325,
+      "old_all_test_macro_f1_sd_ddof0": 0.060953542973860346,
+      "old_all_test_weighted_f1_mean": 0.18307317619508232,
+      "old_all_test_weighted_f1_sd_ddof0": 0.07115651088440827,
+      "old_clean_test_accuracy_mean": 0.21461856499307197,
+      "old_clean_test_accuracy_sd_ddof0": 0.07460855370740037,
+      "old_clean_test_balanced_accuracy_mean": 0.19944229786466855,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.06339810693583846,
+      "old_clean_test_macro_f1_mean": 0.16130348480833598,
+      "old_clean_test_macro_f1_sd_ddof0": 0.061260965388082275,
+      "old_clean_test_weighted_f1_mean": 0.18310908117547042,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.07133731392929366,
+      "retrained_clean_test_accuracy_mean": 0.24885816197428634,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.04945693737317824,
+      "retrained_clean_test_balanced_accuracy_mean": 0.24780047301780173,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.03632052533337174,
+      "retrained_clean_test_macro_f1_mean": 0.19581052981349328,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.040492913772492985,
+      "retrained_clean_test_weighted_f1_mean": 0.21004457521226522,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.051693812632201706,
+      "retraining_delta_pp_accuracy": 3.423959698121437,
+      "combined_delta_vs_original_pp_accuracy": 3.4399669306145046,
+      "retraining_delta_pp_balanced_accuracy": 4.835817515313318,
+      "combined_delta_vs_original_pp_balanced_accuracy": 4.837896638917513,
+      "retraining_delta_pp_macro_f1": 3.4507045005157306,
+      "combined_delta_vs_original_pp_macro_f1": 3.4547253544320036,
+      "retraining_delta_pp_weighted_f1": 2.693549403679479,
+      "combined_delta_vs_original_pp_weighted_f1": 2.69713990171829
+    },
+    {
+      "protocol": "loso",
+      "modality": "video",
+      "model": "mc3_18",
+      "runs": 10,
+      "expected_runs": 10,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.9874866977603002,
+      "old_all_test_accuracy_sd_ddof0": 0.016382534034320124,
+      "old_all_test_balanced_accuracy_mean": 0.9859737397108025,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.021219490108624738,
+      "old_all_test_macro_f1_mean": 0.9818360392626999,
+      "old_all_test_macro_f1_sd_ddof0": 0.028495216366052286,
+      "old_all_test_weighted_f1_mean": 0.9863449517003073,
+      "old_all_test_weighted_f1_sd_ddof0": 0.019003107233038403,
+      "old_clean_test_accuracy_mean": 0.9874658831810689,
+      "old_clean_test_accuracy_sd_ddof0": 0.01641792009123042,
+      "old_clean_test_balanced_accuracy_mean": 0.9859737397108025,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.021219490108624738,
+      "old_clean_test_macro_f1_mean": 0.9818360392626999,
+      "old_clean_test_macro_f1_sd_ddof0": 0.028495216366052286,
+      "old_clean_test_weighted_f1_mean": 0.9863203901213224,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.019050285181871743,
+      "retrained_clean_test_accuracy_mean": 0.9825990414657573,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.021530774655675936,
+      "retrained_clean_test_balanced_accuracy_mean": 0.9774650351537109,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.030734789264563304,
+      "retrained_clean_test_macro_f1_mean": 0.9724323652492501,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.037279000530839636,
+      "retrained_clean_test_weighted_f1_mean": 0.980890984434347,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.024524692265781866,
+      "retraining_delta_pp_accuracy": -0.48668417153115984,
+      "combined_delta_vs_original_pp_accuracy": -0.4887656294542908,
+      "retraining_delta_pp_balanced_accuracy": -0.8508704557091629,
+      "combined_delta_vs_original_pp_balanced_accuracy": -0.8508704557091629,
+      "retraining_delta_pp_macro_f1": -0.940367401344977,
+      "combined_delta_vs_original_pp_macro_f1": -0.940367401344977,
+      "retraining_delta_pp_weighted_f1": -0.5429405686975475,
+      "combined_delta_vs_original_pp_weighted_f1": -0.5453967265960369
+    },
+    {
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r2plus1d_18",
+      "runs": 10,
+      "expected_runs": 10,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.9978417459549536,
+      "old_all_test_accuracy_sd_ddof0": 0.004332048414613441,
+      "old_all_test_balanced_accuracy_mean": 0.997303050252359,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.005939971126282954,
+      "old_all_test_macro_f1_mean": 0.9968734969413783,
+      "old_all_test_macro_f1_sd_ddof0": 0.006475136330239896,
+      "old_all_test_weighted_f1_mean": 0.9978386925121294,
+      "old_all_test_weighted_f1_sd_ddof0": 0.00434636654148615,
+      "old_clean_test_accuracy_mean": 0.9978388969521045,
+      "old_clean_test_accuracy_sd_ddof0": 0.004337192236308981,
+      "old_clean_test_balanced_accuracy_mean": 0.997303050252359,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.005939971126282954,
+      "old_clean_test_macro_f1_mean": 0.9968734969413783,
+      "old_clean_test_macro_f1_sd_ddof0": 0.006475136330239896,
+      "old_clean_test_weighted_f1_mean": 0.9978358948292718,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.004351283541209681,
+      "retrained_clean_test_accuracy_mean": 0.9944179337633043,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.01270448698223749,
+      "retrained_clean_test_balanced_accuracy_mean": 0.996462542141699,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.007240563835349038,
+      "retrained_clean_test_macro_f1_mean": 0.9950304745010888,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.011299462518996934,
+      "retrained_clean_test_weighted_f1_mean": 0.9947068802272946,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.011854936041645048,
+      "retraining_delta_pp_accuracy": -0.3420963188800141,
+      "combined_delta_vs_original_pp_accuracy": -0.34238121916492226,
+      "retraining_delta_pp_balanced_accuracy": -0.08405081106599432,
+      "combined_delta_vs_original_pp_balanced_accuracy": -0.08405081106599432,
+      "retraining_delta_pp_macro_f1": -0.18430224402894435,
+      "combined_delta_vs_original_pp_macro_f1": -0.18430224402894435,
+      "retraining_delta_pp_weighted_f1": -0.31290146019772314,
+      "combined_delta_vs_original_pp_weighted_f1": -0.3131812284834834
+    },
+    {
+      "protocol": "loso",
+      "modality": "video",
+      "model": "r3d_18",
+      "runs": 10,
+      "expected_runs": 10,
+      "complete": true,
+      "old_all_test_accuracy_mean": 0.9988468130004751,
+      "old_all_test_accuracy_sd_ddof0": 0.0022150219525778974,
+      "old_all_test_balanced_accuracy_mean": 0.9988598364944969,
+      "old_all_test_balanced_accuracy_sd_ddof0": 0.002111180164559484,
+      "old_all_test_macro_f1_mean": 0.9985284211711078,
+      "old_all_test_macro_f1_sd_ddof0": 0.0027165498414718618,
+      "old_all_test_weighted_f1_mean": 0.9988587526373633,
+      "old_all_test_weighted_f1_sd_ddof0": 0.0021838438296595424,
+      "old_clean_test_accuracy_mean": 0.9988455701641716,
+      "old_clean_test_accuracy_sd_ddof0": 0.002217887426061741,
+      "old_clean_test_balanced_accuracy_mean": 0.9988598364944969,
+      "old_clean_test_balanced_accuracy_sd_ddof0": 0.002111180164559484,
+      "old_clean_test_macro_f1_mean": 0.9985284211711078,
+      "old_clean_test_macro_f1_sd_ddof0": 0.0027165498414718618,
+      "old_clean_test_weighted_f1_mean": 0.998857527483152,
+      "old_clean_test_weighted_f1_sd_ddof0": 0.002186656301034695,
+      "retrained_clean_test_accuracy_mean": 0.9989873857798386,
+      "retrained_clean_test_accuracy_sd_ddof0": 0.001832885083468863,
+      "retrained_clean_test_balanced_accuracy_mean": 0.9988173302107728,
+      "retrained_clean_test_balanced_accuracy_sd_ddof0": 0.0019051497858221765,
+      "retrained_clean_test_macro_f1_mean": 0.9986100872571932,
+      "retrained_clean_test_macro_f1_sd_ddof0": 0.0023376576332346626,
+      "retrained_clean_test_weighted_f1_mean": 0.9989947304311216,
+      "retrained_clean_test_weighted_f1_sd_ddof0": 0.0018132554831612043,
+      "retraining_delta_pp_accuracy": 0.014181561566695144,
+      "combined_delta_vs_original_pp_accuracy": 0.014057277936352364,
+      "retraining_delta_pp_balanced_accuracy": -0.004250628372415299,
+      "combined_delta_vs_original_pp_balanced_accuracy": -0.004250628372415299,
+      "retraining_delta_pp_macro_f1": 0.008166608608539683,
+      "combined_delta_vs_original_pp_macro_f1": 0.008166608608539683,
+      "retraining_delta_pp_weighted_f1": 0.013720294796959465,
+      "combined_delta_vs_original_pp_weighted_f1": 0.013597779375829067
+    }
+  ],
+  "primary_comparison": "retrained versus original model on identical clean test IDs",
+  "secondary_comparison": "retrained clean-test metric versus originally reported full-test metric",
+  "statistics": "equal-weight seed/fold means; population SD; percentage-point deltas from unrounded means"
+}

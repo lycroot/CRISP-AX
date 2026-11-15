@@ -1,0 +1,79 @@
+{
+  "accuracy": 0.875,
+  "balanced_accuracy": 0.875,
+  "macro_f1": 0.8666666666666667,
+  "weighted_f1": 0.8666666666666667,
+  "num_samples": 240,
+  "per_class": [
+    {
+      "class_index": 0,
+      "class_name": "fall_like",
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "support": 60
+    },
+    {
+      "class_index": 1,
+      "class_name": "post_fall_wave",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 60
+    },
+    {
+      "class_index": 2,
+      "class_name": "sit_down",
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 60
+    },
+    {
+      "class_index": 3,
+      "class_name": "stand_up",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 60
+    }
+  ],
+  "confusion_matrix": [
+    [
+      30,
+      0,
+      30,
+      0
+    ],
+    [
+      0,
+      60,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      60,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      60
+    ]
+  ],
+  "test_loss": 0.4972872098286947,
+  "best_epoch": 1,
+  "best_val_macro_f1": 1.0,
+  "arch": "r3d_18",
+  "protocol": "matched_seen_unseen_environment",
+  "condition": "unseen_env",
+  "target_environment": "E2",
+  "test_people": [
+    "P05",
+    "P06"
+  ],
+  "confusion_matrix_png_written": true
+}

@@ -1,0 +1,75 @@
+{
+  "dataset_root": "/autodl-fs/data/crisp-m5/inputs/CRISP-AX",
+  "cache_root": "/autodl-fs/data/crisp-m5/video-cache",
+  "device": "cuda",
+  "class_names": [
+    "bed_fall_sim",
+    "bend_pick",
+    "brush_teeth",
+    "fall_like",
+    "get_up",
+    "lie_down",
+    "post_fall_wave",
+    "reading",
+    "sit_down",
+    "stand_up",
+    "support_wall",
+    "turn_over",
+    "walk",
+    "wash_hands"
+  ],
+  "cache_config": {
+    "frames": 16,
+    "height": 128,
+    "width": 171,
+    "color_space": "RGB",
+    "implementation_version": 1
+  },
+  "training_config": {
+    "epochs": 50,
+    "batch_size": 16,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "patience": 10,
+    "num_workers": 8,
+    "seed": 2026,
+    "device": "cuda",
+    "amp": true,
+    "pretrained": true,
+    "arch": "mc3_18"
+  },
+  "arch": "mc3_18",
+  "model": "torchvision.models.video.mc3_18",
+  "trainable_parameters": 11497422,
+  "weights": "MC3_18_Weights.KINETICS400_V1",
+  "runtime": {
+    "software_versions": {
+      "python": "3.12.3",
+      "numpy": "2.5.0",
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "pyav": "17.1.0",
+      "pillow": "11.3.0"
+    },
+    "accelerator": {
+      "cuda_available": true,
+      "cuda_runtime": "12.8",
+      "cudnn": 91002,
+      "device_name": "NVIDIA GeForce RTX 4090"
+    },
+    "pretrained_checkpoint": {
+      "arch": "mc3_18",
+      "name": "MC3_18_Weights.KINETICS400_V1",
+      "url": "https://download.pytorch.org/models/mc3_18-a90a0ba3.pth",
+      "filename": "mc3_18-a90a0ba3.pth",
+      "local_path": "/root/.cache/torch/hub/checkpoints/mc3_18-a90a0ba3.pth",
+      "sha256": "a90a0ba35ca1242d15b77511ff28bfb29cc596988b5ea36081042f8e2f54212b"
+    }
+  },
+  "exclusion_experiment": {
+    "original_run": "video_loso_mc3_18/test_P09_val_P10",
+    "protocol": "loso",
+    "bundle_id": "675c90687e05e292fa7604dd1dca12f9c623c7a5180014974be1a1e6061c417c",
+    "removed_total": 17
+  }
+}

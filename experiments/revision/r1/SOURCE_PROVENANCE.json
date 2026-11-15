@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "tools/amplitude_qc/sit_stand_all_repeats.py": "b933503ed8e6ca0f9b6877b62c751c65b1f2f1500e36f2b54f096610a947d5ff",
+    "tools/wave_qc/csi.py": "5d2725b26511f45bf75dd123e12411491cb2b3345dea7820854dd0e93d0d810d",
+    "tools/amplitude_qc/analysis.py": "aad9f3aee65b4512c4136ec681d5b9e6c94df41b50841630e7fb91322f3f4907",
+    "tools/amplitude_qc/rx_sensitivity.py": "d8f5d5fedbd547f35de9e6944ee17be2522f1c1bf85d917adfcfef288c401ae7"
+  },
+  "adaptation": "Original numerical function bodies retained. CLI resolves source files from the supplied release manifest; the archived R1 curves replace earlier dual-RX intermediate files as verification inputs."
+}

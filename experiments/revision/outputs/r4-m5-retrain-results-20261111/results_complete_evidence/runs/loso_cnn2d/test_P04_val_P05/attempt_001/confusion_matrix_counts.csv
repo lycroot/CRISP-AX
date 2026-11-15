@@ -1,0 +1,15 @@
+true\pred,bed_fall_sim,bend_pick,brush_teeth,fall_like,get_up,lie_down,post_fall_wave,reading,sit_down,stand_up,support_wall,turn_over,walk,wash_hands
+bed_fall_sim,0,0,0,1,0,2,0,6,0,0,0,21,0,0
+bend_pick,0,34,0,9,0,0,0,0,2,11,3,0,1,0
+brush_teeth,0,0,30,0,0,0,0,0,0,0,0,0,0,0
+fall_like,2,0,0,63,0,2,1,0,10,0,0,12,0,0
+get_up,0,0,0,0,30,0,0,0,0,0,0,0,0,0
+lie_down,0,0,0,0,0,14,0,0,0,0,0,16,0,0
+post_fall_wave,5,0,30,0,0,0,20,27,2,0,0,3,0,3
+reading,1,0,0,0,0,0,0,26,0,0,0,3,0,0
+sit_down,0,0,1,22,0,0,0,0,52,11,3,0,0,0
+stand_up,0,0,0,5,0,2,0,0,51,32,0,0,0,0
+support_wall,0,0,1,4,0,0,0,0,20,1,4,0,0,1
+turn_over,0,0,0,0,0,0,0,1,0,0,0,29,0,0
+walk,0,0,0,0,0,0,0,0,0,0,0,0,29,0
+wash_hands,0,0,27,0,0,0,0,0,0,0,0,0,0,3

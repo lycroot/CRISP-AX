@@ -1,0 +1,8 @@
+{
+  "protocol_sha256": "b3e5c1a63bc91f00c0082337ce8c8db4b42d61a15f6b184d9a867268983c0f85",
+  "paired_test_sets_identical": 15,
+  "participant_and_raw_source_disjoint_runs": 30,
+  "balanced_train_validation_runs": 30,
+  "all_test_windows_once_per_condition": 3638,
+  "formal_runs_verified": 0
+}

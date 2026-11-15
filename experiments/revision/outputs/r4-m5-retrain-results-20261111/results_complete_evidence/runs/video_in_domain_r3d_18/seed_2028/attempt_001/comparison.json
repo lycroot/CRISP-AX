@@ -1,0 +1,37 @@
+{
+  "run_id": "video_in_domain_r3d_18/seed_2028",
+  "protocol": "in_domain",
+  "modality": "video",
+  "model": "r3d_18",
+  "clean_test_n": 1220,
+  "old_all_test": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0
+  },
+  "old_clean_test": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0
+  },
+  "retrained_clean_test": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0
+  },
+  "retraining_delta_pp": {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "weighted_f1": 0.0
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "weighted_f1": 0.0
+  }
+}

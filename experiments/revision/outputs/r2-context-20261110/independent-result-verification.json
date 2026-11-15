@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "b3e5c1a63bc91f00c0082337ce8c8db4b42d61a15f6b184d9a867268983c0f85",
+  "paired_test_sets_identical": 15,
+  "participant_and_raw_source_disjoint_runs": 30,
+  "balanced_train_validation_runs": 30,
+  "all_test_windows_once_per_condition": 3638,
+  "formal_runs_verified": 30,
+  "verification_complete": true,
+  "maximum_metric_recalculation_error": 1.1102230246251565e-16,
+  "prediction_rows_verified": 7276,
+  "cached_video_hashes_matched_prior_audit": 3638
+}

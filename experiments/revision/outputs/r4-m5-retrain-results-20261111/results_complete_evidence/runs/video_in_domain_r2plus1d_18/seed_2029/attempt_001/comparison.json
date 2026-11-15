@@ -1,0 +1,37 @@
+{
+  "run_id": "video_in_domain_r2plus1d_18/seed_2029",
+  "protocol": "in_domain",
+  "modality": "video",
+  "model": "r2plus1d_18",
+  "clean_test_n": 1217,
+  "old_all_test": {
+    "accuracy": 0.9991809991809992,
+    "balanced_accuracy": 0.9985994397759104,
+    "macro_f1": 0.9985993051454937,
+    "weighted_f1": 0.9991809204536302
+  },
+  "old_clean_test": {
+    "accuracy": 0.9991783073130649,
+    "balanced_accuracy": 0.9985994397759104,
+    "macro_f1": 0.9985993051454937,
+    "weighted_f1": 0.999178228326937
+  },
+  "retrained_clean_test": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0
+  },
+  "retraining_delta_pp": {
+    "accuracy": 0.08216926869351049,
+    "balanced_accuracy": 0.1400560224089631,
+    "macro_f1": 0.14006948545063347,
+    "weighted_f1": 0.08217716730629654
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 0.08190008190007703,
+    "balanced_accuracy": 0.1400560224089631,
+    "macro_f1": 0.14006948545063347,
+    "weighted_f1": 0.08190795463698386
+  }
+}

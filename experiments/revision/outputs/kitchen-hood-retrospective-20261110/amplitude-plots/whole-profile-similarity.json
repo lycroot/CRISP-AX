@@ -1,0 +1,819 @@
+{
+  "created_utc": "2026-11-10T12:03:35.299645+00:00",
+  "question": "Do complete subcarrier amplitude profiles retain a similar broad shape from June to November?",
+  "method": "Per-carrier temporal median profile per record; componentwise group median over five records; fixed980 carriers. Pearson r centers each frequency vector by its own across-carrier mean, not by the background condition. Positive raw cosine and symmetric raw distance retained for comparison.",
+  "scope": "June background vs both November backgrounds; June kettle/dry-pot each vs both on/off groups on each November date. All ten group pairs and all three channels retained. No significance test; carriers are not independent repetitions.",
+  "precision": "June float64 profile extraction; November existing float32 cache converted to float64 for calculations.",
+  "source_sha256_before": {
+    "outputs/kitchen-hood-retrospective-20261110/signal-membership.json": "1d199e8c9426a52168707f5d723c48de39a5ac26c760e32a2ac6ec6964358130",
+    "outputs/kitchen-hood-retrospective-20261110/june-features.npz": "d742d446fe72f8b4c2fba25e5a63d5fc212894476dea7ebb53b46aeebcc55f60",
+    "outputs/r4-unoccupied-crossday-20261110/profiles.npz": "535fc2c5ba32c0b3f47bc5e0029ce1741a53e14085fc9544c639b52117fd6dca"
+  },
+  "source_sha256_after": {
+    "outputs/kitchen-hood-retrospective-20261110/signal-membership.json": "1d199e8c9426a52168707f5d723c48de39a5ac26c760e32a2ac6ec6964358130",
+    "outputs/kitchen-hood-retrospective-20261110/june-features.npz": "d742d446fe72f8b4c2fba25e5a63d5fc212894476dea7ebb53b46aeebcc55f60",
+    "outputs/r4-unoccupied-crossday-20261110/profiles.npz": "535fc2c5ba32c0b3f47bc5e0029ce1741a53e14085fc9544c639b52117fd6dca"
+  },
+  "source_bytes_unchanged": true,
+  "script_sha256": "de9df551632e5a86a9c843567f4e02b870317aa926aae9c0b3d2c16bddeab688",
+  "pearson_alternative_formula_max_error": 9.992007221626409e-16,
+  "pearson_alternative_formula_tolerance": 1e-12,
+  "pearson_alternative_formula_all_passed": true,
+  "summaries": {
+    "rx1": {
+      "pearson_r": {
+        "min": 0.8839235398570625,
+        "max": 0.9507316717391296
+      },
+      "uncentered_cosine": {
+        "min": 0.9910170800620592,
+        "max": 0.9956922049423974
+      },
+      "raw_symmetric_distance_pct": {
+        "min": 9.283849228438614,
+        "max": 13.403820934430778
+      }
+    },
+    "rx2": {
+      "pearson_r": {
+        "min": -0.5854436523149594,
+        "max": 0.690728207326088
+      },
+      "uncentered_cosine": {
+        "min": 0.7813042177838818,
+        "max": 0.9877337442704588
+      },
+      "raw_symmetric_distance_pct": {
+        "min": 26.80099842295662,
+        "max": 128.83292371175767
+      }
+    },
+    "joint": {
+      "pearson_r": {
+        "min": 0.8448009493477013,
+        "max": 0.9454345984154023
+      },
+      "uncentered_cosine": {
+        "min": 0.9892855034009327,
+        "max": 0.9966116653774023
+      },
+      "raw_symmetric_distance_pct": {
+        "min": 11.28163847402672,
+        "max": 17.075096098163854
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "background",
+      "november_hood_label": null,
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.9424148739500064,
+      "uncentered_cosine": 0.9956922049423974,
+      "raw_symmetric_distance_pct": 9.283849228438614,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "background",
+      "november_hood_label": null,
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": -0.5403198964377928,
+      "uncentered_cosine": 0.7885270793025616,
+      "raw_symmetric_distance_pct": 128.83292371175767,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "background",
+      "november_hood_label": null,
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.907902144861627,
+      "uncentered_cosine": 0.9930257027423002,
+      "raw_symmetric_distance_pct": 14.61032410786118,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "background",
+      "november_hood_label": null,
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.9476590124356569,
+      "uncentered_cosine": 0.9925980785014309,
+      "raw_symmetric_distance_pct": 12.173384651341452,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "background",
+      "november_hood_label": null,
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": 0.3645586763310846,
+      "uncentered_cosine": 0.9766066375359792,
+      "raw_symmetric_distance_pct": 26.80099842295662,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "background",
+      "november_hood_label": null,
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.9269274898437385,
+      "uncentered_cosine": 0.993502199386577,
+      "raw_symmetric_distance_pct": 11.764259286024776,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "kettle",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.9124168390014276,
+      "uncentered_cosine": 0.9929313843095273,
+      "raw_symmetric_distance_pct": 11.89590874069167,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "kettle",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": -0.5385726681233045,
+      "uncentered_cosine": 0.7831428677306618,
+      "raw_symmetric_distance_pct": 123.71816921063358,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "kettle",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.8784531652240494,
+      "uncentered_cosine": 0.9912665172205184,
+      "raw_symmetric_distance_pct": 15.354851177235348,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "kettle",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.9158802583389811,
+      "uncentered_cosine": 0.993235273864276,
+      "raw_symmetric_distance_pct": 11.634712640151163,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "kettle",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": -0.5854436523149594,
+      "uncentered_cosine": 0.7813042177838818,
+      "raw_symmetric_distance_pct": 126.21462279193688,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "kettle",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.8842524821349123,
+      "uncentered_cosine": 0.9920050926799925,
+      "raw_symmetric_distance_pct": 14.962922353983359,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "kettle",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.9507316717391296,
+      "uncentered_cosine": 0.9950350521133423,
+      "raw_symmetric_distance_pct": 9.969085990053804,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "kettle",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": 0.6724221172516128,
+      "uncentered_cosine": 0.9872500576351236,
+      "raw_symmetric_distance_pct": 38.23460199365211,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "kettle",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.9454345984154023,
+      "uncentered_cosine": 0.9966116653774023,
+      "raw_symmetric_distance_pct": 11.28163847402672,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "kettle",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.9452088410686847,
+      "uncentered_cosine": 0.9945735586059495,
+      "raw_symmetric_distance_pct": 10.436939903012819,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "kettle",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": 0.690728207326088,
+      "uncentered_cosine": 0.9877337442704588,
+      "raw_symmetric_distance_pct": 37.12689278082265,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "kettle",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.9413084755215886,
+      "uncentered_cosine": 0.9963586926397298,
+      "raw_symmetric_distance_pct": 11.287033250526001,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "dry_pot",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.8919227009932057,
+      "uncentered_cosine": 0.9916039777090818,
+      "raw_symmetric_distance_pct": 12.971245809034079,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "dry_pot",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": -0.39740603383399176,
+      "uncentered_cosine": 0.803794686947025,
+      "raw_symmetric_distance_pct": 124.40738783254682,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "dry_pot",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.8507309443084028,
+      "uncentered_cosine": 0.989558352404466,
+      "raw_symmetric_distance_pct": 17.075096098163854,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "dry_pot",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.8839235398570625,
+      "uncentered_cosine": 0.9910170800620592,
+      "raw_symmetric_distance_pct": 13.403820934430778,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "dry_pot",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": -0.49691772973202186,
+      "uncentered_cosine": 0.7968498806865871,
+      "raw_symmetric_distance_pct": 127.84985579032545,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-07",
+      "task": "dry_pot",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.8448009493477013,
+      "uncentered_cosine": 0.9892855034009327,
+      "raw_symmetric_distance_pct": 17.02856729625279,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "dry_pot",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.9106151023277276,
+      "uncentered_cosine": 0.9913793772442816,
+      "raw_symmetric_distance_pct": 13.137389963207193,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "dry_pot",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": 0.5648175918730076,
+      "uncentered_cosine": 0.9818160203447883,
+      "raw_symmetric_distance_pct": 33.18683674111065,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "dry_pot",
+      "november_hood_label": "off",
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.892436744900144,
+      "uncentered_cosine": 0.9931135867558596,
+      "raw_symmetric_distance_pct": 12.84395201453657,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "dry_pot",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "rx1",
+      "pearson_r": 0.904951986256612,
+      "uncentered_cosine": 0.9911675917124593,
+      "raw_symmetric_distance_pct": 13.295529922988665,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "dry_pot",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "rx2",
+      "pearson_r": 0.5292575340533943,
+      "uncentered_cosine": 0.9806884605741212,
+      "raw_symmetric_distance_pct": 32.84677413459598,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005"
+      ]
+    },
+    {
+      "june_date": "2026-06-07",
+      "november_date": "2026-11-08",
+      "task": "dry_pot",
+      "november_hood_label": "on",
+      "june_hood_label": null,
+      "channel": "joint",
+      "pearson_r": 0.8914416559356388,
+      "uncentered_cosine": 0.9930723628061929,
+      "raw_symmetric_distance_pct": 12.759365772709005,
+      "june_sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "november_sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005"
+      ]
+    }
+  ],
+  "historical_june_state_assigned": false
+}

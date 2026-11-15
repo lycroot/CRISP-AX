@@ -1,0 +1,3 @@
+-r baseline/baseline-csi-2dcnn/requirements.txt
+-r baseline/baseline-video-r3d18/requirements.txt
+scipy>=1.10,<2

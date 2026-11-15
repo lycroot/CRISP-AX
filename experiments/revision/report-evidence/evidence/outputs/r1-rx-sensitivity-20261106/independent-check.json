@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "scope": "Independent source review, all saved metrics/RX cache checks, fixed raw packet spot checks and video selection/schema checks; no full duplicate CSI computation and no independent second visual review of all videos.",
+  "records": 1360,
+  "selection_exact_prior": true,
+  "all_saved_RX_exact_prior": true,
+  "curve_channels": [
+    "RX1",
+    "RX2",
+    "Joint"
+  ],
+  "all_record_window_metric_max_error": 0.0,
+  "all_record_near_far_max_error": 0.0,
+  "all_curves_finite": true,
+  "all_state_time_counts_valid": true,
+  "all_2x2_tables_add_up": true,
+  "all_no_long_gap_pairs": true,
+  "state_change_records": 394,
+  "mixed_flags_records": 15,
+  "joint_early_gt_late": 1357,
+  "joint_state_change_stratum": {
+    "n": 394,
+    "early_gt_late": 394
+  },
+  "joint_no_state_change_stratum": {
+    "n": 966,
+    "early_gt_late": 963
+  },
+  "exceptions": [
+    {
+      "sample_id": "S13_P04_fall_like_face_tx_E1_clean_none_R002",
+      "joint_early_over_late": 0.9243443822102847,
+      "byte41_transitions": 0,
+      "existing_audit_flags": "ok"
+    },
+    {
+      "sample_id": "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+      "joint_early_over_late": 0.6830342417526983,
+      "byte41_transitions": 0,
+      "existing_audit_flags": "ok"
+    },
+    {
+      "sample_id": "S07_P02_stand_up_side_link_E2_clean_none_R004",
+      "joint_early_over_late": 0.9883983875521718,
+      "byte41_transitions": 0,
+      "existing_audit_flags": "ok"
+    }
+  ],
+  "summary_joint_by_action_verified": {
+    "fall_like": {
+      "n": 456,
+      "min": 0.9243443822102847,
+      "q25": 1.5704304723688527,
+      "median": 2.33378172510585,
+      "q75": 3.956106079224729,
+      "max": 7.4174746944298535,
+      "count_gt_1": 455
+    },
+    "sit_down": {
+      "n": 454,
+      "min": 0.6830342417526983,
+      "q25": 2.001820201597109,
+      "median": 2.4728721175696196,
+      "q75": 3.2391288936089193,
+      "max": 8.203786903284911,
+      "count_gt_1": 453
+    },
+    "stand_up": {
+      "n": 450,
+      "min": 0.9883983875521718,
+      "q25": 1.8169147543266837,
+      "median": 2.161521012778129,
+      "q75": 2.677451971621002,
+      "max": 6.148015486097705,
+      "count_gt_1": 449
+    }
+  },
+  "switch_candidate_fraction_at_change_median_per_record": 0.8397435897435898,
+  "nochange_candidate_pairs_total": 0,
+  "raw_independent_spotcheck_samples": [
+    "S00_P02_sit_down_face_rx_E1_clean_none_R007",
+    "S02_P01_fall_like_face_rx_E1_clean_none_R001",
+    "S02_P01_sit_down_face_rx_E1_clean_none_R001",
+    "S02_P01_stand_up_face_rx_E1_clean_none_R001",
+    "S06_P02_fall_like_face_rx_E1_clean_none_R005",
+    "S06_P02_sit_down_face_rx_E1_clean_none_R001",
+    "S06_P02_stand_up_face_rx_E1_clean_none_R001",
+    "S07_P02_stand_up_side_link_E2_clean_none_R004",
+    "S13_P04_fall_like_face_tx_E1_clean_none_R002"
+  ],
+  "raw_contingency_and_distance_spotchecks_passed": true,
+  "raw_joint_exchange_invariant_spotchecks_passed": true,
+  "code_and_curves_hashes_verified": true,
+  "video_fixed_selection_30_verified": true,
+  "video_absolute_offset_not_claimed": true,
+  "interpretation_notes": [
+    "1357/1360 is an exploratory early-versus-late inequality count, not accuracy or detection performance.",
+    "State association and near/far contrasts do not establish causal artifact fractions; near coverage is reported.",
+    "Joint amplitude removes sensitivity to pure RX row exchange but loses RX-specific information and is not hardware calibration.",
+    "Video frame/FPS time and CSI FTM first-packet time are separate relative axes; coarse pose checks do not establish precise temporal correspondence."
+  ],
+  "python": "source-ref/report-0001"
+}

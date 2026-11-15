@@ -1,0 +1,70 @@
+{
+  "environment_action_counts": [
+    {
+      "environment": "E1",
+      "action": "fall_like",
+      "count": 304
+    },
+    {
+      "environment": "E1",
+      "action": "post_fall_wave",
+      "count": 305
+    },
+    {
+      "environment": "E1",
+      "action": "sit_down",
+      "count": 304
+    },
+    {
+      "environment": "E1",
+      "action": "stand_up",
+      "count": 300
+    },
+    {
+      "environment": "E2",
+      "action": "fall_like",
+      "count": 312
+    },
+    {
+      "environment": "E2",
+      "action": "post_fall_wave",
+      "count": 305
+    },
+    {
+      "environment": "E2",
+      "action": "sit_down",
+      "count": 300
+    },
+    {
+      "environment": "E2",
+      "action": "stand_up",
+      "count": 300
+    },
+    {
+      "environment": "E3",
+      "action": "fall_like",
+      "count": 300
+    },
+    {
+      "environment": "E3",
+      "action": "post_fall_wave",
+      "count": 303
+    },
+    {
+      "environment": "E3",
+      "action": "sit_down",
+      "count": 300
+    },
+    {
+      "environment": "E3",
+      "action": "stand_up",
+      "count": 305
+    }
+  ],
+  "source_videos_per_environment": {
+    "E2": 12,
+    "E1": 12,
+    "E3": 11
+  },
+  "source_video_count": 35
+}

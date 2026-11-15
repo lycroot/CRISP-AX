@@ -1,0 +1,32 @@
+[
+  {
+    "environment": "E1",
+    "query_id": "S13_P04_fall_like_face_rx_E1_clean_none_R002",
+    "train_id": "S14_P05_post_fall_wave_face_rx_E1_clean_none_R002",
+    "query_action": "fall_like",
+    "train_action": "post_fall_wave",
+    "run_id": "E1_test_P01_P02_seen_env",
+    "query_split": "validation",
+    "thumbnail_rmse_0_255": 10.548005104064941
+  },
+  {
+    "environment": "E2",
+    "query_id": "S24_P08_post_fall_wave_side_link_E2_clean_none_R003",
+    "train_id": "S12_P04_post_fall_wave_side_link_E2_clean_none_R007",
+    "query_action": "post_fall_wave",
+    "train_action": "post_fall_wave",
+    "run_id": "E2_test_P07_P08_seen_env",
+    "query_split": "test",
+    "thumbnail_rmse_0_255": 11.624775886535645
+  },
+  {
+    "environment": "E3",
+    "query_id": "S28_P09_post_fall_wave_cross_link_E3_clean_none_R003",
+    "train_id": "S10_P03_post_fall_wave_cross_link_E3_clean_none_R030",
+    "query_action": "post_fall_wave",
+    "train_action": "post_fall_wave",
+    "run_id": "E3_test_P09_P10_seen_env",
+    "query_split": "test",
+    "thumbnail_rmse_0_255": 18.42496109008789
+  }
+]

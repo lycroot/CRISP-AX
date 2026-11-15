@@ -1,0 +1,16 @@
+{
+  "verified_at": "2026-11-11T18:57:21.9992912+08:00",
+  "local_remote_backend_files_matched": 30,
+  "local_remote_runner_matched": true,
+  "validation_prediction_rows_independently_recounted": 672,
+  "reconstructed_validation_members_match_frozen_splits": true,
+  "all_true_vs_pred_labels_correct_in_rechecked_validation": true,
+  "cyclic_label_control_macro_f1": 0,
+  "files": {
+    "runtime-controls.json": "9a46be5edb0eacdb0bba6f893bb191edad6425be06c446b727e3476a784892f7",
+    "visual-candidates.json": "86569fbad92fdce323ec8965acac9d0b701ae41e84f0ab629e5d427fd8056f4a",
+    "splits-and-pixels.json": "e6ca73f6e8e6ee584034b1482a6b60f098d7165ce300d81b6c53098a4b373b65",
+    "nearest-cross-partition-candidates.png": "67de78626b27bdb105ce02c4100527ddf5ca20a5653da18bd47136d45af25c96",
+    "torchvision-initialization.json": "c5bc95364d7a063ab595963e5e5a54e5aeb3e3455b6f02f56a3845837120c3b2"
+  }
+}

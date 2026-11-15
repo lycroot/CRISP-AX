@@ -1,0 +1,26 @@
+
+START 2026-11-11 11:59:06
+epoch=001 train_loss=2.1859 train_macro_f1=0.1803 val_loss=2.2850 val_macro_f1=0.1155
+epoch=002 train_loss=1.6146 train_macro_f1=0.3577 val_loss=2.3724 val_macro_f1=0.0997
+epoch=003 train_loss=1.2833 train_macro_f1=0.4669 val_loss=2.0104 val_macro_f1=0.1629
+epoch=004 train_loss=1.1371 train_macro_f1=0.5306 val_loss=2.4776 val_macro_f1=0.1389
+epoch=005 train_loss=1.0179 train_macro_f1=0.5684 val_loss=2.2764 val_macro_f1=0.2050
+epoch=006 train_loss=0.9502 train_macro_f1=0.5959 val_loss=2.4687 val_macro_f1=0.1899
+epoch=007 train_loss=0.8848 train_macro_f1=0.6243 val_loss=3.0934 val_macro_f1=0.1607
+epoch=008 train_loss=0.8208 train_macro_f1=0.6538 val_loss=2.7772 val_macro_f1=0.1676
+epoch=009 train_loss=0.7744 train_macro_f1=0.6638 val_loss=4.0324 val_macro_f1=0.1803
+epoch=010 train_loss=0.7624 train_macro_f1=0.6808 val_loss=3.5680 val_macro_f1=0.1783
+epoch=011 train_loss=0.7099 train_macro_f1=0.6857 val_loss=2.9979 val_macro_f1=0.1793
+epoch=012 train_loss=0.7035 train_macro_f1=0.6973 val_loss=3.5248 val_macro_f1=0.2267
+epoch=013 train_loss=0.6770 train_macro_f1=0.7015 val_loss=3.4616 val_macro_f1=0.2250
+epoch=014 train_loss=0.6373 train_macro_f1=0.7238 val_loss=2.9189 val_macro_f1=0.1792
+epoch=015 train_loss=0.6167 train_macro_f1=0.7321 val_loss=4.5983 val_macro_f1=0.1565
+epoch=016 train_loss=0.6245 train_macro_f1=0.7274 val_loss=3.3681 val_macro_f1=0.2055
+epoch=017 train_loss=0.6143 train_macro_f1=0.7453 val_loss=2.9980 val_macro_f1=0.1958
+epoch=018 train_loss=0.5719 train_macro_f1=0.7507 val_loss=3.9416 val_macro_f1=0.1731
+epoch=019 train_loss=0.5521 train_macro_f1=0.7640 val_loss=4.2782 val_macro_f1=0.1436
+epoch=020 train_loss=0.5436 train_macro_f1=0.7672 val_loss=3.7102 val_macro_f1=0.1817
+epoch=021 train_loss=0.5134 train_macro_f1=0.7751 val_loss=5.5739 val_macro_f1=0.1713
+epoch=022 train_loss=0.5235 train_macro_f1=0.7674 val_loss=4.5415 val_macro_f1=0.1564
+early_stop epoch=22
+COMPLETE loso_cnn2d/test_P06_val_P07: {'accuracy': -9.985528219971057, 'balanced_accuracy': -7.913466461853558, 'macro_f1': -11.726714149958795, 'weighted_f1': -11.742739263302765}

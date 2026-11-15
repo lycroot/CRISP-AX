@@ -1,0 +1,37 @@
+{
+  "run_id": "loso_resnet18/test_P03_val_P04",
+  "protocol": "loso",
+  "modality": "csi",
+  "model": "resnet18",
+  "clean_test_n": 688,
+  "old_all_test": {
+    "accuracy": 0.47246376811594204,
+    "balanced_accuracy": 0.5035714285714287,
+    "macro_f1": 0.4375162431602755,
+    "weighted_f1": 0.4268007735891069
+  },
+  "old_clean_test": {
+    "accuracy": 0.47238372093023256,
+    "balanced_accuracy": 0.5034301856335756,
+    "macro_f1": 0.43742051632994805,
+    "weighted_f1": 0.42721306952503785
+  },
+  "retrained_clean_test": {
+    "accuracy": 0.5334302325581395,
+    "balanced_accuracy": 0.5391041162227602,
+    "macro_f1": 0.5030030153066788,
+    "weighted_f1": 0.5122522984720335
+  },
+  "retraining_delta_pp": {
+    "accuracy": 6.104651162790692,
+    "balanced_accuracy": 3.5673930589184666,
+    "macro_f1": 6.558249897673074,
+    "weighted_f1": 8.503922894699562
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 6.096646444219744,
+    "balanced_accuracy": 3.553268765133155,
+    "macro_f1": 6.54867721464033,
+    "weighted_f1": 8.545152488292656
+  }
+}

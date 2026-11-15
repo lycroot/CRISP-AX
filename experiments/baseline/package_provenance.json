@@ -1,0 +1,39 @@
+{
+  "snapshot_date": "2026-11-10",
+  "timezone": "Asia/Shanghai",
+  "source_git_head": "bdb8549c00fa1578431eb09548f59476b7606e47",
+  "source_snapshot_matches_historical_training_commit": "not established",
+  "selected_source_file_count": 69,
+  "evidence_source_root": "outputs/baseline-multiarc-20260902/axhome_multiarc_v2_json_csv_evidence",
+  "evidence_file_count": 734,
+  "run_config_count": 105,
+  "predictions_count": 105,
+  "split_assignments_count": 65,
+  "loso_folds_count": 7,
+  "checkpoint_count": 0,
+  "raw_data_included": false,
+  "training_executed": false,
+  "upload_executed": false,
+  "source_status_at_packaging": [
+    "?? scripts/autodl/wait_for_v2_and_shutdown.sh"
+  ],
+  "included_scripts": [
+    "run_multiarc_baselines_v2.sh",
+    "activate_pytorch.sh",
+    "verify_multiarc_results.py",
+    "verify_multiarc_caches.py",
+    "verify_video_weights.py",
+    "prefetch_video_weights.sh"
+  ],
+  "exclusions": [
+    "raw CSI/video/metadata data",
+    "training caches",
+    "trained or pretrained weights",
+    "first-round results",
+    "prepare_and_train_v2.sh (depends on old absolute source guards)",
+    "first-round/resume/shutdown operational scripts",
+    "ancillary REFERENCES.md and DATASET_PROFILE.md",
+    "manuscript, ethics and reviewer correspondence",
+    "upload helpers and credentials"
+  ]
+}

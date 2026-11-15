@@ -1,0 +1,37 @@
+{
+  "run_id": "in_domain_cnn2d/seed_2026",
+  "protocol": "in_domain",
+  "modality": "csi",
+  "model": "cnn2d",
+  "clean_test_n": 1216,
+  "old_all_test": {
+    "accuracy": 0.7755937755937756,
+    "balanced_accuracy": 0.8309146116721087,
+    "macro_f1": 0.8084918782117471,
+    "weighted_f1": 0.771754412744817
+  },
+  "old_clean_test": {
+    "accuracy": 0.7771381578947368,
+    "balanced_accuracy": 0.831923193372868,
+    "macro_f1": 0.8101342674491451,
+    "weighted_f1": 0.773256576589115
+  },
+  "retrained_clean_test": {
+    "accuracy": 0.803453947368421,
+    "balanced_accuracy": 0.8647288557527002,
+    "macro_f1": 0.8433998683868762,
+    "weighted_f1": 0.7969059730005557
+  },
+  "retraining_delta_pp": {
+    "accuracy": 2.631578947368418,
+    "balanced_accuracy": 3.280566237983218,
+    "macro_f1": 3.326560093773112,
+    "weighted_f1": 2.3649396411440704
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 2.7860171774645393,
+    "balanced_accuracy": 3.3814244080591527,
+    "macro_f1": 3.4907990175129133,
+    "weighted_f1": 2.5151560255738614
+  }
+}

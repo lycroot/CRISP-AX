@@ -1,0 +1,15 @@
+
+START 2026-11-11 13:06:23
+epoch=001 train_loss=0.2496 train_macro_f1=0.9358 val_loss=0.0039 val_macro_f1=1.0000
+epoch=002 train_loss=0.0393 train_macro_f1=0.9912 val_loss=0.0038 val_macro_f1=0.9989
+epoch=003 train_loss=0.0206 train_macro_f1=0.9956 val_loss=0.0007 val_macro_f1=1.0000
+epoch=004 train_loss=0.0210 train_macro_f1=0.9961 val_loss=0.0009 val_macro_f1=1.0000
+epoch=005 train_loss=0.0150 train_macro_f1=0.9961 val_loss=0.0006 val_macro_f1=1.0000
+epoch=006 train_loss=0.0182 train_macro_f1=0.9959 val_loss=0.0007 val_macro_f1=1.0000
+epoch=007 train_loss=0.0169 train_macro_f1=0.9957 val_loss=0.0015 val_macro_f1=1.0000
+epoch=008 train_loss=0.0125 train_macro_f1=0.9975 val_loss=0.0002 val_macro_f1=1.0000
+epoch=009 train_loss=0.0085 train_macro_f1=0.9972 val_loss=0.0001 val_macro_f1=1.0000
+epoch=010 train_loss=0.0132 train_macro_f1=0.9966 val_loss=0.0004 val_macro_f1=1.0000
+epoch=011 train_loss=0.0065 train_macro_f1=0.9976 val_loss=0.0006 val_macro_f1=1.0000
+early_stop epoch=11
+COMPLETE video_in_domain_r3d_18/seed_2029: {'accuracy': 0.0, 'balanced_accuracy': 0.0, 'macro_f1': 0.0, 'weighted_f1': 0.0}

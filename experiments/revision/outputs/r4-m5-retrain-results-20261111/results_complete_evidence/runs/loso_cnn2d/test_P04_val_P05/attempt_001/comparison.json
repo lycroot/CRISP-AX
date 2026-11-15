@@ -1,0 +1,37 @@
+{
+  "run_id": "loso_cnn2d/test_P04_val_P05",
+  "protocol": "loso",
+  "modality": "csi",
+  "model": "cnn2d",
+  "clean_test_n": 689,
+  "old_all_test": {
+    "accuracy": 0.3904208998548621,
+    "balanced_accuracy": 0.3967483538473777,
+    "macro_f1": 0.3768292040506923,
+    "weighted_f1": 0.3900579525258885
+  },
+  "old_clean_test": {
+    "accuracy": 0.3904208998548621,
+    "balanced_accuracy": 0.3967483538473777,
+    "macro_f1": 0.3768292040506923,
+    "weighted_f1": 0.3900579525258885
+  },
+  "retrained_clean_test": {
+    "accuracy": 0.5312046444121916,
+    "balanced_accuracy": 0.5684104546735934,
+    "macro_f1": 0.5089922715979402,
+    "weighted_f1": 0.5064076164290379
+  },
+  "retraining_delta_pp": {
+    "accuracy": 14.07837445573295,
+    "balanced_accuracy": 17.166210082621568,
+    "macro_f1": 13.216306754724794,
+    "weighted_f1": 11.634966390314938
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 14.07837445573295,
+    "balanced_accuracy": 17.166210082621568,
+    "macro_f1": 13.216306754724794,
+    "weighted_f1": 11.634966390314938
+  }
+}

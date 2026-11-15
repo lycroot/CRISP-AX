@@ -1,0 +1,37 @@
+{
+  "run_id": "video_loso_mc3_18/test_P02_val_P03",
+  "protocol": "loso",
+  "modality": "video",
+  "model": "mc3_18",
+  "clean_test_n": 695,
+  "old_all_test": {
+    "accuracy": 0.9827338129496402,
+    "balanced_accuracy": 0.975,
+    "macro_f1": 0.9753336874971995,
+    "weighted_f1": 0.9825716711111022
+  },
+  "old_clean_test": {
+    "accuracy": 0.9827338129496402,
+    "balanced_accuracy": 0.975,
+    "macro_f1": 0.9753336874971995,
+    "weighted_f1": 0.9825716711111022
+  },
+  "retrained_clean_test": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0
+  },
+  "retraining_delta_pp": {
+    "accuracy": 1.726618705035976,
+    "balanced_accuracy": 2.500000000000002,
+    "macro_f1": 2.466631250280049,
+    "weighted_f1": 1.7428328888897782
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": 1.726618705035976,
+    "balanced_accuracy": 2.500000000000002,
+    "macro_f1": 2.466631250280049,
+    "weighted_f1": 1.7428328888897782
+  }
+}

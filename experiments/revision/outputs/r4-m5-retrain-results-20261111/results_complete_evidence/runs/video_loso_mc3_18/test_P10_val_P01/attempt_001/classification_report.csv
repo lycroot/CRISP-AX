@@ -1,0 +1,15 @@
+class_index,class_name,precision,recall,f1,support
+0,bed_fall_sim,1.0,1.0,1.0,31
+1,bend_pick,1.0,0.8360655737704918,0.9107142857142857,61
+2,brush_teeth,1.0,1.0,1.0,30
+3,fall_like,1.0,1.0,1.0,90
+4,get_up,1.0,1.0,1.0,28
+5,lie_down,1.0,1.0,1.0,30
+6,post_fall_wave,1.0,1.0,1.0,92
+7,reading,1.0,1.0,1.0,30
+8,sit_down,1.0,1.0,1.0,90
+9,stand_up,1.0,1.0,1.0,90
+10,support_wall,0.7560975609756098,1.0,0.8611111111111112,31
+11,turn_over,1.0,1.0,1.0,30
+12,walk,1.0,1.0,1.0,30
+13,wash_hands,1.0,1.0,1.0,30

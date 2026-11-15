@@ -1,0 +1,12 @@
+{
+  "seed": 20261106,
+  "synthetic_packetwise_RX_exchange_joint_exact": true,
+  "generalized_dual_RX_matches_original_process_exact": true,
+  "processed_joint_RX_exchange_exact": true,
+  "records": 1360,
+  "all_old_RX_curves_exact": true,
+  "all_source_hashes_verified": true,
+  "all_real_packet_exchange_joint_exact": true,
+  "npz_sha256": "077777ff2b3229369c3a152ed899ebc57825a11ffa65f6ced5cc077d6a789373",
+  "sample_checks_sha256": "5b469a892c41936376bbb64915b7229797d52298f3fec9a1566befe129d109c0"
+}

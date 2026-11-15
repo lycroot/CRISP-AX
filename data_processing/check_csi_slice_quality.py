@@ -302,7 +302,7 @@ def make_video_review_rule(
             prefix=expr.split("*", 1)[0],
         )
 
-    from_match = re.fullmatch(r"(.+_R)(\d{3})\s*之后", expr)
+    from_match = re.fullmatch(r"(.+_R)(\d{3})\s*\u4e4b\u540e", expr)
     if from_match:
         return VideoReviewRule(
             session_id=session_id,
@@ -352,7 +352,7 @@ def parse_video_review_rules(markdown_text: str) -> list[VideoReviewRule]:
 
     for raw_line in markdown_text.splitlines():
         line = raw_line.strip()
-        if line.startswith("## 详细问题清单"):
+        if line.startswith("## \u8be6\u7ec6\u95ee\u9898\u6e05\u5355"):
             in_detail_table = True
             saw_detail_heading = True
             continue
@@ -669,9 +669,9 @@ def build_quality_row(
     matched_reviews = matching_review_rules(sample_id, review_rules)
     if matched_reviews:
         flags.append("video_review_issue")
-        if any("✅" in rule.resample_status or "已补采" in rule.resample_status or "有补采" in rule.resample_status for rule in matched_reviews):
+        if any("✅" in rule.resample_status or "\u5df2\u8865\u91c7" in rule.resample_status or "\u6709\u8865\u91c7" in rule.resample_status for rule in matched_reviews):
             flags.append("video_review_resampled_available")
-        if any("❌" in rule.resample_status or "未补采" in rule.resample_status or "未修正" in rule.resample_status for rule in matched_reviews):
+        if any("❌" in rule.resample_status or "\u672a\u8865\u91c7" in rule.resample_status or "\u672a\u4fee\u6b63" in rule.resample_status for rule in matched_reviews):
             flags.append("video_review_unresolved")
 
     if quality.notes:

@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-11-10T11:36:12.544901+00:00",
+  "passed": true,
+  "scope": "Independent arithmetic recomputation of every November hold-date and June group/individual candidate score; no extra experiments or parameter changes.",
+  "method": "Read saved raw profiles afresh; numpy.median profiles and normalizers instead of explicit-sort helper; math.fsum norms/dot products instead of vector BLAS. Recompute four fixed metrics and all preference signs.",
+  "numeric_scores_checked": 1536,
+  "maximum_absolute_error": 5.684341886080802e-14,
+  "absolute_tolerance": 1e-10,
+  "preference_decisions_checked": 768,
+  "preference_mismatches": [],
+  "source_sha256": {
+    "signal-freeze.json": "707ecb698bdcad12b689413eac4f9b79683ee34aa63d92ef08c4c07f141c8864",
+    "june-features.npz": "d742d446fe72f8b4c2fba25e5a63d5fc212894476dea7ebb53b46aeebcc55f60",
+    "signal-crossday-validation.json": "664e5bb1235139fb94020ebe7199058d8c50aa8bc0118801c47e4f1ad5f5e825",
+    "signal-june-comparisons.json": "0dc0ceff1c0c3d61c076e4126b45e1c7ebb97d7b73f7813d1e92f7eac3ba7ed0"
+  }
+}

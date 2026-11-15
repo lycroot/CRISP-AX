@@ -1,0 +1,4016 @@
+{
+  "created_date": "2026-11-10",
+  "scope": "Independent group summaries from two saved source files only; no raw-data reparse and no acquisition label changes.",
+  "input_sha256": {
+    "june-features.json": "1f6e8e2ee9485b8bc260f747d7b247765895bc8f6b0cb5787c10ab0633294303",
+    "signal-membership.json": "1d199e8c9426a52168707f5d723c48de39a5ac26c760e32a2ac6ec6964358130"
+  },
+  "definitions": {
+    "L": "Per-record median across time of the target-MAC envelope; each packet envelope is the median over the fixed980 carriers.",
+    "Q": "Per-record 1.4826 times temporal MAD of that envelope.",
+    "group_summary": "Median, minimum and maximum across all five whole-record L or Q values, not a pooled-packet statistic.",
+    "joint": "sqrt(RX1 magnitude squared + RX2 magnitude squared) before carrier/time summaries.",
+    "units": "raw receiver amplitude units; no absolute gain calibration",
+    "precision": "June features extracted in float64; November saved features originally computed in float32, read as Python floats here."
+  },
+  "membership_checks": {
+    "passed": true,
+    "total_unique_records": 75,
+    "date_counts": {
+      "2026-06-07": 15,
+      "2026-11-07": 30,
+      "2026-11-08": 30
+    },
+    "groups": 15,
+    "records_per_group": 5,
+    "all_groups_R1_to_R5": true,
+    "all_dates_match_start_unix_ns_UTCplus8": true,
+    "june_features_match_frozen_membership_ids_tasks_dates_dat_sha": true,
+    "november_conditions_match_task_and_recorded_hood_label": true,
+    "all_june_hood_labels_null": true,
+    "november9_excluded_records": 6,
+    "november9_included_records": 0
+  },
+  "groups": [
+    {
+      "date": "2026-06-07",
+      "condition": "June_background",
+      "task": "background",
+      "recorded_hood_label": null,
+      "count": 5,
+      "sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S01_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 144.15267697533127,
+            "min": 141.9057654688457,
+            "max": 145.83552379307312,
+            "record_values": [
+              141.9057654688457,
+              142.79442353309068,
+              145.83552379307312,
+              145.00172411743046,
+              144.15267697533127
+            ]
+          },
+          "Q": {
+            "median": 3.665507123695758,
+            "min": 3.2379782366111067,
+            "max": 4.968796801269751,
+            "record_values": [
+              4.113532569308251,
+              3.2379782366111067,
+              3.665507123695758,
+              3.424435187208596,
+              4.968796801269751
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 67.57765639038102,
+            "min": 61.40032573203501,
+            "max": 68.11019057326075,
+            "record_values": [
+              68.11019057326075,
+              67.60177512462228,
+              61.5223536610881,
+              67.57765639038102,
+              61.40032573203501
+            ]
+          },
+          "Q": {
+            "median": 3.183566841326898,
+            "min": 1.636078138673003,
+            "max": 6.009920727374187,
+            "record_values": [
+              3.183566841326898,
+              6.009920727374187,
+              1.636078138673003,
+              2.438063537818884,
+              3.2263994369752704
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 161.63307204612218,
+            "min": 159.4678558688881,
+            "max": 162.93480277662727,
+            "record_values": [
+              161.63307204612218,
+              162.03083315255702,
+              161.10864551887101,
+              162.93480277662727,
+              159.4678558688881
+            ]
+          },
+          "Q": {
+            "median": 4.080672125037202,
+            "min": 3.5165283728124717,
+            "max": 6.0745513778094296,
+            "record_values": [
+              4.007619646016384,
+              4.7575031122521185,
+              3.5165283728124717,
+              4.080672125037202,
+              6.0745513778094296
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-06-07",
+      "condition": "June_kettle",
+      "task": "kettle",
+      "recorded_hood_label": null,
+      "count": 5,
+      "sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 142.52367671602457,
+            "min": 140.7621705018303,
+            "max": 142.9860060756991,
+            "record_values": [
+              142.52367671602457,
+              141.168098301955,
+              142.919541801249,
+              142.9860060756991,
+              140.7621705018303
+            ]
+          },
+          "Q": {
+            "median": 4.082713403570916,
+            "min": 3.014718021390334,
+            "max": 4.413766818807448,
+            "record_values": [
+              3.014718021390334,
+              4.082713403570916,
+              4.087215985598982,
+              3.420052401679811,
+              4.413766818807448
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 65.15365321821265,
+            "min": 63.09515825502838,
+            "max": 68.15598791663484,
+            "record_values": [
+              65.15365321821265,
+              64.59101362594497,
+              68.15598791663484,
+              65.95831919253638,
+              63.09515825502838
+            ]
+          },
+          "Q": {
+            "median": 4.8204989295438585,
+            "min": 3.7955823032320533,
+            "max": 6.932913344343534,
+            "record_values": [
+              4.8204989295438585,
+              6.794282659692977,
+              4.428497942855208,
+              6.932913344343534,
+              3.7955823032320533
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 158.83322693937166,
+            "min": 157.8559452021375,
+            "max": 161.81006581933667,
+            "record_values": [
+              158.83322693937166,
+              158.3066641686152,
+              161.02555180224573,
+              161.81006581933667,
+              157.8559452021375
+            ]
+          },
+          "Q": {
+            "median": 4.571595904373006,
+            "min": 4.382682437263424,
+            "max": 6.017286203704554,
+            "record_values": [
+              4.571595904373006,
+              6.017286203704554,
+              4.382682437263424,
+              4.402095805915132,
+              5.873408743325896
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-06-07",
+      "condition": "June_dry_pot",
+      "task": "dry_pot",
+      "recorded_hood_label": null,
+      "count": 5,
+      "sample_ids": [
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+        "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 139.4435363955941,
+            "min": 137.90032364179055,
+            "max": 140.96262848653663,
+            "record_values": [
+              139.4435363955941,
+              140.48118894844657,
+              139.27311256664973,
+              140.96262848653663,
+              137.90032364179055
+            ]
+          },
+          "Q": {
+            "median": 3.8052538417553667,
+            "min": 3.510852717965147,
+            "max": 4.127963458315792,
+            "record_values": [
+              4.127963458315792,
+              3.608851468064499,
+              3.510852717965147,
+              3.8052538417553667,
+              3.815385912552814
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 66.15509645381518,
+            "min": 62.8350713531136,
+            "max": 67.9558483149562,
+            "record_values": [
+              62.8350713531136,
+              67.9558483149562,
+              66.09840455304874,
+              67.19374806122997,
+              66.15509645381518
+            ]
+          },
+          "Q": {
+            "median": 5.818620767574648,
+            "min": 2.4711003494191854,
+            "max": 7.352009756767032,
+            "record_values": [
+              6.9662556797114155,
+              5.818620767574648,
+              2.7483877077342043,
+              7.352009756767032,
+              2.4711003494191854
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 159.21051414703146,
+            "min": 158.1486411197088,
+            "max": 162.013597287937,
+            "record_values": [
+              159.21051414703146,
+              160.83451630091326,
+              158.44075074132988,
+              162.013597287937,
+              158.1486411197088
+            ]
+          },
+          "Q": {
+            "median": 5.833295137104036,
+            "min": 3.840351987151021,
+            "max": 6.168997777923859,
+            "record_values": [
+              6.168997777923859,
+              5.889211751317009,
+              3.840351987151021,
+              5.833295137104036,
+              4.141067036522244
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "condition": "E4_background",
+      "task": "background",
+      "recorded_hood_label": null,
+      "count": 5,
+      "sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S32_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 140.0946044921875,
+            "min": 136.82379150390625,
+            "max": 140.76576232910156,
+            "record_values": [
+              137.81507873535156,
+              140.76576232910156,
+              136.82379150390625,
+              140.0946044921875,
+              140.56137084960938
+            ]
+          },
+          "Q": {
+            "median": 3.26418137550354,
+            "min": 2.4685416221618652,
+            "max": 4.612945556640625,
+            "record_values": [
+              3.26418137550354,
+              2.4685416221618652,
+              2.7040212154388428,
+              4.602810382843018,
+              4.612945556640625
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 12.649110794067383,
+            "min": 12.165525436401367,
+            "max": 13.601470947265625,
+            "record_values": [
+              12.369317054748535,
+              12.165525436401367,
+              12.649110794067383,
+              13.379035949707031,
+              13.601470947265625
+            ]
+          },
+          "Q": {
+            "median": 0.8538761138916016,
+            "min": 0.6561326384544373,
+            "max": 1.0821870565414429,
+            "record_values": [
+              0.9853619337081909,
+              0.6832205057144165,
+              0.6561326384544373,
+              1.0821870565414429,
+              0.8538761138916016
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 140.85809326171875,
+            "min": 137.52362060546875,
+            "max": 141.5811767578125,
+            "record_values": [
+              138.65965270996094,
+              141.5811767578125,
+              137.52362060546875,
+              140.85809326171875,
+              141.385986328125
+            ]
+          },
+          "Q": {
+            "median": 3.283071279525757,
+            "min": 2.5592360496520996,
+            "max": 4.705291271209717,
+            "record_values": [
+              3.283071279525757,
+              2.5592360496520996,
+              2.8293280601501465,
+              4.705291271209717,
+              4.643757343292236
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "condition": "E4_hood",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "count": 5,
+      "sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R001",
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R002",
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R003",
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R004",
+        "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 140.21234130859375,
+            "min": 138.2931671142578,
+            "max": 140.52401733398438,
+            "record_values": [
+              138.2931671142578,
+              140.46707153320312,
+              138.90823364257812,
+              140.52401733398438,
+              140.21234130859375
+            ]
+          },
+          "Q": {
+            "median": 4.105032444000244,
+            "min": 3.5063345432281494,
+            "max": 4.83848237991333,
+            "record_values": [
+              4.75892972946167,
+              3.5063345432281494,
+              4.83848237991333,
+              4.105032444000244,
+              3.734438896179199
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 14.03566837310791,
+            "min": 13.152946472167969,
+            "max": 15.620499610900879,
+            "record_values": [
+              15.033296585083008,
+              13.152946472167969,
+              13.928388595581055,
+              15.620499610900879,
+              14.03566837310791
+            ]
+          },
+          "Q": {
+            "median": 1.0963785648345947,
+            "min": 0.8942915201187134,
+            "max": 1.3194904327392578,
+            "record_values": [
+              0.8942915201187134,
+              1.0963785648345947,
+              1.3194904327392578,
+              1.2251043319702148,
+              0.929372251033783
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 141.1417236328125,
+            "min": 139.25515747070312,
+            "max": 141.5150146484375,
+            "record_values": [
+              139.25515747070312,
+              141.25506591796875,
+              139.76315307617188,
+              141.5150146484375,
+              141.1417236328125
+            ]
+          },
+          "Q": {
+            "median": 4.2343549728393555,
+            "min": 3.6316189765930176,
+            "max": 4.876533508300781,
+            "record_values": [
+              4.876533508300781,
+              3.6316189765930176,
+              4.851773262023926,
+              4.2343549728393555,
+              3.768169403076172
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "condition": "E4_kettle_hood_off",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "count": 5,
+      "sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 138.6560516357422,
+            "min": 138.1103973388672,
+            "max": 139.61822509765625,
+            "record_values": [
+              138.5008544921875,
+              139.61196899414062,
+              139.61822509765625,
+              138.1103973388672,
+              138.6560516357422
+            ]
+          },
+          "Q": {
+            "median": 2.55833101272583,
+            "min": 2.426938533782959,
+            "max": 3.89892840385437,
+            "record_values": [
+              2.441711187362671,
+              3.2792932987213135,
+              3.89892840385437,
+              2.426938533782959,
+              2.55833101272583
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 14.142135620117188,
+            "min": 13.095675468444824,
+            "max": 16.20166778564453,
+            "record_values": [
+              13.892443656921387,
+              16.20166778564453,
+              14.142135620117188,
+              14.21267032623291,
+              13.095675468444824
+            ]
+          },
+          "Q": {
+            "median": 0.9687286019325256,
+            "min": 0.7498923540115356,
+            "max": 1.7224767208099365,
+            "record_values": [
+              0.8165854215621948,
+              1.7224767208099365,
+              1.1313714981079102,
+              0.9687286019325256,
+              0.7498923540115356
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 139.4775848388672,
+            "min": 139.06832885742188,
+            "max": 140.7879638671875,
+            "record_values": [
+              139.33230590820312,
+              140.7879638671875,
+              140.59515380859375,
+              139.06832885742188,
+              139.4775848388672
+            ]
+          },
+          "Q": {
+            "median": 2.6247963905334473,
+            "min": 2.464062452316284,
+            "max": 3.9952898025512695,
+            "record_values": [
+              2.519702911376953,
+              3.238323450088501,
+              3.9952898025512695,
+              2.464062452316284,
+              2.6247963905334473
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "condition": "E4_kettle_hood_on",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "count": 5,
+      "sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 140.44570922851562,
+            "min": 138.33383178710938,
+            "max": 141.0726776123047,
+            "record_values": [
+              140.47064208984375,
+              138.33383178710938,
+              140.00892639160156,
+              140.44570922851562,
+              141.0726776123047
+            ]
+          },
+          "Q": {
+            "median": 2.9650189876556396,
+            "min": 2.4609856605529785,
+            "max": 3.628089666366577,
+            "record_values": [
+              3.628089666366577,
+              2.507316827774048,
+              2.9650189876556396,
+              2.4609856605529785,
+              3.5922327041625977
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 13.435015678405762,
+            "min": 12.727922439575195,
+            "max": 13.928388595581055,
+            "record_values": [
+              13.928388595581055,
+              13.746957778930664,
+              13.435015678405762,
+              13.247304916381836,
+              12.727922439575195
+            ]
+          },
+          "Q": {
+            "median": 0.8338097929954529,
+            "min": 0.7703955769538879,
+            "max": 0.8698773980140686,
+            "record_values": [
+              0.8698773980140686,
+              0.8463625311851501,
+              0.8110018968582153,
+              0.7703955769538879,
+              0.8338097929954529
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 141.3453369140625,
+            "min": 139.15997314453125,
+            "max": 141.9568634033203,
+            "record_values": [
+              141.37095642089844,
+              139.15997314453125,
+              140.88116455078125,
+              141.3453369140625,
+              141.9568634033203
+            ]
+          },
+          "Q": {
+            "median": 2.965064287185669,
+            "min": 2.500892162322998,
+            "max": 3.641561508178711,
+            "record_values": [
+              3.641561508178711,
+              2.586484909057617,
+              2.965064287185669,
+              2.500892162322998,
+              3.6188371181488037
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "condition": "E4_dry_pot_hood_off",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "count": 5,
+      "sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 139.62271118164062,
+            "min": 138.57302856445312,
+            "max": 140.71780395507812,
+            "record_values": [
+              140.71780395507812,
+              140.08926391601562,
+              139.62271118164062,
+              139.49014282226562,
+              138.57302856445312
+            ]
+          },
+          "Q": {
+            "median": 2.682439088821411,
+            "min": 2.536907434463501,
+            "max": 2.888169765472412,
+            "record_values": [
+              2.536907434463501,
+              2.888169765472412,
+              2.6082026958465576,
+              2.682439088821411,
+              2.721010684967041
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 14.21267032623291,
+            "min": 13.964194297790527,
+            "max": 14.317821502685547,
+            "record_values": [
+              14.142135620117188,
+              14.21267032623291,
+              14.21267032623291,
+              14.317821502685547,
+              13.964194297790527
+            ]
+          },
+          "Q": {
+            "median": 1.0360805988311768,
+            "min": 0.7715238928794861,
+            "max": 1.216660499572754,
+            "record_values": [
+              0.7715238928794861,
+              1.216660499572754,
+              0.8186214566230774,
+              1.0360805988311768,
+              1.2027560472488403
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 140.69293212890625,
+            "min": 139.60659790039062,
+            "max": 141.7198028564453,
+            "record_values": [
+              141.7198028564453,
+              141.23562622070312,
+              140.69293212890625,
+              140.60848999023438,
+              139.60659790039062
+            ]
+          },
+          "Q": {
+            "median": 2.60500168800354,
+            "min": 2.454538106918335,
+            "max": 2.810166835784912,
+            "record_values": [
+              2.454538106918335,
+              2.810166835784912,
+              2.5304033756256104,
+              2.6096959114074707,
+              2.60500168800354
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "condition": "E4_dry_pot_hood_on",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "count": 5,
+      "sample_ids": [
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+        "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 140.87759399414062,
+            "min": 138.2859344482422,
+            "max": 141.5,
+            "record_values": [
+              138.2859344482422,
+              140.87759399414062,
+              141.5,
+              140.89178466796875,
+              140.44393920898438
+            ]
+          },
+          "Q": {
+            "median": 2.6346826553344727,
+            "min": 2.5208451747894287,
+            "max": 2.663006067276001,
+            "record_values": [
+              2.663006067276001,
+              2.614661455154419,
+              2.655902624130249,
+              2.5208451747894287,
+              2.6346826553344727
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 13.601470947265625,
+            "min": 13.247304916381836,
+            "max": 13.928388595581055,
+            "record_values": [
+              13.601470947265625,
+              13.247304916381836,
+              13.928388595581055,
+              13.601470947265625,
+              13.379035949707031
+            ]
+          },
+          "Q": {
+            "median": 0.7321321368217468,
+            "min": 0.6437410712242126,
+            "max": 0.9564827084541321,
+            "record_values": [
+              0.6437410712242126,
+              0.9564827084541321,
+              0.7321321368217468,
+              0.6649823784828186,
+              0.9470815658569336
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 141.74447631835938,
+            "min": 139.20668029785156,
+            "max": 142.53421020507812,
+            "record_values": [
+              139.20668029785156,
+              141.74447631835938,
+              142.53421020507812,
+              141.80612182617188,
+              141.42401123046875
+            ]
+          },
+          "Q": {
+            "median": 2.612602949142456,
+            "min": 2.448045492172241,
+            "max": 2.6407341957092285,
+            "record_values": [
+              2.612602949142456,
+              2.570434093475342,
+              2.6407341957092285,
+              2.448045492172241,
+              2.6391844749450684
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "condition": "E4_background",
+      "task": "background",
+      "recorded_hood_label": null,
+      "count": 5,
+      "sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+        "S33_NONE_background_idle_cross_link_E4_clean_none_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 140.07318115234375,
+            "min": 138.15478515625,
+            "max": 140.79232788085938,
+            "record_values": [
+              140.29342651367188,
+              140.79232788085938,
+              138.15478515625,
+              140.07318115234375,
+              139.83810424804688
+            ]
+          },
+          "Q": {
+            "median": 2.6685373783111572,
+            "min": 2.460080623626709,
+            "max": 2.7043378353118896,
+            "record_values": [
+              2.689293622970581,
+              2.460080623626709,
+              2.7043378353118896,
+              2.6685373783111572,
+              2.55876088142395
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 82.09750366210938,
+            "min": 80.61479187011719,
+            "max": 82.52877807617188,
+            "record_values": [
+              82.37110900878906,
+              82.09750366210938,
+              80.61479187011719,
+              82.52877807617188,
+              81.9603500366211
+            ]
+          },
+          "Q": {
+            "median": 0.8909942507743835,
+            "min": 0.7939882278442383,
+            "max": 1.0793054103851318,
+            "record_values": [
+              0.9547223448753357,
+              1.0793054103851318,
+              0.8909942507743835,
+              0.8102200031280518,
+              0.7939882278442383
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 162.37379455566406,
+            "min": 159.5281219482422,
+            "max": 162.7197265625,
+            "record_values": [
+              162.7197265625,
+              162.6053466796875,
+              159.5281219482422,
+              162.37379455566406,
+              161.51315307617188
+            ]
+          },
+          "Q": {
+            "median": 2.285705089569092,
+            "min": 2.2441585063934326,
+            "max": 2.475645065307617,
+            "record_values": [
+              2.3310635089874268,
+              2.285705089569092,
+              2.475645065307617,
+              2.269428014755249,
+              2.2441585063934326
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "condition": "E4_hood",
+      "task": "hood_context",
+      "recorded_hood_label": "on",
+      "count": 5,
+      "sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R001",
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R002",
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R003",
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R004",
+        "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 141.6041259765625,
+            "min": 138.32296752929688,
+            "max": 143.21487426757812,
+            "record_values": [
+              138.32296752929688,
+              141.6041259765625,
+              143.03497314453125,
+              143.21487426757812,
+              140.07676696777344
+            ]
+          },
+          "Q": {
+            "median": 3.8013906478881836,
+            "min": 2.754786491394043,
+            "max": 4.105032444000244,
+            "record_values": [
+              3.8013906478881836,
+              4.105032444000244,
+              2.754786491394043,
+              2.8331286907196045,
+              3.824431896209717
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 80.28075408935547,
+            "min": 77.09085083007812,
+            "max": 81.00617218017578,
+            "record_values": [
+              77.09085083007812,
+              80.28075408935547,
+              79.55814361572266,
+              81.00617218017578,
+              80.293212890625
+            ]
+          },
+          "Q": {
+            "median": 1.607545018196106,
+            "min": 0.9298147559165955,
+            "max": 4.086877822875977,
+            "record_values": [
+              1.607545018196106,
+              4.086877822875977,
+              1.0999486446380615,
+              0.9298147559165955,
+              2.330927848815918
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 162.9370880126953,
+            "min": 158.02926635742188,
+            "max": 164.9560546875,
+            "record_values": [
+              158.02926635742188,
+              162.9370880126953,
+              163.67495727539062,
+              164.9560546875,
+              161.31336975097656
+            ]
+          },
+          "Q": {
+            "median": 3.6723849773406982,
+            "min": 2.3940677642822266,
+            "max": 5.530396938323975,
+            "record_values": [
+              3.937138080596924,
+              5.530396938323975,
+              2.3940677642822266,
+              2.5183568000793457,
+              3.6723849773406982
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "condition": "E4_kettle_hood_off",
+      "task": "kettle",
+      "recorded_hood_label": "off",
+      "count": 5,
+      "sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 143.01046752929688,
+            "min": 139.216552734375,
+            "max": 144.08502197265625,
+            "record_values": [
+              141.61032104492188,
+              143.01046752929688,
+              143.40501403808594,
+              144.08502197265625,
+              139.216552734375
+            ]
+          },
+          "Q": {
+            "median": 3.1566781997680664,
+            "min": 2.590602397918701,
+            "max": 3.9336090087890625,
+            "record_values": [
+              3.1566781997680664,
+              3.2585482597351074,
+              3.9336090087890625,
+              2.590602397918701,
+              2.7835397720336914
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 96.60745239257812,
+            "min": 85.5102310180664,
+            "max": 97.08243560791016,
+            "record_values": [
+              85.5102310180664,
+              97.08243560791016,
+              97.0,
+              96.60745239257812,
+              95.44107818603516
+            ]
+          },
+          "Q": {
+            "median": 1.5581145286560059,
+            "min": 1.4567196369171143,
+            "max": 1.9914406538009644,
+            "record_values": [
+              1.4567196369171143,
+              1.9914406538009644,
+              1.5675933361053467,
+              1.5119528770446777,
+              1.5581145286560059
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 173.7217559814453,
+            "min": 165.36624145507812,
+            "max": 174.99713134765625,
+            "record_values": [
+              165.36624145507812,
+              173.7217559814453,
+              174.52362060546875,
+              174.99713134765625,
+              169.68280029296875
+            ]
+          },
+          "Q": {
+            "median": 2.907670497894287,
+            "min": 2.074612855911255,
+            "max": 3.956118583679199,
+            "record_values": [
+              3.0992393493652344,
+              2.907670497894287,
+              3.956118583679199,
+              2.074612855911255,
+              2.811716318130493
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "condition": "E4_kettle_hood_on",
+      "task": "kettle",
+      "recorded_hood_label": "on",
+      "count": 5,
+      "sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 144.05728149414062,
+            "min": 143.57925415039062,
+            "max": 145.5626983642578,
+            "record_values": [
+              143.57925415039062,
+              144.52853393554688,
+              143.98263549804688,
+              144.05728149414062,
+              145.5626983642578
+            ]
+          },
+          "Q": {
+            "median": 3.2120585441589355,
+            "min": 2.1692888736724854,
+            "max": 4.235011100769043,
+            "record_values": [
+              2.1692888736724854,
+              4.033510684967041,
+              2.579279661178589,
+              3.2120585441589355,
+              4.235011100769043
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 95.71833801269531,
+            "min": 92.82510375976562,
+            "max": 98.0624771118164,
+            "record_values": [
+              95.71833801269531,
+              92.82510375976562,
+              93.00537872314453,
+              96.19770812988281,
+              98.0624771118164
+            ]
+          },
+          "Q": {
+            "median": 1.5581032037734985,
+            "min": 1.0762853622436523,
+            "max": 2.904695510864258,
+            "record_values": [
+              1.0762853622436523,
+              1.5581032037734985,
+              1.4180800914764404,
+              1.725013256072998,
+              2.904695510864258
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 173.35513305664062,
+            "min": 172.15036010742188,
+            "max": 176.92156982421875,
+            "record_values": [
+              173.35513305664062,
+              172.44122314453125,
+              172.15036010742188,
+              174.91998291015625,
+              176.92156982421875
+            ]
+          },
+          "Q": {
+            "median": 3.3098790645599365,
+            "min": 1.6516592502593994,
+            "max": 5.387308597564697,
+            "record_values": [
+              1.6516592502593994,
+              4.318353176116943,
+              2.154109001159668,
+              3.3098790645599365,
+              5.387308597564697
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "condition": "E4_dry_pot_hood_off",
+      "task": "dry_pot",
+      "recorded_hood_label": "off",
+      "count": 5,
+      "sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 143.8367156982422,
+            "min": 143.12582397460938,
+            "max": 146.20361328125,
+            "record_values": [
+              143.8367156982422,
+              146.20361328125,
+              143.12582397460938,
+              144.16310119628906,
+              143.23756408691406
+            ]
+          },
+          "Q": {
+            "median": 3.0292446613311768,
+            "min": 2.0453617572784424,
+            "max": 5.342685222625732,
+            "record_values": [
+              2.6276469230651855,
+              2.0453617572784424,
+              4.7217607498168945,
+              5.342685222625732,
+              3.0292446613311768
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 91.14547729492188,
+            "min": 87.44998168945312,
+            "max": 93.00537872314453,
+            "record_values": [
+              91.77145385742188,
+              93.00537872314453,
+              87.44998168945312,
+              89.02246856689453,
+              91.14547729492188
+            ]
+          },
+          "Q": {
+            "median": 2.163768768310547,
+            "min": 0.8715387582778931,
+            "max": 3.565798282623291,
+            "record_values": [
+              2.163768768310547,
+              0.8715387582778931,
+              3.036348342895508,
+              3.565798282623291,
+              1.419912576675415
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 170.508056640625,
+            "min": 167.7937774658203,
+            "max": 173.60154724121094,
+            "record_values": [
+              170.80984497070312,
+              173.60154724121094,
+              167.7937774658203,
+              170.34597778320312,
+              170.508056640625
+            ]
+          },
+          "Q": {
+            "median": 2.691601276397705,
+            "min": 1.6303035020828247,
+            "max": 6.6332526206970215,
+            "record_values": [
+              2.691601276397705,
+              1.6303035020828247,
+              5.940217971801758,
+              6.6332526206970215,
+              2.603825330734253
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "condition": "E4_dry_pot_hood_on",
+      "task": "dry_pot",
+      "recorded_hood_label": "on",
+      "count": 5,
+      "sample_ids": [
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+        "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005"
+      ],
+      "metrics": {
+        "rx1": {
+          "L": {
+            "median": 144.21685791015625,
+            "min": 141.32582092285156,
+            "max": 144.87576293945312,
+            "record_values": [
+              143.5391845703125,
+              141.32582092285156,
+              144.21685791015625,
+              144.72024536132812,
+              144.87576293945312
+            ]
+          },
+          "Q": {
+            "median": 2.7582249641418457,
+            "min": 2.444131851196289,
+            "max": 4.104794979095459,
+            "record_values": [
+              2.444131851196289,
+              4.000979423522949,
+              2.5497117042541504,
+              4.104794979095459,
+              2.7582249641418457
+            ]
+          }
+        },
+        "rx2": {
+          "L": {
+            "median": 90.64765930175781,
+            "min": 87.34127807617188,
+            "max": 92.01358032226562,
+            "record_values": [
+              92.01358032226562,
+              87.34127807617188,
+              90.79647827148438,
+              90.64765930175781,
+              88.56636047363281
+            ]
+          },
+          "Q": {
+            "median": 1.6221140623092651,
+            "min": 0.9032105207443237,
+            "max": 3.310218334197998,
+            "record_values": [
+              0.9873668551445007,
+              3.310218334197998,
+              0.9032105207443237,
+              2.1557717323303223,
+              1.6221140623092651
+            ]
+          }
+        },
+        "joint": {
+          "L": {
+            "median": 170.11611938476562,
+            "min": 166.55029296875,
+            "max": 171.08619689941406,
+            "record_values": [
+              170.11611938476562,
+              166.55029296875,
+              170.47872924804688,
+              171.08619689941406,
+              170.04852294921875
+            ]
+          },
+          "Q": {
+            "median": 2.8607285022735596,
+            "min": 1.9391709566116333,
+            "max": 6.17038106918335,
+            "record_values": [
+              1.9391709566116333,
+              6.17038106918335,
+              2.133160352706909,
+              3.737809658050537,
+              2.8607285022735596
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "june_amplitude_positions": [
+    {
+      "june_task": "background",
+      "november_date": "2026-11-07",
+      "channel": "rx1",
+      "feature": "L",
+      "june_group_median": 144.15267697533127,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 140.0946044921875,
+          "june_median_minus_november_median": 4.058072483143775,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 136.82379150390625,
+          "november_record_max": 140.76576232910156
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-07",
+      "channel": "rx1",
+      "feature": "Q",
+      "june_group_median": 3.665507123695758,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 3.26418137550354,
+          "june_median_minus_november_median": 0.4013257481922179,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 2.4685416221618652,
+          "november_record_max": 4.612945556640625
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-07",
+      "channel": "rx2",
+      "feature": "L",
+      "june_group_median": 67.57765639038102,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 12.649110794067383,
+          "june_median_minus_november_median": 54.92854559631364,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 12.165525436401367,
+          "november_record_max": 13.601470947265625
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-07",
+      "channel": "rx2",
+      "feature": "Q",
+      "june_group_median": 3.183566841326898,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 0.8538761138916016,
+          "june_median_minus_november_median": 2.3296907274352963,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 0.6561326384544373,
+          "november_record_max": 1.0821870565414429
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-07",
+      "channel": "joint",
+      "feature": "L",
+      "june_group_median": 161.63307204612218,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 140.85809326171875,
+          "june_median_minus_november_median": 20.77497878440343,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 137.52362060546875,
+          "november_record_max": 141.5811767578125
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-07",
+      "channel": "joint",
+      "feature": "Q",
+      "june_group_median": 4.080672125037202,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 3.283071279525757,
+          "june_median_minus_november_median": 0.797600845511445,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 2.5592360496520996,
+          "november_record_max": 4.705291271209717
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-08",
+      "channel": "rx1",
+      "feature": "L",
+      "june_group_median": 144.15267697533127,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 140.07318115234375,
+          "june_median_minus_november_median": 4.079495822987525,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 138.15478515625,
+          "november_record_max": 140.79232788085938
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-08",
+      "channel": "rx1",
+      "feature": "Q",
+      "june_group_median": 3.665507123695758,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 2.6685373783111572,
+          "june_median_minus_november_median": 0.9969697453846007,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.460080623626709,
+          "november_record_max": 2.7043378353118896
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-08",
+      "channel": "rx2",
+      "feature": "L",
+      "june_group_median": 67.57765639038102,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 82.09750366210938,
+          "june_median_minus_november_median": -14.519847271728352,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 80.61479187011719,
+          "november_record_max": 82.52877807617188
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-08",
+      "channel": "rx2",
+      "feature": "Q",
+      "june_group_median": 3.183566841326898,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 0.8909942507743835,
+          "june_median_minus_november_median": 2.2925725905525143,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 0.7939882278442383,
+          "november_record_max": 1.0793054103851318
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-08",
+      "channel": "joint",
+      "feature": "L",
+      "june_group_median": 161.63307204612218,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 162.37379455566406,
+          "june_median_minus_november_median": -0.7407225095418823,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 159.5281219482422,
+          "november_record_max": 162.7197265625
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "background",
+      "november_date": "2026-11-08",
+      "channel": "joint",
+      "feature": "Q",
+      "june_group_median": 4.080672125037202,
+      "comparisons": [
+        {
+          "november_condition": "E4_background",
+          "november_group_median": 2.285705089569092,
+          "june_median_minus_november_median": 1.79496703546811,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.2441585063934326,
+          "november_record_max": 2.475645065307617
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-07",
+      "channel": "rx1",
+      "feature": "L",
+      "june_group_median": 142.52367671602457,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 138.6560516357422,
+          "june_median_minus_november_median": 3.86762508028238,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 138.1103973388672,
+          "november_record_max": 139.61822509765625
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 140.44570922851562,
+          "june_median_minus_november_median": 2.0779674875089427,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 138.33383178710938,
+          "november_record_max": 141.0726776123047
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-07",
+      "channel": "rx1",
+      "feature": "Q",
+      "june_group_median": 4.082713403570916,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 2.55833101272583,
+          "june_median_minus_november_median": 1.5243823908450862,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.426938533782959,
+          "november_record_max": 3.89892840385437
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 2.9650189876556396,
+          "june_median_minus_november_median": 1.1176944159152766,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.4609856605529785,
+          "november_record_max": 3.628089666366577
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-07",
+      "channel": "rx2",
+      "feature": "L",
+      "june_group_median": 65.15365321821265,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 14.142135620117188,
+          "june_median_minus_november_median": 51.011517598095466,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 13.095675468444824,
+          "november_record_max": 16.20166778564453
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 13.435015678405762,
+          "june_median_minus_november_median": 51.71863753980689,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 12.727922439575195,
+          "november_record_max": 13.928388595581055
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-07",
+      "channel": "rx2",
+      "feature": "Q",
+      "june_group_median": 4.8204989295438585,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 0.9687286019325256,
+          "june_median_minus_november_median": 3.851770327611333,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 0.7498923540115356,
+          "november_record_max": 1.7224767208099365
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 0.8338097929954529,
+          "june_median_minus_november_median": 3.9866891365484056,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 0.7703955769538879,
+          "november_record_max": 0.8698773980140686
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-07",
+      "channel": "joint",
+      "feature": "L",
+      "june_group_median": 158.83322693937166,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 139.4775848388672,
+          "june_median_minus_november_median": 19.35564210050447,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 139.06832885742188,
+          "november_record_max": 140.7879638671875
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 141.3453369140625,
+          "june_median_minus_november_median": 17.487890025309156,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 139.15997314453125,
+          "november_record_max": 141.9568634033203
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-07",
+      "channel": "joint",
+      "feature": "Q",
+      "june_group_median": 4.571595904373006,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 2.6247963905334473,
+          "june_median_minus_november_median": 1.9467995138395588,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.464062452316284,
+          "november_record_max": 3.9952898025512695
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 2.965064287185669,
+          "june_median_minus_november_median": 1.6065316171873372,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.500892162322998,
+          "november_record_max": 3.641561508178711
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-08",
+      "channel": "rx1",
+      "feature": "L",
+      "june_group_median": 142.52367671602457,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 143.01046752929688,
+          "june_median_minus_november_median": -0.48679081327230733,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 139.216552734375,
+          "november_record_max": 144.08502197265625
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 144.05728149414062,
+          "june_median_minus_november_median": -1.5336047781160573,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 143.57925415039062,
+          "november_record_max": 145.5626983642578
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-08",
+      "channel": "rx1",
+      "feature": "Q",
+      "june_group_median": 4.082713403570916,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 3.1566781997680664,
+          "june_median_minus_november_median": 0.9260352038028499,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.590602397918701,
+          "november_record_max": 3.9336090087890625
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 3.2120585441589355,
+          "june_median_minus_november_median": 0.8706548594119807,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 2.1692888736724854,
+          "november_record_max": 4.235011100769043
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-08",
+      "channel": "rx2",
+      "feature": "L",
+      "june_group_median": 65.15365321821265,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 96.60745239257812,
+          "june_median_minus_november_median": -31.45379917436547,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 85.5102310180664,
+          "november_record_max": 97.08243560791016
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 95.71833801269531,
+          "june_median_minus_november_median": -30.56468479448266,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 92.82510375976562,
+          "november_record_max": 98.0624771118164
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-08",
+      "channel": "rx2",
+      "feature": "Q",
+      "june_group_median": 4.8204989295438585,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 1.5581145286560059,
+          "june_median_minus_november_median": 3.2623844008878526,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 1.4567196369171143,
+          "november_record_max": 1.9914406538009644
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 1.5581032037734985,
+          "june_median_minus_november_median": 3.26239572577036,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 1.0762853622436523,
+          "november_record_max": 2.904695510864258
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-08",
+      "channel": "joint",
+      "feature": "L",
+      "june_group_median": 158.83322693937166,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 173.7217559814453,
+          "june_median_minus_november_median": -14.888529042073657,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 165.36624145507812,
+          "november_record_max": 174.99713134765625
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 173.35513305664062,
+          "june_median_minus_november_median": -14.52190611726897,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 172.15036010742188,
+          "november_record_max": 176.92156982421875
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "kettle",
+      "november_date": "2026-11-08",
+      "channel": "joint",
+      "feature": "Q",
+      "june_group_median": 4.571595904373006,
+      "comparisons": [
+        {
+          "november_condition": "E4_kettle_hood_off",
+          "november_group_median": 2.907670497894287,
+          "june_median_minus_november_median": 1.663925406478719,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.074612855911255,
+          "november_record_max": 3.956118583679199
+        },
+        {
+          "november_condition": "E4_kettle_hood_on",
+          "november_group_median": 3.3098790645599365,
+          "june_median_minus_november_median": 1.2617168398130696,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 1.6516592502593994,
+          "november_record_max": 5.387308597564697
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-07",
+      "channel": "rx1",
+      "feature": "L",
+      "june_group_median": 139.4435363955941,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 139.62271118164062,
+          "june_median_minus_november_median": -0.1791747860465307,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 138.57302856445312,
+          "november_record_max": 140.71780395507812
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 140.87759399414062,
+          "june_median_minus_november_median": -1.4340575985465307,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 138.2859344482422,
+          "november_record_max": 141.5
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-07",
+      "channel": "rx1",
+      "feature": "Q",
+      "june_group_median": 3.8052538417553667,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 2.682439088821411,
+          "june_median_minus_november_median": 1.1228147529339556,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.536907434463501,
+          "november_record_max": 2.888169765472412
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 2.6346826553344727,
+          "june_median_minus_november_median": 1.170571186420894,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.5208451747894287,
+          "november_record_max": 2.663006067276001
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-07",
+      "channel": "rx2",
+      "feature": "L",
+      "june_group_median": 66.15509645381518,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 14.21267032623291,
+          "june_median_minus_november_median": 51.942426127582266,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 13.964194297790527,
+          "november_record_max": 14.317821502685547
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 13.601470947265625,
+          "june_median_minus_november_median": 52.55362550654955,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 13.247304916381836,
+          "november_record_max": 13.928388595581055
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-07",
+      "channel": "rx2",
+      "feature": "Q",
+      "june_group_median": 5.818620767574648,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 1.0360805988311768,
+          "june_median_minus_november_median": 4.782540168743472,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 0.7715238928794861,
+          "november_record_max": 1.216660499572754
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 0.7321321368217468,
+          "june_median_minus_november_median": 5.086488630752902,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 0.6437410712242126,
+          "november_record_max": 0.9564827084541321
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-07",
+      "channel": "joint",
+      "feature": "L",
+      "june_group_median": 159.21051414703146,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 140.69293212890625,
+          "june_median_minus_november_median": 18.51758201812521,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 139.60659790039062,
+          "november_record_max": 141.7198028564453
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 141.74447631835938,
+          "june_median_minus_november_median": 17.466037828672086,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 139.20668029785156,
+          "november_record_max": 142.53421020507812
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-07",
+      "channel": "joint",
+      "feature": "Q",
+      "june_group_median": 5.833295137104036,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 2.60500168800354,
+          "june_median_minus_november_median": 3.228293449100496,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.454538106918335,
+          "november_record_max": 2.810166835784912
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 2.612602949142456,
+          "june_median_minus_november_median": 3.22069218796158,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 2.448045492172241,
+          "november_record_max": 2.6407341957092285
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-08",
+      "channel": "rx1",
+      "feature": "L",
+      "june_group_median": 139.4435363955941,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 143.8367156982422,
+          "june_median_minus_november_median": -4.393179302648093,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 143.12582397460938,
+          "november_record_max": 146.20361328125
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 144.21685791015625,
+          "june_median_minus_november_median": -4.773321514562156,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 141.32582092285156,
+          "november_record_max": 144.87576293945312
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-08",
+      "channel": "rx1",
+      "feature": "Q",
+      "june_group_median": 3.8052538417553667,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 3.0292446613311768,
+          "june_median_minus_november_median": 0.77600918042419,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 2.0453617572784424,
+          "november_record_max": 5.342685222625732
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 2.7582249641418457,
+          "june_median_minus_november_median": 1.047028877613521,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 2.444131851196289,
+          "november_record_max": 4.104794979095459
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-08",
+      "channel": "rx2",
+      "feature": "L",
+      "june_group_median": 66.15509645381518,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 91.14547729492188,
+          "june_median_minus_november_median": -24.9903808411067,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 87.44998168945312,
+          "november_record_max": 93.00537872314453
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 90.64765930175781,
+          "june_median_minus_november_median": -24.492562847942636,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 87.34127807617188,
+          "november_record_max": 92.01358032226562
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-08",
+      "channel": "rx2",
+      "feature": "Q",
+      "june_group_median": 5.818620767574648,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 2.163768768310547,
+          "june_median_minus_november_median": 3.6548519992641015,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 0.8715387582778931,
+          "november_record_max": 3.565798282623291
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 1.6221140623092651,
+          "june_median_minus_november_median": 4.196506705265383,
+          "june_median_relative_to_november_record_range": "above",
+          "november_record_min": 0.9032105207443237,
+          "november_record_max": 3.310218334197998
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-08",
+      "channel": "joint",
+      "feature": "L",
+      "june_group_median": 159.21051414703146,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 170.508056640625,
+          "june_median_minus_november_median": -11.29754249359354,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 167.7937774658203,
+          "november_record_max": 173.60154724121094
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 170.11611938476562,
+          "june_median_minus_november_median": -10.905605237734164,
+          "june_median_relative_to_november_record_range": "below",
+          "november_record_min": 166.55029296875,
+          "november_record_max": 171.08619689941406
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    },
+    {
+      "june_task": "dry_pot",
+      "november_date": "2026-11-08",
+      "channel": "joint",
+      "feature": "Q",
+      "june_group_median": 5.833295137104036,
+      "comparisons": [
+        {
+          "november_condition": "E4_dry_pot_hood_off",
+          "november_group_median": 2.691601276397705,
+          "june_median_minus_november_median": 3.141693860706331,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 1.6303035020828247,
+          "november_record_max": 6.6332526206970215
+        },
+        {
+          "november_condition": "E4_dry_pot_hood_on",
+          "november_group_median": 2.8607285022735596,
+          "june_median_minus_november_median": 2.9725666348304767,
+          "june_median_relative_to_november_record_range": "inside",
+          "november_record_min": 1.9391709566116333,
+          "november_record_max": 6.17038106918335
+        }
+      ],
+      "scope": "amplitude position only; no historical hood label inference"
+    }
+  ],
+  "records": [
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R001",
+      "date": "2026-06-07",
+      "task": "background",
+      "condition": "June_background",
+      "recorded_hood_label": null,
+      "trial_id": "R001",
+      "start_relative_ns": 121622153847552,
+      "features": {
+        "rx1": {
+          "L": 141.9057654688457,
+          "Q": 4.113532569308251
+        },
+        "rx2": {
+          "L": 68.11019057326075,
+          "Q": 3.183566841326898
+        },
+        "joint": {
+          "L": 161.63307204612218,
+          "Q": 4.007619646016384
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R002",
+      "date": "2026-06-07",
+      "task": "background",
+      "condition": "June_background",
+      "recorded_hood_label": null,
+      "trial_id": "R002",
+      "start_relative_ns": 121718181507840,
+      "features": {
+        "rx1": {
+          "L": 142.79442353309068,
+          "Q": 3.2379782366111067
+        },
+        "rx2": {
+          "L": 67.60177512462228,
+          "Q": 6.009920727374187
+        },
+        "joint": {
+          "L": 162.03083315255702,
+          "Q": 4.7575031122521185
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R003",
+      "date": "2026-06-07",
+      "task": "background",
+      "condition": "June_background",
+      "recorded_hood_label": null,
+      "trial_id": "R003",
+      "start_relative_ns": 121797582085888,
+      "features": {
+        "rx1": {
+          "L": 145.83552379307312,
+          "Q": 3.665507123695758
+        },
+        "rx2": {
+          "L": 61.5223536610881,
+          "Q": 1.636078138673003
+        },
+        "joint": {
+          "L": 161.10864551887101,
+          "Q": 3.5165283728124717
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R004",
+      "date": "2026-06-07",
+      "task": "background",
+      "condition": "June_background",
+      "recorded_hood_label": null,
+      "trial_id": "R004",
+      "start_relative_ns": 121873651374336,
+      "features": {
+        "rx1": {
+          "L": 145.00172411743046,
+          "Q": 3.424435187208596
+        },
+        "rx2": {
+          "L": 67.57765639038102,
+          "Q": 2.438063537818884
+        },
+        "joint": {
+          "L": 162.93480277662727,
+          "Q": 4.080672125037202
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_clean_none_R005",
+      "date": "2026-06-07",
+      "task": "background",
+      "condition": "June_background",
+      "recorded_hood_label": null,
+      "trial_id": "R005",
+      "start_relative_ns": 121950041244928,
+      "features": {
+        "rx1": {
+          "L": 144.15267697533127,
+          "Q": 4.968796801269751
+        },
+        "rx2": {
+          "L": 61.40032573203501,
+          "Q": 3.2263994369752704
+        },
+        "joint": {
+          "L": 159.4678558688881,
+          "Q": 6.0745513778094296
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R001",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "condition": "June_kettle",
+      "recorded_hood_label": null,
+      "trial_id": "R001",
+      "start_relative_ns": 122741866667520,
+      "features": {
+        "rx1": {
+          "L": 142.52367671602457,
+          "Q": 3.014718021390334
+        },
+        "rx2": {
+          "L": 65.15365321821265,
+          "Q": 4.8204989295438585
+        },
+        "joint": {
+          "L": 158.83322693937166,
+          "Q": 4.571595904373006
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R002",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "condition": "June_kettle",
+      "recorded_hood_label": null,
+      "trial_id": "R002",
+      "start_relative_ns": 122817741115648,
+      "features": {
+        "rx1": {
+          "L": 141.168098301955,
+          "Q": 4.082713403570916
+        },
+        "rx2": {
+          "L": 64.59101362594497,
+          "Q": 6.794282659692977
+        },
+        "joint": {
+          "L": 158.3066641686152,
+          "Q": 6.017286203704554
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R003",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "condition": "June_kettle",
+      "recorded_hood_label": null,
+      "trial_id": "R003",
+      "start_relative_ns": 122891317456640,
+      "features": {
+        "rx1": {
+          "L": 142.919541801249,
+          "Q": 4.087215985598982
+        },
+        "rx2": {
+          "L": 68.15598791663484,
+          "Q": 4.428497942855208
+        },
+        "joint": {
+          "L": 161.02555180224573,
+          "Q": 4.382682437263424
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R004",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "condition": "June_kettle",
+      "recorded_hood_label": null,
+      "trial_id": "R004",
+      "start_relative_ns": 122972077427968,
+      "features": {
+        "rx1": {
+          "L": 142.9860060756991,
+          "Q": 3.420052401679811
+        },
+        "rx2": {
+          "L": 65.95831919253638,
+          "Q": 6.932913344343534
+        },
+        "joint": {
+          "L": 161.81006581933667,
+          "Q": 4.402095805915132
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_R005",
+      "date": "2026-06-07",
+      "task": "kettle",
+      "condition": "June_kettle",
+      "recorded_hood_label": null,
+      "trial_id": "R005",
+      "start_relative_ns": 123050424648704,
+      "features": {
+        "rx1": {
+          "L": 140.7621705018303,
+          "Q": 4.413766818807448
+        },
+        "rx2": {
+          "L": 63.09515825502838,
+          "Q": 3.7955823032320533
+        },
+        "joint": {
+          "L": 157.8559452021375,
+          "Q": 5.873408743325896
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R001",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "condition": "June_dry_pot",
+      "recorded_hood_label": null,
+      "trial_id": "R001",
+      "start_relative_ns": 123331293933568,
+      "features": {
+        "rx1": {
+          "L": 139.4435363955941,
+          "Q": 4.127963458315792
+        },
+        "rx2": {
+          "L": 62.8350713531136,
+          "Q": 6.9662556797114155
+        },
+        "joint": {
+          "L": 159.21051414703146,
+          "Q": 6.168997777923859
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R002",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "condition": "June_dry_pot",
+      "recorded_hood_label": null,
+      "trial_id": "R002",
+      "start_relative_ns": 123401989971456,
+      "features": {
+        "rx1": {
+          "L": 140.48118894844657,
+          "Q": 3.608851468064499
+        },
+        "rx2": {
+          "L": 67.9558483149562,
+          "Q": 5.818620767574648
+        },
+        "joint": {
+          "L": 160.83451630091326,
+          "Q": 5.889211751317009
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R003",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "condition": "June_dry_pot",
+      "recorded_hood_label": null,
+      "trial_id": "R003",
+      "start_relative_ns": 123475807340032,
+      "features": {
+        "rx1": {
+          "L": 139.27311256664973,
+          "Q": 3.510852717965147
+        },
+        "rx2": {
+          "L": 66.09840455304874,
+          "Q": 2.7483877077342043
+        },
+        "joint": {
+          "L": 158.44075074132988,
+          "Q": 3.840351987151021
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R004",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "condition": "June_dry_pot",
+      "recorded_hood_label": null,
+      "trial_id": "R004",
+      "start_relative_ns": 123544830261504,
+      "features": {
+        "rx1": {
+          "L": 140.96262848653663,
+          "Q": 3.8052538417553667
+        },
+        "rx2": {
+          "L": 67.19374806122997,
+          "Q": 7.352009756767032
+        },
+        "joint": {
+          "L": 162.013597287937,
+          "Q": 5.833295137104036
+        }
+      }
+    },
+    {
+      "sample_id": "S01_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_R005",
+      "date": "2026-06-07",
+      "task": "dry_pot",
+      "condition": "June_dry_pot",
+      "recorded_hood_label": null,
+      "trial_id": "R005",
+      "start_relative_ns": 123614139561216,
+      "features": {
+        "rx1": {
+          "L": 137.90032364179055,
+          "Q": 3.815385912552814
+        },
+        "rx2": {
+          "L": 66.15509645381518,
+          "Q": 2.4711003494191854
+        },
+        "joint": {
+          "L": 158.1486411197088,
+          "Q": 4.141067036522244
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R001",
+      "date": "2026-11-07",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R01",
+      "start_relative_ns": 13349006468705418,
+      "features": {
+        "rx1": {
+          "L": 137.81507873535156,
+          "Q": 3.26418137550354
+        },
+        "rx2": {
+          "L": 12.369317054748535,
+          "Q": 0.9853619337081909
+        },
+        "joint": {
+          "L": 138.65965270996094,
+          "Q": 3.283071279525757
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R002",
+      "date": "2026-11-07",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R02",
+      "start_relative_ns": 13349098562878793,
+      "features": {
+        "rx1": {
+          "L": 140.76576232910156,
+          "Q": 2.4685416221618652
+        },
+        "rx2": {
+          "L": 12.165525436401367,
+          "Q": 0.6832205057144165
+        },
+        "joint": {
+          "L": 141.5811767578125,
+          "Q": 2.5592360496520996
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R003",
+      "date": "2026-11-07",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R03",
+      "start_relative_ns": 13349173221657861,
+      "features": {
+        "rx1": {
+          "L": 136.82379150390625,
+          "Q": 2.7040212154388428
+        },
+        "rx2": {
+          "L": 12.649110794067383,
+          "Q": 0.6561326384544373
+        },
+        "joint": {
+          "L": 137.52362060546875,
+          "Q": 2.8293280601501465
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R004",
+      "date": "2026-11-07",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R04",
+      "start_relative_ns": 13349239674545802,
+      "features": {
+        "rx1": {
+          "L": 140.0946044921875,
+          "Q": 4.602810382843018
+        },
+        "rx2": {
+          "L": 13.379035949707031,
+          "Q": 1.0821870565414429
+        },
+        "joint": {
+          "L": 140.85809326171875,
+          "Q": 4.705291271209717
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_clean_none_R005",
+      "date": "2026-11-07",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R05",
+      "start_relative_ns": 13349309173187395,
+      "features": {
+        "rx1": {
+          "L": 140.56137084960938,
+          "Q": 4.612945556640625
+        },
+        "rx2": {
+          "L": 13.601470947265625,
+          "Q": 0.8538761138916016
+        },
+        "joint": {
+          "L": 141.385986328125,
+          "Q": 4.643757343292236
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R001",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R01",
+      "start_relative_ns": 13350047385395749,
+      "features": {
+        "rx1": {
+          "L": 138.2931671142578,
+          "Q": 4.75892972946167
+        },
+        "rx2": {
+          "L": 15.033296585083008,
+          "Q": 0.8942915201187134
+        },
+        "joint": {
+          "L": 139.25515747070312,
+          "Q": 4.876533508300781
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R002",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R02",
+      "start_relative_ns": 13350113055882793,
+      "features": {
+        "rx1": {
+          "L": 140.46707153320312,
+          "Q": 3.5063345432281494
+        },
+        "rx2": {
+          "L": 13.152946472167969,
+          "Q": 1.0963785648345947
+        },
+        "joint": {
+          "L": 141.25506591796875,
+          "Q": 3.6316189765930176
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R003",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R03",
+      "start_relative_ns": 13350178349513050,
+      "features": {
+        "rx1": {
+          "L": 138.90823364257812,
+          "Q": 4.83848237991333
+        },
+        "rx2": {
+          "L": 13.928388595581055,
+          "Q": 1.3194904327392578
+        },
+        "joint": {
+          "L": 139.76315307617188,
+          "Q": 4.851773262023926
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R004",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R04",
+      "start_relative_ns": 13350241940022297,
+      "features": {
+        "rx1": {
+          "L": 140.52401733398438,
+          "Q": 4.105032444000244
+        },
+        "rx2": {
+          "L": 15.620499610900879,
+          "Q": 1.2251043319702148
+        },
+        "joint": {
+          "L": 141.5150146484375,
+          "Q": 4.2343549728393555
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R005",
+      "date": "2026-11-07",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R05",
+      "start_relative_ns": 13350320508407645,
+      "features": {
+        "rx1": {
+          "L": 140.21234130859375,
+          "Q": 3.734438896179199
+        },
+        "rx2": {
+          "L": 14.03566837310791,
+          "Q": 0.929372251033783
+        },
+        "joint": {
+          "L": 141.1417236328125,
+          "Q": 3.768169403076172
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R01",
+      "start_relative_ns": 13350924068143426,
+      "features": {
+        "rx1": {
+          "L": 138.5008544921875,
+          "Q": 2.441711187362671
+        },
+        "rx2": {
+          "L": 13.892443656921387,
+          "Q": 0.8165854215621948
+        },
+        "joint": {
+          "L": 139.33230590820312,
+          "Q": 2.519702911376953
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R02",
+      "start_relative_ns": 13351009444324026,
+      "features": {
+        "rx1": {
+          "L": 139.61196899414062,
+          "Q": 3.2792932987213135
+        },
+        "rx2": {
+          "L": 16.20166778564453,
+          "Q": 1.7224767208099365
+        },
+        "joint": {
+          "L": 140.7879638671875,
+          "Q": 3.238323450088501
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R03",
+      "start_relative_ns": 13351076472728564,
+      "features": {
+        "rx1": {
+          "L": 139.61822509765625,
+          "Q": 3.89892840385437
+        },
+        "rx2": {
+          "L": 14.142135620117188,
+          "Q": 1.1313714981079102
+        },
+        "joint": {
+          "L": 140.59515380859375,
+          "Q": 3.9952898025512695
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R04",
+      "start_relative_ns": 13351142020304866,
+      "features": {
+        "rx1": {
+          "L": 138.1103973388672,
+          "Q": 2.426938533782959
+        },
+        "rx2": {
+          "L": 14.21267032623291,
+          "Q": 0.9687286019325256
+        },
+        "joint": {
+          "L": 139.06832885742188,
+          "Q": 2.464062452316284
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R05",
+      "start_relative_ns": 13351231035924798,
+      "features": {
+        "rx1": {
+          "L": 138.6560516357422,
+          "Q": 2.55833101272583
+        },
+        "rx2": {
+          "L": 13.095675468444824,
+          "Q": 0.7498923540115356
+        },
+        "joint": {
+          "L": 139.4775848388672,
+          "Q": 2.6247963905334473
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R01",
+      "start_relative_ns": 13351326413939518,
+      "features": {
+        "rx1": {
+          "L": 140.47064208984375,
+          "Q": 3.628089666366577
+        },
+        "rx2": {
+          "L": 13.928388595581055,
+          "Q": 0.8698773980140686
+        },
+        "joint": {
+          "L": 141.37095642089844,
+          "Q": 3.641561508178711
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R02",
+      "start_relative_ns": 13351397334703123,
+      "features": {
+        "rx1": {
+          "L": 138.33383178710938,
+          "Q": 2.507316827774048
+        },
+        "rx2": {
+          "L": 13.746957778930664,
+          "Q": 0.8463625311851501
+        },
+        "joint": {
+          "L": 139.15997314453125,
+          "Q": 2.586484909057617
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R03",
+      "start_relative_ns": 13351461205788499,
+      "features": {
+        "rx1": {
+          "L": 140.00892639160156,
+          "Q": 2.9650189876556396
+        },
+        "rx2": {
+          "L": 13.435015678405762,
+          "Q": 0.8110018968582153
+        },
+        "joint": {
+          "L": 140.88116455078125,
+          "Q": 2.965064287185669
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R04",
+      "start_relative_ns": 13351526987107929,
+      "features": {
+        "rx1": {
+          "L": 140.44570922851562,
+          "Q": 2.4609856605529785
+        },
+        "rx2": {
+          "L": 13.247304916381836,
+          "Q": 0.7703955769538879
+        },
+        "joint": {
+          "L": 141.3453369140625,
+          "Q": 2.500892162322998
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005",
+      "date": "2026-11-07",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R05",
+      "start_relative_ns": 13351590107881688,
+      "features": {
+        "rx1": {
+          "L": 141.0726776123047,
+          "Q": 3.5922327041625977
+        },
+        "rx2": {
+          "L": 12.727922439575195,
+          "Q": 0.8338097929954529
+        },
+        "joint": {
+          "L": 141.9568634033203,
+          "Q": 3.6188371181488037
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R01",
+      "start_relative_ns": 13351753543869735,
+      "features": {
+        "rx1": {
+          "L": 140.71780395507812,
+          "Q": 2.536907434463501
+        },
+        "rx2": {
+          "L": 14.142135620117188,
+          "Q": 0.7715238928794861
+        },
+        "joint": {
+          "L": 141.7198028564453,
+          "Q": 2.454538106918335
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R02",
+      "start_relative_ns": 13351841654953620,
+      "features": {
+        "rx1": {
+          "L": 140.08926391601562,
+          "Q": 2.888169765472412
+        },
+        "rx2": {
+          "L": 14.21267032623291,
+          "Q": 1.216660499572754
+        },
+        "joint": {
+          "L": 141.23562622070312,
+          "Q": 2.810166835784912
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R03",
+      "start_relative_ns": 13351906476433029,
+      "features": {
+        "rx1": {
+          "L": 139.62271118164062,
+          "Q": 2.6082026958465576
+        },
+        "rx2": {
+          "L": 14.21267032623291,
+          "Q": 0.8186214566230774
+        },
+        "joint": {
+          "L": 140.69293212890625,
+          "Q": 2.5304033756256104
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R04",
+      "start_relative_ns": 13351970518420565,
+      "features": {
+        "rx1": {
+          "L": 139.49014282226562,
+          "Q": 2.682439088821411
+        },
+        "rx2": {
+          "L": 14.317821502685547,
+          "Q": 1.0360805988311768
+        },
+        "joint": {
+          "L": 140.60848999023438,
+          "Q": 2.6096959114074707
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R05",
+      "start_relative_ns": 13352042325763006,
+      "features": {
+        "rx1": {
+          "L": 138.57302856445312,
+          "Q": 2.721010684967041
+        },
+        "rx2": {
+          "L": 13.964194297790527,
+          "Q": 1.2027560472488403
+        },
+        "joint": {
+          "L": 139.60659790039062,
+          "Q": 2.60500168800354
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R01",
+      "start_relative_ns": 13352471301841189,
+      "features": {
+        "rx1": {
+          "L": 138.2859344482422,
+          "Q": 2.663006067276001
+        },
+        "rx2": {
+          "L": 13.601470947265625,
+          "Q": 0.6437410712242126
+        },
+        "joint": {
+          "L": 139.20668029785156,
+          "Q": 2.612602949142456
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R02",
+      "start_relative_ns": 13352536231429198,
+      "features": {
+        "rx1": {
+          "L": 140.87759399414062,
+          "Q": 2.614661455154419
+        },
+        "rx2": {
+          "L": 13.247304916381836,
+          "Q": 0.9564827084541321
+        },
+        "joint": {
+          "L": 141.74447631835938,
+          "Q": 2.570434093475342
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R03",
+      "start_relative_ns": 13352600386198747,
+      "features": {
+        "rx1": {
+          "L": 141.5,
+          "Q": 2.655902624130249
+        },
+        "rx2": {
+          "L": 13.928388595581055,
+          "Q": 0.7321321368217468
+        },
+        "joint": {
+          "L": 142.53421020507812,
+          "Q": 2.6407341957092285
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R04",
+      "start_relative_ns": 13352663601974268,
+      "features": {
+        "rx1": {
+          "L": 140.89178466796875,
+          "Q": 2.5208451747894287
+        },
+        "rx2": {
+          "L": 13.601470947265625,
+          "Q": 0.6649823784828186
+        },
+        "joint": {
+          "L": 141.80612182617188,
+          "Q": 2.448045492172241
+        }
+      }
+    },
+    {
+      "sample_id": "S32_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005",
+      "date": "2026-11-07",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R05",
+      "start_relative_ns": 13352727222091625,
+      "features": {
+        "rx1": {
+          "L": 140.44393920898438,
+          "Q": 2.6346826553344727
+        },
+        "rx2": {
+          "L": 13.379035949707031,
+          "Q": 0.9470815658569336
+        },
+        "joint": {
+          "L": 141.42401123046875,
+          "Q": 2.6391844749450684
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R001",
+      "date": "2026-11-08",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R01",
+      "start_relative_ns": 13415667781265307,
+      "features": {
+        "rx1": {
+          "L": 140.29342651367188,
+          "Q": 2.689293622970581
+        },
+        "rx2": {
+          "L": 82.37110900878906,
+          "Q": 0.9547223448753357
+        },
+        "joint": {
+          "L": 162.7197265625,
+          "Q": 2.3310635089874268
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R002",
+      "date": "2026-11-08",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R02",
+      "start_relative_ns": 13415733089761142,
+      "features": {
+        "rx1": {
+          "L": 140.79232788085938,
+          "Q": 2.460080623626709
+        },
+        "rx2": {
+          "L": 82.09750366210938,
+          "Q": 1.0793054103851318
+        },
+        "joint": {
+          "L": 162.6053466796875,
+          "Q": 2.285705089569092
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R003",
+      "date": "2026-11-08",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R03",
+      "start_relative_ns": 13415803234034084,
+      "features": {
+        "rx1": {
+          "L": 138.15478515625,
+          "Q": 2.7043378353118896
+        },
+        "rx2": {
+          "L": 80.61479187011719,
+          "Q": 0.8909942507743835
+        },
+        "joint": {
+          "L": 159.5281219482422,
+          "Q": 2.475645065307617
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R004",
+      "date": "2026-11-08",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R04",
+      "start_relative_ns": 13415870169919942,
+      "features": {
+        "rx1": {
+          "L": 140.07318115234375,
+          "Q": 2.6685373783111572
+        },
+        "rx2": {
+          "L": 82.52877807617188,
+          "Q": 0.8102200031280518
+        },
+        "joint": {
+          "L": 162.37379455566406,
+          "Q": 2.269428014755249
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_clean_none_R005",
+      "date": "2026-11-08",
+      "task": "background",
+      "condition": "E4_background",
+      "recorded_hood_label": null,
+      "trial_id": "R05",
+      "start_relative_ns": 13415942159626594,
+      "features": {
+        "rx1": {
+          "L": 139.83810424804688,
+          "Q": 2.55876088142395
+        },
+        "rx2": {
+          "L": 81.9603500366211,
+          "Q": 0.7939882278442383
+        },
+        "joint": {
+          "L": 161.51315307617188,
+          "Q": 2.2441585063934326
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R001",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R01",
+      "start_relative_ns": 13416043514553946,
+      "features": {
+        "rx1": {
+          "L": 138.32296752929688,
+          "Q": 3.8013906478881836
+        },
+        "rx2": {
+          "L": 77.09085083007812,
+          "Q": 1.607545018196106
+        },
+        "joint": {
+          "L": 158.02926635742188,
+          "Q": 3.937138080596924
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R002",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R02",
+      "start_relative_ns": 13416143748942264,
+      "features": {
+        "rx1": {
+          "L": 141.6041259765625,
+          "Q": 4.105032444000244
+        },
+        "rx2": {
+          "L": 80.28075408935547,
+          "Q": 4.086877822875977
+        },
+        "joint": {
+          "L": 162.9370880126953,
+          "Q": 5.530396938323975
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R003",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R03",
+      "start_relative_ns": 13416217796514856,
+      "features": {
+        "rx1": {
+          "L": 143.03497314453125,
+          "Q": 2.754786491394043
+        },
+        "rx2": {
+          "L": 79.55814361572266,
+          "Q": 1.0999486446380615
+        },
+        "joint": {
+          "L": 163.67495727539062,
+          "Q": 2.3940677642822266
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R004",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R04",
+      "start_relative_ns": 13416285268327428,
+      "features": {
+        "rx1": {
+          "L": 143.21487426757812,
+          "Q": 2.8331286907196045
+        },
+        "rx2": {
+          "L": 81.00617218017578,
+          "Q": 0.9298147559165955
+        },
+        "joint": {
+          "L": 164.9560546875,
+          "Q": 2.5183568000793457
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_hood_on_fan_vibration_R005",
+      "date": "2026-11-08",
+      "task": "hood_context",
+      "condition": "E4_hood",
+      "recorded_hood_label": "on",
+      "trial_id": "R05",
+      "start_relative_ns": 13416352085295738,
+      "features": {
+        "rx1": {
+          "L": 140.07676696777344,
+          "Q": 3.824431896209717
+        },
+        "rx2": {
+          "L": 80.293212890625,
+          "Q": 2.330927848815918
+        },
+        "joint": {
+          "L": 161.31336975097656,
+          "Q": 3.6723849773406982
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R001",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R01",
+      "start_relative_ns": 13416882082367104,
+      "features": {
+        "rx1": {
+          "L": 141.61032104492188,
+          "Q": 3.1566781997680664
+        },
+        "rx2": {
+          "L": 85.5102310180664,
+          "Q": 1.4567196369171143
+        },
+        "joint": {
+          "L": 165.36624145507812,
+          "Q": 3.0992393493652344
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R002",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R02",
+      "start_relative_ns": 13416956637839330,
+      "features": {
+        "rx1": {
+          "L": 143.01046752929688,
+          "Q": 3.2585482597351074
+        },
+        "rx2": {
+          "L": 97.08243560791016,
+          "Q": 1.9914406538009644
+        },
+        "joint": {
+          "L": 173.7217559814453,
+          "Q": 2.907670497894287
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R003",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R03",
+      "start_relative_ns": 13417029700879693,
+      "features": {
+        "rx1": {
+          "L": 143.40501403808594,
+          "Q": 3.9336090087890625
+        },
+        "rx2": {
+          "L": 97.0,
+          "Q": 1.5675933361053467
+        },
+        "joint": {
+          "L": 174.52362060546875,
+          "Q": 3.956118583679199
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R004",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R04",
+      "start_relative_ns": 13417121027147909,
+      "features": {
+        "rx1": {
+          "L": 144.08502197265625,
+          "Q": 2.590602397918701
+        },
+        "rx2": {
+          "L": 96.60745239257812,
+          "Q": 1.5119528770446777
+        },
+        "joint": {
+          "L": 174.99713134765625,
+          "Q": 2.074612855911255
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_off_R005",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R05",
+      "start_relative_ns": 13417185518102470,
+      "features": {
+        "rx1": {
+          "L": 139.216552734375,
+          "Q": 2.7835397720336914
+        },
+        "rx2": {
+          "L": 95.44107818603516,
+          "Q": 1.5581145286560059
+        },
+        "joint": {
+          "L": 169.68280029296875,
+          "Q": 2.811716318130493
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R001",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R01",
+      "start_relative_ns": 13417292891604597,
+      "features": {
+        "rx1": {
+          "L": 143.57925415039062,
+          "Q": 2.1692888736724854
+        },
+        "rx2": {
+          "L": 95.71833801269531,
+          "Q": 1.0762853622436523
+        },
+        "joint": {
+          "L": 173.35513305664062,
+          "Q": 1.6516592502593994
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R002",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R02",
+      "start_relative_ns": 13417359313091843,
+      "features": {
+        "rx1": {
+          "L": 144.52853393554688,
+          "Q": 4.033510684967041
+        },
+        "rx2": {
+          "L": 92.82510375976562,
+          "Q": 1.5581032037734985
+        },
+        "joint": {
+          "L": 172.44122314453125,
+          "Q": 4.318353176116943
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R003",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R03",
+      "start_relative_ns": 13417423703991976,
+      "features": {
+        "rx1": {
+          "L": 143.98263549804688,
+          "Q": 2.579279661178589
+        },
+        "rx2": {
+          "L": 93.00537872314453,
+          "Q": 1.4180800914764404
+        },
+        "joint": {
+          "L": 172.15036010742188,
+          "Q": 2.154109001159668
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R004",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R04",
+      "start_relative_ns": 13417489866739430,
+      "features": {
+        "rx1": {
+          "L": 144.05728149414062,
+          "Q": 3.2120585441589355
+        },
+        "rx2": {
+          "L": 96.19770812988281,
+          "Q": 1.725013256072998
+        },
+        "joint": {
+          "L": 174.91998291015625,
+          "Q": 3.3098790645599365
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_kettle_boiling_sim_hood_on_R005",
+      "date": "2026-11-08",
+      "task": "kettle",
+      "condition": "E4_kettle_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R05",
+      "start_relative_ns": 13417555155976111,
+      "features": {
+        "rx1": {
+          "L": 145.5626983642578,
+          "Q": 4.235011100769043
+        },
+        "rx2": {
+          "L": 98.0624771118164,
+          "Q": 2.904695510864258
+        },
+        "joint": {
+          "L": 176.92156982421875,
+          "Q": 5.387308597564697
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R001",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R01",
+      "start_relative_ns": 13417745123471356,
+      "features": {
+        "rx1": {
+          "L": 143.8367156982422,
+          "Q": 2.6276469230651855
+        },
+        "rx2": {
+          "L": 91.77145385742188,
+          "Q": 2.163768768310547
+        },
+        "joint": {
+          "L": 170.80984497070312,
+          "Q": 2.691601276397705
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R002",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R02",
+      "start_relative_ns": 13417810628837438,
+      "features": {
+        "rx1": {
+          "L": 146.20361328125,
+          "Q": 2.0453617572784424
+        },
+        "rx2": {
+          "L": 93.00537872314453,
+          "Q": 0.8715387582778931
+        },
+        "joint": {
+          "L": 173.60154724121094,
+          "Q": 1.6303035020828247
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R003",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R03",
+      "start_relative_ns": 13417879343848885,
+      "features": {
+        "rx1": {
+          "L": 143.12582397460938,
+          "Q": 4.7217607498168945
+        },
+        "rx2": {
+          "L": 87.44998168945312,
+          "Q": 3.036348342895508
+        },
+        "joint": {
+          "L": 167.7937774658203,
+          "Q": 5.940217971801758
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R004",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R04",
+      "start_relative_ns": 13417954414021013,
+      "features": {
+        "rx1": {
+          "L": 144.16310119628906,
+          "Q": 5.342685222625732
+        },
+        "rx2": {
+          "L": 89.02246856689453,
+          "Q": 3.565798282623291
+        },
+        "joint": {
+          "L": 170.34597778320312,
+          "Q": 6.6332526206970215
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_off_R005",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_off",
+      "recorded_hood_label": "off",
+      "trial_id": "R05",
+      "start_relative_ns": 13418028895679510,
+      "features": {
+        "rx1": {
+          "L": 143.23756408691406,
+          "Q": 3.0292446613311768
+        },
+        "rx2": {
+          "L": 91.14547729492188,
+          "Q": 1.419912576675415
+        },
+        "joint": {
+          "L": 170.508056640625,
+          "Q": 2.603825330734253
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R001",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R01",
+      "start_relative_ns": 13418121445707870,
+      "features": {
+        "rx1": {
+          "L": 143.5391845703125,
+          "Q": 2.444131851196289
+        },
+        "rx2": {
+          "L": 92.01358032226562,
+          "Q": 0.9873668551445007
+        },
+        "joint": {
+          "L": 170.11611938476562,
+          "Q": 1.9391709566116333
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R002",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R02",
+      "start_relative_ns": 13418193253498730,
+      "features": {
+        "rx1": {
+          "L": 141.32582092285156,
+          "Q": 4.000979423522949
+        },
+        "rx2": {
+          "L": 87.34127807617188,
+          "Q": 3.310218334197998
+        },
+        "joint": {
+          "L": 166.55029296875,
+          "Q": 6.17038106918335
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R003",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R03",
+      "start_relative_ns": 13418269101801579,
+      "features": {
+        "rx1": {
+          "L": 144.21685791015625,
+          "Q": 2.5497117042541504
+        },
+        "rx2": {
+          "L": 90.79647827148438,
+          "Q": 0.9032105207443237
+        },
+        "joint": {
+          "L": 170.47872924804688,
+          "Q": 2.133160352706909
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R004",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R04",
+      "start_relative_ns": 13418343095686450,
+      "features": {
+        "rx1": {
+          "L": 144.72024536132812,
+          "Q": 4.104794979095459
+        },
+        "rx2": {
+          "L": 90.64765930175781,
+          "Q": 2.1557717323303223
+        },
+        "joint": {
+          "L": 171.08619689941406,
+          "Q": 3.737809658050537
+        }
+      }
+    },
+    {
+      "sample_id": "S33_NONE_background_idle_cross_link_E4_stove_unattended_sim_dry_pot_sim_hood_on_R005",
+      "date": "2026-11-08",
+      "task": "dry_pot",
+      "condition": "E4_dry_pot_hood_on",
+      "recorded_hood_label": "on",
+      "trial_id": "R05",
+      "start_relative_ns": 13418406593787704,
+      "features": {
+        "rx1": {
+          "L": 144.87576293945312,
+          "Q": 2.7582249641418457
+        },
+        "rx2": {
+          "L": 88.56636047363281,
+          "Q": 1.6221140623092651
+        },
+        "joint": {
+          "L": 170.04852294921875,
+          "Q": 2.8607285022735596
+        }
+      }
+    }
+  ],
+  "interpretation": "These are raw amplitude positions under different collection batches and layouts; they do not establish June hood operation."
+}

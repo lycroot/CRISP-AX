@@ -2,24 +2,29 @@
 
 Code accompanying the CRISP-AX Data Descriptor.
 
-CRISP-AX (**C**SI–**R**GB **I**ndoor **S**ensing **P**airs; AX = IEEE 802.11ax) provides 7,024 paired
+CRISP-AX (**C**SI–**R**GB **I**ndoor **S**ensing **P**airs; AX = IEEE 802.11ax) provides 7,201 paired
 windows of Wi-Fi channel state information (CSI) and RGB video collected in living room, bedroom,
 bathroom and kitchen environments. 6,960 windows cover 14 human activity classes performed by
-10 participants; the remaining 64 unoccupied windows span 13 annotated environment–condition
+10 participants; the remaining 241 unoccupied windows span 17 actual environment–condition
 combinations. CSI was collected in the 5 GHz band with an 80 MHz bandwidth (996 subcarriers per
 packet, nominal sampling rate 100 Hz); RGB video has a resolution of 640 × 360 pixels.
 
 This repository contains the scripts used to process the raw recordings into the released windows
-and the code of the single-modality baselines reported in the Technical Validation. The dataset
+and the single-modality baseline code. Experimental results and revision analyses are provided as separate reproducibility evidence in `experiments/`. The dataset
 itself is distributed separately (see [Data availability](#data-availability)).
+
+## Current reproducibility materials
+
+Start with [experiments/README.md](experiments/README.md) for the verified installation and running instructions, full baseline/retraining results, R1 extraction and saved-feature analyses. The original processing and baseline directories below are retained. [Validation details](experiments/docs/AUDIT.md) describe the checks performed on this revision.
 
 ## Repository layout
 
 | Path | Contents | Paper section |
 |---|---|---|
+| `experiments/` | Complete original/revision experiment code, results and validation | Reproducibility materials |
 | `data_processing/` | Synchronization, slicing, quality screening, face blurring and release assembly | Methods |
-| `baseline-csi-2dcnn/` | CSI-only baselines: `cnn2d`, `resnet18`, `bilstm`, `transformer` | Technical Validation |
-| `baseline-video-r3d18/` | Video-only baselines: `r3d_18`, `mc3_18`, `r2plus1d_18` | Technical Validation |
+| `baseline-csi-2dcnn/` | CSI-only baselines: `cnn2d`, `resnet18`, `bilstm`, `transformer` | Reproducibility materials |
+| `baseline-video-r3d18/` | Video-only baselines: `r3d_18`, `mc3_18`, `r2plus1d_18` | Reproducibility materials |
 
 The project was developed under the working name AXHome-MM. The baseline directory names and the
 Python package names `axhome_csi` and `axhome_video` are kept from that stage so that the recorded

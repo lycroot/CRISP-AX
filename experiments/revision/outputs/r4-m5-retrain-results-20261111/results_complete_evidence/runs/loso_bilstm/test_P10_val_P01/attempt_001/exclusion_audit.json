@@ -1,0 +1,41 @@
+{
+  "original_run": "loso_bilstm/test_P10_val_P01",
+  "bundle_id": "675c90687e05e292fa7604dd1dca12f9c623c7a5180014974be1a1e6061c417c",
+  "counts_original": {
+    "train": 5564,
+    "val": 702,
+    "test": 694
+  },
+  "counts_retained": {
+    "train": 5549,
+    "val": 701,
+    "test": 693
+  },
+  "removed": {
+    "train": [
+      "S09_P03_turn_over_side_link_E2_clean_none_R007",
+      "S10_P03_bend_pick_cross_link_E3_clean_none_R004",
+      "S18_P06_lie_down_side_link_E2_clean_none_R002",
+      "S19_P06_walk_face_rx_E1_clean_none_R010",
+      "S23_P08_post_fall_wave_cross_link_E3_clean_none_R014",
+      "S24_P08_get_up_side_link_E2_clean_none_R004",
+      "S25_P08_support_wall_face_rx_E1_clean_none_R018",
+      "S25_P08_support_wall_face_tx_E1_clean_none_R010",
+      "S25_P08_fall_like_face_rx_E1_clean_none_R011",
+      "S25_P08_fall_like_face_rx_E1_clean_none_R015",
+      "S25_P08_fall_like_face_tx_E1_clean_none_R002",
+      "S25_P08_fall_like_face_tx_E1_clean_none_R005",
+      "S25_P08_fall_like_face_tx_E1_clean_none_R006",
+      "S28_P09_wash_hands_cross_link_E3_clean_none_R027",
+      "S28_P09_wash_hands_cross_link_E3_clean_none_R030"
+    ],
+    "val": [
+      "S04_P01_sit_down_cross_link_E3_clean_none_R014"
+    ],
+    "test": [
+      "S30_P10_get_up_side_link_E2_clean_none_R004"
+    ]
+  },
+  "parameters_match_original": true,
+  "class_weight_rule": "unchanged; recomputed from retained training labels only"
+}

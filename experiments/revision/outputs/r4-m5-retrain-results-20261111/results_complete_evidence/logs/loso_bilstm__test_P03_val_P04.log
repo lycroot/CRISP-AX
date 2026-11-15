@@ -1,0 +1,29 @@
+
+START 2026-11-11 12:30:18
+epoch=001 train_loss=1.5869 train_macro_f1=0.3875 val_loss=3.1133 val_macro_f1=0.2373
+epoch=002 train_loss=0.8897 train_macro_f1=0.6281 val_loss=3.7258 val_macro_f1=0.1988
+epoch=003 train_loss=0.6503 train_macro_f1=0.7323 val_loss=3.5900 val_macro_f1=0.2380
+epoch=004 train_loss=0.4662 train_macro_f1=0.8032 val_loss=3.4945 val_macro_f1=0.2394
+epoch=005 train_loss=0.4181 train_macro_f1=0.8290 val_loss=3.4735 val_macro_f1=0.2796
+epoch=006 train_loss=0.3373 train_macro_f1=0.8587 val_loss=3.1022 val_macro_f1=0.2833
+epoch=007 train_loss=0.3284 train_macro_f1=0.8623 val_loss=3.6756 val_macro_f1=0.2669
+epoch=008 train_loss=0.2734 train_macro_f1=0.8889 val_loss=3.0274 val_macro_f1=0.3270
+epoch=009 train_loss=0.3184 train_macro_f1=0.8713 val_loss=4.0540 val_macro_f1=0.2728
+epoch=010 train_loss=0.2176 train_macro_f1=0.9110 val_loss=3.4029 val_macro_f1=0.3638
+epoch=011 train_loss=0.1656 train_macro_f1=0.9254 val_loss=3.2401 val_macro_f1=0.3638
+epoch=012 train_loss=0.1323 train_macro_f1=0.9429 val_loss=3.1405 val_macro_f1=0.3165
+epoch=013 train_loss=0.1717 train_macro_f1=0.9294 val_loss=3.4226 val_macro_f1=0.2819
+epoch=014 train_loss=0.3110 train_macro_f1=0.8788 val_loss=3.5547 val_macro_f1=0.3010
+epoch=015 train_loss=0.1812 train_macro_f1=0.9254 val_loss=3.0041 val_macro_f1=0.3813
+epoch=016 train_loss=0.1754 train_macro_f1=0.9312 val_loss=3.6968 val_macro_f1=0.2829
+epoch=017 train_loss=0.1202 train_macro_f1=0.9509 val_loss=4.0904 val_macro_f1=0.2920
+epoch=018 train_loss=0.1586 train_macro_f1=0.9349 val_loss=3.7878 val_macro_f1=0.3382
+epoch=019 train_loss=0.1130 train_macro_f1=0.9517 val_loss=4.3796 val_macro_f1=0.2749
+epoch=020 train_loss=0.1526 train_macro_f1=0.9308 val_loss=3.5391 val_macro_f1=0.3243
+epoch=021 train_loss=0.1222 train_macro_f1=0.9470 val_loss=4.1102 val_macro_f1=0.3144
+epoch=022 train_loss=0.1029 train_macro_f1=0.9569 val_loss=4.1607 val_macro_f1=0.2772
+epoch=023 train_loss=0.1518 train_macro_f1=0.9374 val_loss=3.5321 val_macro_f1=0.3422
+epoch=024 train_loss=0.1330 train_macro_f1=0.9411 val_loss=3.5580 val_macro_f1=0.3416
+epoch=025 train_loss=0.1104 train_macro_f1=0.9580 val_loss=3.7566 val_macro_f1=0.3301
+early_stop epoch=25
+COMPLETE loso_bilstm/test_P03_val_P04: {'accuracy': -10.901162790697674, 'balanced_accuracy': -11.806564433683079, 'macro_f1': -4.581911924376778, 'weighted_f1': -4.820378041847562}

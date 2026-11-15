@@ -1,0 +1,64 @@
+{
+  "dataset_root": "/autodl-fs/data/crisp-m5/inputs/CRISP-AX",
+  "cache_root": "/autodl-fs/data/crisp-m5/csi-cache",
+  "device": "cuda",
+  "class_names": [
+    "bed_fall_sim",
+    "bend_pick",
+    "brush_teeth",
+    "fall_like",
+    "get_up",
+    "lie_down",
+    "post_fall_wave",
+    "reading",
+    "sit_down",
+    "stand_up",
+    "support_wall",
+    "turn_over",
+    "walk",
+    "wash_hands"
+  ],
+  "cache_config": {
+    "target_packets": 256,
+    "target_subcarriers": 128,
+    "low_energy_ratio": 0.05,
+    "signature": "amplitude_logz_t256_f128_low0.05_v1"
+  },
+  "training_config": {
+    "epochs": 50,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "dropout": 0.5,
+    "patience": 10,
+    "num_workers": 8,
+    "seed": 2026,
+    "device": "cuda",
+    "arch": "bilstm"
+  },
+  "model": {
+    "arch": "bilstm",
+    "description": "Linear packet projection followed by a two-layer bidirectional LSTM",
+    "trainable_parameters": 696718
+  },
+  "runtime": {
+    "software_versions": {
+      "python": "3.12.3",
+      "numpy": "2.5.0",
+      "torch": "2.8.0+cu128",
+      "matplotlib": "3.10.5"
+    },
+    "accelerator": {
+      "cuda_available": true,
+      "cuda_runtime": "12.8",
+      "cudnn": 91002,
+      "device_name": "NVIDIA GeForce RTX 4090"
+    }
+  },
+  "exclusion_experiment": {
+    "original_run": "loso_bilstm/test_P07_val_P08",
+    "protocol": "loso",
+    "bundle_id": "675c90687e05e292fa7604dd1dca12f9c623c7a5180014974be1a1e6061c417c",
+    "removed_total": 17
+  }
+}

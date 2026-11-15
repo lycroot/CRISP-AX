@@ -1,0 +1,37 @@
+{
+  "run_id": "loso_transformer/test_P08_val_P09",
+  "protocol": "loso",
+  "modality": "csi",
+  "model": "transformer",
+  "clean_test_n": 705,
+  "old_all_test": {
+    "accuracy": 0.38935574229691877,
+    "balanced_accuracy": 0.331367424793615,
+    "macro_f1": 0.3019251452468062,
+    "weighted_f1": 0.353415578911805
+  },
+  "old_clean_test": {
+    "accuracy": 0.39148936170212767,
+    "balanced_accuracy": 0.3324420608155355,
+    "macro_f1": 0.3030078354908499,
+    "weighted_f1": 0.35404389949211035
+  },
+  "retrained_clean_test": {
+    "accuracy": 0.3191489361702128,
+    "balanced_accuracy": 0.2521006312689101,
+    "macro_f1": 0.21507273307942892,
+    "weighted_f1": 0.2758078019797664
+  },
+  "retraining_delta_pp": {
+    "accuracy": -7.234042553191489,
+    "balanced_accuracy": -8.034142954662544,
+    "macro_f1": -8.7935102411421,
+    "weighted_f1": -7.823609751234395
+  },
+  "combined_delta_vs_original_pp": {
+    "accuracy": -7.020680612670599,
+    "balanced_accuracy": -7.926679352470489,
+    "macro_f1": -8.685241216737726,
+    "weighted_f1": -7.760777693203858
+  }
+}
