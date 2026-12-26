@@ -1,0 +1,149 @@
+<svg width="960" height="264" viewBox="0 0 960 264" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="brand description">
+<title id="brand">CRISP-AX — Paired Wi-Fi CSI and RGB video</title>
+<desc id="description">An illustrated living room with Wi-Fi devices and a video camera. The dataset contains 7,201 paired windows from four rooms with ten participants in the human activity subset.</desc>
+<clipPath id="rounded"><rect width="960" height="264" rx="7"/></clipPath>
+<defs>
+ <linearGradient id="night" x2="1" y2=".15"><stop stop-color="#0b1d37"/><stop offset=".62" stop-color="#12375b"/><stop offset="1" stop-color="#115572"/></linearGradient>
+ <linearGradient id="plaster" x2=".15" y2="1"><stop stop-color="#daedea"/><stop offset="1" stop-color="#94c6d0"/></linearGradient>
+ <linearGradient id="floor" x2=".9" y2=".2"><stop stop-color="#ffe4bb"/><stop offset="1" stop-color="#e7a775"/></linearGradient>
+ <linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#5fbbdc"/><stop offset="1" stop-color="#fff0c7"/></linearGradient>
+ <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".48" stop-color="#fff"/></linearGradient>
+ <mask id="fadeMask"><rect width="960" height="264" fill="url(#fade)"/></mask>
+ <pattern id="mesh" width="72" height="30.24" patternUnits="userSpaceOnUse"><path d="M0 0 72 30.24M72 0 0 30.24" stroke="#9ae8f2" stroke-width=".7" opacity=".18"/></pattern>
+ <pattern id="wood" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 0H48 M0 12H48M4 0V12M34 12V24" stroke="#a55b35" stroke-width=".8" opacity=".34" fill="none"/></pattern>
+ <g id="plant">
+  <g fill="none" stroke="#215a52" stroke-width="1.6"><path d="M0 0Q2 -32 -11 -40M0 0Q-6 -24 11 -34M0 0L2 -49M0 0Q5 -17 17 -21M0 0Q-3 -15 -15 -22"/></g>
+  <path fill="#166c62" d="M0 -24Q-25 -28 -18 -50Q-4 -45 0 -24M1 -16Q2 -40 18 -44Q20 -20 1 -16M0 -8Q-19 -6 -24 -27Q-6 -26 0 -8"/>
+  <path fill="#28ac89" d="M1 -26Q-9 -50 5 -59Q16 -41 1 -26M0 -11Q6 -29 25 -28Q19 -13 0 -11M-1 -19Q-18 -21 -22 -38Q-3 -34 -1 -19"/>
+  <path fill="#6fc296" d="M2 -16Q0 -36 11 -40Q16 -24 2 -16M0 -6Q-2 -17 -14 -18Q-11 -7 0 -6"/>
+  <path fill="#dc703c" d="M-12 -6H12L9 12Q0 17 -9 12Z"/><path fill="#ffab63" d="M-12 -6H3L2 14Q-7 15 -9 12Z"/>
+  <ellipse cy="-6" rx="12" ry="4" fill="#ffa364"/><ellipse cy="-6" rx="9" ry="2.6" fill="#714338"/>
+ </g>
+ <g id="stand">
+  <ellipse cy="1" rx="17" ry="5.5" fill="#814529" opacity=".23"/>
+  <path d="M0 -34V-24M-14 1L0 -26L14 1M0 -25L-2 7" stroke="#192e45" stroke-width="3.1" fill="none" stroke-linecap="round"/>
+  <path d="M-11 -5L0 -13L11 -5" stroke="#42556a" stroke-width="1.6" fill="none"/>
+ </g>
+ <g id="radio">
+  <use href="#stand"/>
+  <path d="M-9 -40V-52M9 -40V-52" stroke="#182c44" stroke-width="3" stroke-linecap="round"/>
+  <path fill="#162c49" d="M-14 -38L2 -31L14 -36V-30L2 -25L-14 -32Z"/>
+  <path fill="#425e78" d="M-14 -38L-2 -43L14 -36L2 -31Z"/>
+  <circle cx="-9" cy="-33" r="1.3" fill="#75ffdc"/><circle cx="-5" cy="-31.4" r="1.3" fill="#75ffdc"/>
+ </g>
+</defs>
+<g clip-path="url(#rounded)">
+<rect width="960" height="264" fill="url(#night)"/>
+<g mask="url(#fadeMask)"><rect width="960" height="264" fill="url(#mesh)"/></g>
+<g font-family="'Segoe UI',Arial,sans-serif">
+ <g transform="translate(43 57)" stroke="#69e2d2" stroke-width="4" stroke-linecap="round" fill="none">
+  <path d="M1 14V5Q1 1 5 1H15 M41 1H51Q55 1 55 5V14 M55 40V50Q55 54 51 54H41 M15 54H5Q1 54 1 50V40"/>
+  <path d="M12 22Q28 7 44 22M18 29Q28 19.5 38 29" stroke="#e5ffff"/><circle cx="28" cy="36" r="3.8" fill="#69e2d2" stroke="none"/>
+ </g>
+ <text x="115" y="109" font-size="72" font-weight="700" letter-spacing="-2.5" fill="#fff">CRISP<tspan fill="#69e2d2">-AX</tspan></text>
+ <text x="42" y="156" font-size="25" fill="#e2edf9" font-weight="400" letter-spacing=".05">Paired Wi-Fi CSI and RGB video</text>
+ <path d="M43 181H450" stroke="#97c9e9" stroke-opacity=".29"/>
+ <text x="43" y="212" font-size="17.5" fill="#bad3e5"><tspan fill="white" font-weight="600">7,201</tspan> pairs<tspan dx="13" fill="#65d7c5">·</tspan><tspan dx="13" fill="white" font-weight="600">4</tspan> rooms<tspan dx="13" fill="#65d7c5">·</tspan><tspan dx="13" fill="white" font-weight="600">10</tspan> participants</text>
+</g>
+<!-- Original room illustration. All objects and radio waves are schematic. -->
+<path d="M527 177 734 92 930 174 722 264Z" fill="#081b30" opacity=".46"/>
+<g stroke-linejoin="round">
+ <path fill="#43698a" d="M546 169 730 92 914 169V177L730 255 546 177Z"/>
+ <path fill="#244460" d="M730 246 914 169V177L730 255Z"/>
+ <path fill="#fff2d6" d="M546 169 730 91 914 169 730 247Z"/>
+ <g transform="matrix(1 .42 -1 .42 730 94)">
+  <rect width="180" height="180" fill="url(#floor)"/><rect width="180" height="180" fill="url(#wood)"/>
+  <rect x="46" y="35" width="100" height="110" rx="3" fill="#287282"/>
+  <rect x="50" y="39" width="92" height="102" rx="2" fill="none" stroke="#6ed1c7" stroke-width="2"/>
+  <path d="M57 90 96 47 135 90 96 133ZM70 90 96 62 122 90 96 118Z" stroke="#55a9ac" fill="none" stroke-width="2"/>
+  <path d="M9 50H62V165H6ZM60 5H165V38H60Z" fill="#885734" opacity=".23"/>
+ </g>
+ <path d="M546 170V86L730 9 914 86V170L905 167L730 94 555 167Z" fill="#e6f5f5"/>
+ <path d="M546 86 551 89V171L546 169Z" fill="#7496b2"/>
+ <path d="M909 88 914 86V169L909 171Z" fill="#5b8699"/>
+ <g transform="matrix(1 -.42 0 1 550 169.6)">
+  <path d="M0 0V-80H180V0Z" fill="url(#plaster)"/>
+  <path d="M0 -4H180V0H0Z" fill="#79a0b4"/>
+  <path d="M13 -9 37 -76H73L46 -9ZM57 -9 81 -76H94L70 -9Z" fill="#fff" opacity=".25"/>
+  <g transform="translate(62 -69)">
+   <rect x="2" y="2" width="43" height="33" fill="#86a8b6"/>
+   <rect width="43" height="33" rx="1" fill="#294761"/><rect x="2" y="2" width="39" height="29" fill="#fff9ea"/>
+   <rect x="5" y="5" width="33" height="23" fill="#ffda96"/><circle cx="28" cy="12" r="5" fill="#f48752"/>
+   <path d="M5 28V20L14 12L30 28" fill="#319a92"/><path d="M12 28 28 17 38 25V28Z" fill="#185575"/>
+  </g>
+  <rect x="112" y="-64" width="20" height="28" fill="#294761"/><rect x="114" y="-62" width="16" height="24" fill="#fff3da"/>
+  <path d="M116 -43Q121 -66 128 -48V-43" fill="#d66a43"/>
+ </g>
+ <g transform="matrix(1 .42 0 1 730 94)">
+  <rect y="-80" width="180" height="80" fill="#f6ebd5"/>
+  <rect y="-4" width="180" height="4" fill="#c5af99"/>
+  <path d="M0 -80H180V-75H0Z" fill="#ebd9bd"/>
+  <rect x="74" y="-70" width="80" height="51" fill="#b89f87"/>
+  <rect x="72" y="-71" width="80" height="51" fill="#fefdfa"/>
+  <rect x="75" y="-68" width="74" height="45" fill="url(#sky)"/>
+  <circle cx="132" cy="-55" r="7" fill="#fff2bf"/>
+  <path d="M75 -40H85V-46H95V-33H108V-43H119V-32H130V-39H140V-47H149V-23H75Z" fill="#75abc0"/>
+  <path d="M75 -27Q78 -40 88 -31Q98 -46 108 -30Q117 -36 126 -28Q137 -42 149 -34V-23H75Z" fill="#278d88"/>
+  <path d="M100 -69V-22M124 -69V-22M75 -50H149" stroke="#f7fcff" stroke-width="2.6"/>
+  <path d="M67 -17H155V-21H67Z" fill="#fff"/><path d="M67 -17H155V-15H67Z" fill="#a68162"/>
+  <path d="M13 -58H57V-54H13Z" fill="#a76f4b"/>
+  <path d="M17 -58V-71H21V-58M24 -58V-69H27V-58" fill="#276887"/>
+  <path d="M29 -58V-72H34V-58M41 -58 36 -70" stroke="#e27a45" stroke-width="3"/>
+  <path d="M47 -58Q41 -65 48 -68V-72H53V-68Q60 -64 54 -58Z" fill="#369a91"/>
+ </g>
+ <!-- Couch -->
+ <path d="M582 163 685 120 738 142 634 187Z" fill="#815131" opacity=".36"/>
+ <path d="M625 177V186M717 139V147M586 159V166" stroke="#604433" stroke-width="5"/>
+ <path d="M578 127 677 86Q685 83 693 88L697 107 592 152 578 146Z" fill="#fff5df"/>
+ <path d="M582 129 595 134 595 167 582 161Z" fill="#a07553"/>
+ <path d="M579 129Q580 125 585 127L592 130 685 90Q692 87 695 91L696 112 593 157 579 151Z" fill="#d88748"/>
+ <path d="M593 134 695 92 696 119 597 161Z" fill="#f9ad52"/>
+ <path d="M592 157 690 115 728 130 626 175Z" fill="#ffddb0"/>
+ <path d="M626 175 728 130 728 143 626 187Z" fill="#bd683c"/>
+ <path d="M593 155 692 113 723 126 625 168Z" fill="#ffd897"/>
+ <path d="M625 168 723 126 723 135 625 177Z" fill="#f5a04c"/>
+ <path d="M683 143 657 132M647 159 619 148" stroke="#d19056" stroke-width="1.3"/>
+ <path d="M585 133 681 92M625 168 723 126" stroke="#ffe0ae" stroke-width="1.3"/>
+ <path d="M579 143Q579 138 584 137L593 134 631 150Q636 153 631 156L622 160Z" fill="#ffd078"/>
+ <path d="M579 141 622 159 622 185 579 167Z" fill="#ed903d"/>
+ <path d="M622 159 634 154V181L622 185Z" fill="#c16a37"/>
+ <path d="M682 98 694 93 736 111 724 116Z" fill="#ffd683"/>
+ <path d="M682 98 724 116V142L682 124Z" fill="#f5a150"/>
+ <path d="M724 116 736 111V137L724 142Z" fill="#cf7339"/>
+ <path d="M605 132 621 123 632 139 613 148Z" fill="#178178"/><path d="M608 131 621 125 629 137 615 144Z" fill="#46baa5"/>
+ <path d="M653 111 667 105 679 120 663 128Z" fill="#fbebce"/>
+ <use href="#plant" transform="translate(747 101) scale(.9)"/>
+ <use href="#plant" transform="translate(580 157) scale(.75)"/>
+ <!-- Sideboard, books and lamp -->
+ <g transform="matrix(1 .42 0 1 793 138)">
+  <rect x="4" y="-2" width="5" height="7" fill="#563f33"/><rect x="65" y="-2" width="5" height="7" fill="#563f33"/>
+  <path d="M0 0V-17H74V0Z" fill="#aa633a"/><path d="M74 0 93 -16V-33L74 -17Z" fill="#82452b"/>
+  <path d="M0 -17 19 -33H93L74 -17Z" fill="#f1b77b"/>
+  <path d="M2 -15H35V-2H2ZM38 -15H72V-2H38Z" fill="#d7884e"/>
+  <path d="M15 -12H21M52 -12H58" stroke="#704328" stroke-width="1.6"/>
+  <path d="M14 -21H34V-25H14Z" fill="#1e6974"/><path d="M12 -25H30V-28H12Z" fill="#f5f6df"/>
+ </g>
+ <ellipse cx="852" cy="137" rx="9" ry="3" fill="#885639"/><path d="M852 137V116" stroke="#4d5355" stroke-width="2.5"/>
+ <path d="M839 121 844 107H859L865 121Q852 126 839 121Z" fill="#ffcb69"/><ellipse cx="851.5" cy="107" rx="7.5" ry="2.5" fill="#fff4c8"/>
+ <ellipse cx="737" cy="184" rx="38" ry="15" fill="#17445a" opacity=".4"/>
+ <path d="M716 164 712 184M754 164 759 184M734 169 733 193" stroke="#513a32" stroke-width="4"/>
+ <ellipse cx="735" cy="165" rx="35" ry="14" fill="#b07046"/>
+ <ellipse cx="735" cy="161" rx="35" ry="14" fill="#ffdb9e"/>
+ <path d="M733 159 747 153 759 158 745 164Z" fill="#258887"/><path d="M733 159 745 164 759 158" stroke="#faf5df" stroke-width="2" fill="none"/>
+ <ellipse cx="720" cy="162" rx="7" ry="3" fill="#c99661"/><path d="M715 154H725L724 161Q720 164 716 161Z" fill="#fff8e6"/><ellipse cx="720" cy="154" rx="5" ry="2" fill="#825236"/>
+ <use href="#radio" x="631" y="196"/><use href="#radio" x="843" y="191"/>
+ <g stroke-linecap="round" fill="none">
+  <path d="M647 146Q658 155 650 166M655 139Q674 154 660 173M665 132Q689 153 670 179M826 141Q815 150 823 161M818 134Q799 149 813 168M808 127Q784 148 803 174" stroke="#123857" stroke-width="6" opacity=".42"/>
+  <path d="M647 146Q658 155 650 166M655 139Q674 154 660 173M665 132Q689 153 670 179M826 141Q815 150 823 161M818 134Q799 149 813 168M808 127Q784 148 803 174" stroke="#64fff0" stroke-width="3.5"/>
+ </g>
+ <g transform="translate(700 222)">
+  <use href="#stand"/>
+  <path d="M-11 -46 5 -53 17 -48 0 -41Z" fill="#58728a"/>
+  <path d="M-11 -46 1 -41V-28L-11 -33Z" fill="#132b48"/>
+  <path d="M1 -41 17 -48V-35L1 -28Z" fill="#243d59"/>
+  <path d="M5 -40 12 -43V-37L5 -34Z" fill="#63cde4"/>
+  <circle cx="-6" cy="-40" r="1.8" fill="#ff715c"/>
+ </g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the version of CRISP-AX you used."
+type: software
+title: "CRISP-AX processing code and experiments"
+authors:
+  - name: "lychee"
+    website: "https://github.com/lycroot"
+repository-code: "https://github.com/lycroot/CRISP-AX"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Paired Wi-Fi channel state information and RGB video dataset for household activities and unoccupied states"
+  authors:
+    - family-names: "Gao"
+      given-names: "Pengcheng"
+    - family-names: "Liu"
+      given-names: "Yunchuang"
+  journal: "Scientific Data"
+  year: 2026
+  date-published: "2026-12-23"
+  doi: "10.1038/s41597-026-09169-w"
+  url: "https://www.nature.com/articles/s41597-026-09169-w"
+references:
+  - type: data
+    title: "CRISP-AX, a window-level paired Wi-Fi CSI and RGB video dataset for household activities and unoccupied states"
+    authors:
+      - family-names: "Liu"
+        given-names: "Yunchuang"
+      - family-names: "Gao"
+        given-names: "Pengcheng"
+    publisher:
+      name: "Zenodo"
+    version: "1.0.1"
+    year: 2026
+    doi: "10.5281/zenodo.24269427"
+    url: "https://doi.org/10.5281/zenodo.24269427"
